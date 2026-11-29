@@ -275,6 +275,12 @@
         "url": "https://model.aihubkit.com/usage-logs/common",
         "description": "",
         "icon": "https://a.favicon.im/model.aihubkit.com?larger=true"
+      },
+      {
+        "name": "优云智算",
+        "url": "https://console.compshare.cn/light-gpu/resources/create?ImageId=Yi67WB8LEhyQ&ImageType=Community&VersionName=v1.3",
+        "description": "",
+        "icon": "https://a.favicon.im/console.compshare.cn?larger=true"
       }
     ],
     "title": "AI"
