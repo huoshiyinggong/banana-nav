@@ -1,26 +1,26 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-11-29T01:00:41.870Z",
-  "lastAttemptAt": "2026-11-29T01:00:41.870Z",
+  "fetchedAt": "2026-11-29T02:00:36.726Z",
+  "lastAttemptAt": "2026-11-29T02:00:36.726Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "19",
-      "feelsLike": "17",
+      "temp": "21",
+      "feelsLike": "21",
       "text": "晴",
       "icon": "100",
-      "obsTime": "2026-11-29T08:37+08:00",
-      "windDir": "东北风",
-      "windScale": "3",
-      "windSpeed": "15",
-      "humidity": "47",
+      "obsTime": "2026-11-29T09:37+08:00",
+      "windDir": "北风",
+      "windScale": "2",
+      "windSpeed": "11",
+      "humidity": "41",
       "precip": "0.0",
-      "pressure": "1018",
+      "pressure": "1019",
       "vis": "30",
-      "cloud": "97",
+      "cloud": "10",
       "dew": "7"
     },
     "range": {
@@ -215,26 +215,20 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-11-29T10:00+08:00",
-        "temp": "17",
-        "icon": "100",
-        "text": "晴"
-      },
-      {
         "fxTime": "2026-11-29T11:00+08:00",
-        "temp": "20",
-        "icon": "100",
-        "text": "晴"
-      },
-      {
-        "fxTime": "2026-11-29T12:00+08:00",
         "temp": "21",
         "icon": "100",
         "text": "晴"
       },
       {
-        "fxTime": "2026-11-29T13:00+08:00",
+        "fxTime": "2026-11-29T12:00+08:00",
         "temp": "22",
+        "icon": "100",
+        "text": "晴"
+      },
+      {
+        "fxTime": "2026-11-29T13:00+08:00",
+        "temp": "23",
         "icon": "100",
         "text": "晴"
       },
@@ -357,9 +351,15 @@
         "temp": "22",
         "icon": "101",
         "text": "多云"
+      },
+      {
+        "fxTime": "2026-11-30T10:00+08:00",
+        "temp": "22",
+        "icon": "101",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-11-29T08:53+08:00",
+    "updateTime": "2026-11-29T09:53+08:00",
     "refer": {
       "sources": [
         "QWeather"
