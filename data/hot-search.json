@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-11-29T03:00:36.594Z",
-  "lastAttemptAt": "2026-11-29T03:00:36.594Z",
+  "fetchedAt": "2026-11-29T03:24:49.428Z",
+  "lastAttemptAt": "2026-11-29T03:24:49.428Z",
   "data": [
     {
       "title": "一句“你好” 0.000528元",
       "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%8F%A5%E2%80%9C%E4%BD%A0%E5%A5%BD%E2%80%9D+0.000528%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807936"
+      "metric": "7808156"
     },
     {
       "title": "猪肉价格涨了",
       "url": "https://www.baidu.com/s?wd=%E7%8C%AA%E8%82%89%E4%BB%B7%E6%A0%BC%E6%B6%A8%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714537"
+      "metric": "7714147"
     },
     {
       "title": "“数”看中国经济肌体中的市场活力",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%82%8C%E4%BD%93%E4%B8%AD%E7%9A%84%E5%B8%82%E5%9C%BA%E6%B4%BB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618304"
+      "metric": "7617603"
+    },
+    {
+      "title": "袁记云饺赚的不是饺子钱",
+      "url": "https://www.baidu.com/s?wd=%E8%A2%81%E8%AE%B0%E4%BA%91%E9%A5%BA%E8%B5%9A%E7%9A%84%E4%B8%8D%E6%98%AF%E9%A5%BA%E5%AD%90%E9%92%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7519641"
     },
     {
       "title": "50多人摘橘留10元 果园主人拒绝和解",
       "url": "https://www.baidu.com/s?wd=50%E5%A4%9A%E4%BA%BA%E6%91%98%E6%A9%98%E7%95%9910%E5%85%83+%E6%9E%9C%E5%9B%AD%E4%B8%BB%E4%BA%BA%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523451"
+      "metric": "7428697"
     },
     {
-      "title": "7岁女童捡到明城墙砖送入博物馆",
-      "url": "https://www.baidu.com/s?wd=7%E5%B2%81%E5%A5%B3%E7%AB%A5%E6%8D%A1%E5%88%B0%E6%98%8E%E5%9F%8E%E5%A2%99%E7%A0%96%E9%80%81%E5%85%A5%E5%8D%9A%E7%89%A9%E9%A6%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7423640"
+      "title": "日本前首相为日本侵略历史道歉",
+      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%89%8D%E9%A6%96%E7%9B%B8%E4%B8%BA%E6%97%A5%E6%9C%AC%E4%BE%B5%E7%95%A5%E5%8E%86%E5%8F%B2%E9%81%93%E6%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7332406"
     },
     {
-      "title": "30万亿市场大调整：大额存单10万能买",
-      "url": "https://www.baidu.com/s?wd=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7334180"
-    },
-    {
-      "title": "每台车亏3.2万 小米汽车由盈转亏",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E5%8F%B0%E8%BD%A6%E4%BA%8F3.2%E4%B8%87+%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E7%94%B1%E7%9B%88%E8%BD%AC%E4%BA%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7233998"
-    },
-    {
-      "title": "揭露“水房”里的罪恶勾当",
-      "url": "https://www.baidu.com/s?wd=%E6%8F%AD%E9%9C%B2%E2%80%9C%E6%B0%B4%E6%88%BF%E2%80%9D%E9%87%8C%E7%9A%84%E7%BD%AA%E6%81%B6%E5%8B%BE%E5%BD%93&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142724"
+      "title": "女子从领证到结婚400多天减了160斤",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%BB%8E%E9%A2%86%E8%AF%81%E5%88%B0%E7%BB%93%E5%A9%9A400%E5%A4%9A%E5%A4%A9%E5%87%8F%E4%BA%86160%E6%96%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7236762"
     },
     {
       "title": "新人新婚夜被20个闹钟连环叫醒",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E4%BA%BA%E6%96%B0%E5%A9%9A%E5%A4%9C%E8%A2%AB20%E4%B8%AA%E9%97%B9%E9%92%9F%E8%BF%9E%E7%8E%AF%E5%8F%AB%E9%86%92&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7047181"
+      "metric": "7138542"
     },
     {
-      "title": "70岁大爷百米跑亚洲第一",
-      "url": "https://www.baidu.com/s?wd=70%E5%B2%81%E5%A4%A7%E7%88%B7%E7%99%BE%E7%B1%B3%E8%B7%91%E4%BA%9A%E6%B4%B2%E7%AC%AC%E4%B8%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6947471"
+      "title": "30万亿市场大调整：大额存单10万能买",
+      "url": "https://www.baidu.com/s?wd=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7046992"
+    },
+    {
+      "title": "李若彤获奖感谢金庸《神雕侠侣》",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E8%8B%A5%E5%BD%A4%E8%8E%B7%E5%A5%96%E6%84%9F%E8%B0%A2%E9%87%91%E5%BA%B8%E3%80%8A%E7%A5%9E%E9%9B%95%E4%BE%A0%E4%BE%A3%E3%80%8B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6952474"
     }
   ]
 }
