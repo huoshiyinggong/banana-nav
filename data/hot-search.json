@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-11-30T12:00:45.120Z",
-  "lastAttemptAt": "2026-11-30T12:00:45.120Z",
+  "fetchedAt": "2026-11-30T12:30:32.066Z",
+  "lastAttemptAt": "2026-11-30T12:30:32.066Z",
   "data": [
     {
       "title": "人民日报评88元20只“红烧小鸡”",
       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%8488%E5%85%8320%E5%8F%AA%E2%80%9C%E7%BA%A2%E7%83%A7%E5%B0%8F%E9%B8%A1%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809358"
-    },
-    {
-      "title": "A股大涨连续反弹的原因找到了",
-      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E5%A4%A7%E6%B6%A8%E8%BF%9E%E7%BB%AD%E5%8F%8D%E5%BC%B9%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%89%BE%E5%88%B0%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713186"
-    },
-    {
-      "title": "“想要一个深圳”为啥在海外火了",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%83%B3%E8%A6%81%E4%B8%80%E4%B8%AA%E6%B7%B1%E5%9C%B3%E2%80%9D%E4%B8%BA%E5%95%A5%E5%9C%A8%E6%B5%B7%E5%A4%96%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618250"
-    },
-    {
-      "title": "上海市气象局回应“上海31度”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E6%B0%94%E8%B1%A1%E5%B1%80%E5%9B%9E%E5%BA%94%E2%80%9C%E4%B8%8A%E6%B5%B731%E5%BA%A6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7524307"
-    },
-    {
-      "title": "外交部：台湾没有什么“总统选举”",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E5%8F%B0%E6%B9%BE%E6%B2%A1%E6%9C%89%E4%BB%80%E4%B9%88%E2%80%9C%E6%80%BB%E7%BB%9F%E9%80%89%E4%B8%BE%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424823"
-    },
-    {
-      "title": "女飞行员称导弹锁定敌机声音最爽",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E7%A7%B0%E5%AF%BC%E5%BC%B9%E9%94%81%E5%AE%9A%E6%95%8C%E6%9C%BA%E5%A3%B0%E9%9F%B3%E6%9C%80%E7%88%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329873"
-    },
-    {
-      "title": "混团世界杯国乒豪取三连胜",
-      "url": "https://www.baidu.com/s?wd=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E4%B9%92%E8%B1%AA%E5%8F%96%E4%B8%89%E8%BF%9E%E8%83%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234097"
-    },
-    {
-      "title": "一元人民币上的贵州女子已66岁",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B266%E5%B2%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137021"
+      "metric": "7808250"
     },
     {
       "title": "多国发布赴日旅行警告",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9B%BD%E5%8F%91%E5%B8%83%E8%B5%B4%E6%97%A5%E6%97%85%E8%A1%8C%E8%AD%A6%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041541"
+      "metric": "7714664"
+    },
+    {
+      "title": "“想要一个深圳”为啥在海外火了",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%83%B3%E8%A6%81%E4%B8%80%E4%B8%AA%E6%B7%B1%E5%9C%B3%E2%80%9D%E4%B8%BA%E5%95%A5%E5%9C%A8%E6%B5%B7%E5%A4%96%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7617861"
+    },
+    {
+      "title": "A股大涨连续反弹的原因找到了",
+      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E5%A4%A7%E6%B6%A8%E8%BF%9E%E7%BB%AD%E5%8F%8D%E5%BC%B9%E7%9A%84%E5%8E%9F%E5%9B%A0%E6%89%BE%E5%88%B0%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7524077"
+    },
+    {
+      "title": "直击娃哈哈停产工厂 厂区已空空荡荡",
+      "url": "https://www.baidu.com/s?wd=%E7%9B%B4%E5%87%BB%E5%A8%83%E5%93%88%E5%93%88%E5%81%9C%E4%BA%A7%E5%B7%A5%E5%8E%82+%E5%8E%82%E5%8C%BA%E5%B7%B2%E7%A9%BA%E7%A9%BA%E8%8D%A1%E8%8D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7427782"
+    },
+    {
+      "title": "女飞行员称导弹锁定敌机声音最爽",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E7%A7%B0%E5%AF%BC%E5%BC%B9%E9%94%81%E5%AE%9A%E6%95%8C%E6%9C%BA%E5%A3%B0%E9%9F%B3%E6%9C%80%E7%88%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7334167"
+    },
+    {
+      "title": "孙颖莎又给自己打笑了",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%88%E7%BB%99%E8%87%AA%E5%B7%B1%E6%89%93%E7%AC%91%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7238642"
+    },
+    {
+      "title": "美国科技巨头3倍工资抢电工",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B43%E5%80%8D%E5%B7%A5%E8%B5%84%E6%8A%A2%E7%94%B5%E5%B7%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7137401"
+    },
+    {
+      "title": "张萌根本没有删马天宇",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%90%8C%E6%A0%B9%E6%9C%AC%E6%B2%A1%E6%9C%89%E5%88%A0%E9%A9%AC%E5%A4%A9%E5%AE%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7048975"
     },
     {
       "title": "外交部介绍金正恩访华有关安排",
       "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E6%9C%89%E5%85%B3%E5%AE%89%E6%8E%92&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6945882"
+      "metric": "6953330"
     }
   ]
 }
