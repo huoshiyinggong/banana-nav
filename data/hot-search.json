@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-01T21:00:43.192Z",
-  "lastAttemptAt": "2026-12-01T21:00:43.192Z",
+  "fetchedAt": "2026-12-01T21:30:36.626Z",
+  "lastAttemptAt": "2026-12-01T21:30:36.626Z",
   "data": [
     {
       "title": "中央决定任职 省委书记为何还要选举",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C+%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808473"
+      "metric": "7807891"
     },
     {
       "title": "满身勋章的老兵走了一上午没到检票口",
       "url": "https://www.baidu.com/s?wd=%E6%BB%A1%E8%BA%AB%E5%8B%8B%E7%AB%A0%E7%9A%84%E8%80%81%E5%85%B5%E8%B5%B0%E4%BA%86%E4%B8%80%E4%B8%8A%E5%8D%88%E6%B2%A1%E5%88%B0%E6%A3%80%E7%A5%A8%E5%8F%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714237"
+      "metric": "7712294"
     },
     {
       "title": "中国人的三餐四季 正被世界看见",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3+%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617807"
+      "metric": "7619264"
     },
     {
       "title": "首批去鹤岗买房的人现在如何了",
       "url": "https://www.baidu.com/s?wd=%E9%A6%96%E6%89%B9%E5%8E%BB%E9%B9%A4%E5%B2%97%E4%B9%B0%E6%88%BF%E7%9A%84%E4%BA%BA%E7%8E%B0%E5%9C%A8%E5%A6%82%E4%BD%95%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520949"
+      "metric": "7522567"
     },
     {
       "title": "为什么大家不爱发朋友圈了",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E7%88%B1%E5%8F%91%E6%9C%8B%E5%8F%8B%E5%9C%88%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426826"
-    },
-    {
-      "title": "35岁保时捷女销冠再夺第一",
-      "url": "https://www.baidu.com/s?wd=35%E5%B2%81%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%86%A0%E5%86%8D%E5%A4%BA%E7%AC%AC%E4%B8%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331904"
-    },
-    {
-      "title": "3700吨“水果贵族”上岸了",
-      "url": "https://www.baidu.com/s?wd=3700%E5%90%A8%E2%80%9C%E6%B0%B4%E6%9E%9C%E8%B4%B5%E6%97%8F%E2%80%9D%E4%B8%8A%E5%B2%B8%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237057"
+      "metric": "7426728"
     },
     {
       "title": "香港突发劫案 约200只劳力士手表被抢",
       "url": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%E7%AA%81%E5%8F%91%E5%8A%AB%E6%A1%88+%E7%BA%A6200%E5%8F%AA%E5%8A%B3%E5%8A%9B%E5%A3%AB%E6%89%8B%E8%A1%A8%E8%A2%AB%E6%8A%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7135773"
+      "metric": "7330107"
+    },
+    {
+      "title": "35岁保时捷女销冠再夺第一",
+      "url": "https://www.baidu.com/s?wd=35%E5%B2%81%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%A5%B3%E9%94%80%E5%86%A0%E5%86%8D%E5%A4%BA%E7%AC%AC%E4%B8%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235577"
+    },
+    {
+      "title": "一艘前往欧洲的移民船倾覆上百人死亡",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%89%98%E5%89%8D%E5%BE%80%E6%AC%A7%E6%B4%B2%E7%9A%84%E7%A7%BB%E6%B0%91%E8%88%B9%E5%80%BE%E8%A6%86%E4%B8%8A%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140610"
     },
     {
       "title": "太飒了！三位歼-11BS女飞行员同框",
       "url": "https://www.baidu.com/s?wd=%E5%A4%AA%E9%A3%92%E4%BA%86%EF%BC%81%E4%B8%89%E4%BD%8D%E6%AD%BC-11BS%E5%A5%B3%E9%A3%9E%E8%A1%8C%E5%91%98%E5%90%8C%E6%A1%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041561"
+      "metric": "7045440"
     },
     {
       "title": "U17国足2比4不敌塞尔维亚 无缘16强",
       "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A+%E6%97%A0%E7%BC%9816%E5%BC%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6949148"
+      "metric": "6950363"
     }
   ]
 }
