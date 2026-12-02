@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-02T02:30:36.903Z",
-  "lastAttemptAt": "2026-12-02T02:30:36.903Z",
+  "fetchedAt": "2026-12-02T03:00:40.425Z",
+  "lastAttemptAt": "2026-12-02T03:00:40.425Z",
   "data": [
     {
       "title": "雷克萨斯卖不动了",
       "url": "https://www.baidu.com/s?wd=%E9%9B%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809076"
+      "metric": "7809334"
     },
     {
-      "title": "巴菲特只买过2家中国公司股票",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8F%AA%E4%B9%B0%E8%BF%872%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E8%82%A1%E7%A5%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713008"
+      "title": "巴菲特去世：只把0.5%遗产留给孩子",
+      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%EF%BC%9A%E5%8F%AA%E6%8A%8A0.5%25%E9%81%97%E4%BA%A7%E7%95%99%E7%BB%99%E5%AD%A9%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714557"
     },
     {
       "title": "中国人的三餐四季 正被世界看见",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3+%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616386"
+      "metric": "7615723"
     },
     {
       "title": "影坛传奇迈克尔凯恩去世",
       "url": "https://www.baidu.com/s?wd=%E5%BD%B1%E5%9D%9B%E4%BC%A0%E5%A5%87%E8%BF%88%E5%85%8B%E5%B0%94%E5%87%AF%E6%81%A9%E5%8E%BB%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523031"
+      "metric": "7520334"
     },
     {
       "title": "坏回暖的“大后果”来了",
       "url": "https://www.baidu.com/s?wd=%E5%9D%8F%E5%9B%9E%E6%9A%96%E7%9A%84%E2%80%9C%E5%A4%A7%E5%90%8E%E6%9E%9C%E2%80%9D%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7429309"
+      "metric": "7428957"
     },
     {
       "title": "“股神”巴菲特去世",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331039"
+      "metric": "7333425"
     },
     {
       "title": "巴菲特曾被曝48年不喝白开水",
       "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE%E8%A2%AB%E6%9B%9D48%E5%B9%B4%E4%B8%8D%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238939"
+      "metric": "7231645"
     },
     {
-      "title": "子女需在巴菲特过世后捐1500亿美元",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%90%E5%A5%B3%E9%9C%80%E5%9C%A8%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%BF%87%E4%B8%96%E5%90%8E%E6%8D%901500%E4%BA%BF%E7%BE%8E%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143494"
+      "title": "U17国足遗憾谢幕！队长2次痛哭",
+      "url": "https://www.baidu.com/s?wd=U17%E5%9B%BD%E8%B6%B3%E9%81%97%E6%86%BE%E8%B0%A2%E5%B9%95%EF%BC%81%E9%98%9F%E9%95%BF2%E6%AC%A1%E7%97%9B%E5%93%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140490"
     },
     {
       "title": "董路发声炮轰国少主帅",
       "url": "https://www.baidu.com/s?wd=%E8%91%A3%E8%B7%AF%E5%8F%91%E5%A3%B0%E7%82%AE%E8%BD%B0%E5%9B%BD%E5%B0%91%E4%B8%BB%E5%B8%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048977"
+      "metric": "7045680"
     },
     {
       "title": "曾亮相九三阅兵的无人机来中国航展了",
       "url": "https://www.baidu.com/s?wd=%E6%9B%BE%E4%BA%AE%E7%9B%B8%E4%B9%9D%E4%B8%89%E9%98%85%E5%85%B5%E7%9A%84%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948976"
+      "metric": "6953100"
     }
   ]
 }
