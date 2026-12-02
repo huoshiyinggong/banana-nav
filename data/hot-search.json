@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-02T17:30:32.800Z",
-  "lastAttemptAt": "2026-12-02T17:30:32.800Z",
+  "fetchedAt": "2026-12-02T18:00:46.932Z",
+  "lastAttemptAt": "2026-12-02T18:00:46.932Z",
   "data": [
     {
       "title": "华为超6.1万名员工工资升一等",
       "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E4%B8%BA%E8%B6%856.1%E4%B8%87%E5%90%8D%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808956"
+      "metric": "7809536"
     },
     {
       "title": "沈晓明被查",
       "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713617"
+      "metric": "7713873"
     },
     {
       "title": "这四座城承载读懂中国的时间坐标",
       "url": "https://www.baidu.com/s?wd=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615719"
+      "metric": "7617805"
     },
     {
       "title": "杭州女子48元租到58平廉租房",
       "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519874"
+      "metric": "7520526"
     },
     {
       "title": "50亿“诈骗”案宣判 金龙鱼：坚决不认",
       "url": "https://www.baidu.com/s?wd=50%E4%BA%BF%E2%80%9C%E8%AF%88%E9%AA%97%E2%80%9D%E6%A1%88%E5%AE%A3%E5%88%A4+%E9%87%91%E9%BE%99%E9%B1%BC%EF%BC%9A%E5%9D%9A%E5%86%B3%E4%B8%8D%E8%AE%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425514"
+      "metric": "7427732"
     },
     {
       "title": "杨毅硬刚篮协",
       "url": "https://www.baidu.com/s?wd=%E6%9D%A8%E6%AF%85%E7%A1%AC%E5%88%9A%E7%AF%AE%E5%8D%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332593"
+      "metric": "7331918"
     },
     {
       "title": "中国“机器狼群”亮相珠海航展",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234910"
+      "metric": "7234586"
     },
     {
       "title": "国产取暖小家电在西班牙火了",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139298"
+      "metric": "7136290"
     },
     {
       "title": "“谢娜盗图”引热议 摄影师致歉",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE+%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041899"
+      "metric": "7040566"
     },
     {
       "title": "中办、国办：中小学生每天一节体育课",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946291"
+      "metric": "6951296"
     }
   ]
 }
