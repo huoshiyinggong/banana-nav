@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-03T09:30:34.989Z",
-  "lastAttemptAt": "2026-12-03T09:30:34.989Z",
+  "fetchedAt": "2026-12-03T10:00:44.267Z",
+  "lastAttemptAt": "2026-12-03T10:00:44.267Z",
   "data": [
     {
       "title": "日媒：中国军方罕见点名日本",
       "url": "https://www.baidu.com/s?wd=%E6%97%A5%E5%AA%92%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E6%97%A5%E6%9C%AC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808183"
+      "metric": "7809394"
     },
     {
       "title": "中方回应“黄仁勋承认运芯片到中国”",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E9%BB%84%E4%BB%81%E5%8B%8B%E6%89%BF%E8%AE%A4%E8%BF%90%E8%8A%AF%E7%89%87%E5%88%B0%E4%B8%AD%E5%9B%BD%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712403"
+      "metric": "7713705"
     },
     {
       "title": "让世界看见中国人“好好吃饭”",
       "url": "https://www.baidu.com/s?wd=%E8%AE%A9%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81%E4%B8%AD%E5%9B%BD%E4%BA%BA%E2%80%9C%E5%A5%BD%E5%A5%BD%E5%90%83%E9%A5%AD%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616269"
+      "metric": "7616073"
     },
     {
       "title": "谁在炒作“羊字辈”",
       "url": "https://www.baidu.com/s?wd=%E8%B0%81%E5%9C%A8%E7%82%92%E4%BD%9C%E2%80%9C%E7%BE%8A%E5%AD%97%E8%BE%88%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523122"
+      "metric": "7523486"
     },
     {
       "title": "Prada集团更名为1913集团",
       "url": "https://www.baidu.com/s?wd=Prada%E9%9B%86%E5%9B%A2%E6%9B%B4%E5%90%8D%E4%B8%BA1913%E9%9B%86%E5%9B%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7423604"
+      "metric": "7427347"
     },
     {
       "title": "国产大众CC正式停产",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%A4%A7%E4%BC%97CC%E6%AD%A3%E5%BC%8F%E5%81%9C%E4%BA%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333981"
+      "metric": "7328074"
     },
     {
-      "title": "金正恩参观海河乳品公司品尝牛奶",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E6%B5%B7%E6%B2%B3%E4%B9%B3%E5%93%81%E5%85%AC%E5%8F%B8%E5%93%81%E5%B0%9D%E7%89%9B%E5%A5%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232655"
-    },
-    {
-      "title": "金正恩与夫人逛天津提走一袋特产麻花",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8E%E5%A4%AB%E4%BA%BA%E9%80%9B%E5%A4%A9%E6%B4%A5%E6%8F%90%E8%B5%B0%E4%B8%80%E8%A2%8B%E7%89%B9%E4%BA%A7%E9%BA%BB%E8%8A%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140515"
+      "title": "人工客服“请按0”为何藏得这么深",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%B7%A5%E5%AE%A2%E6%9C%8D%E2%80%9C%E8%AF%B7%E6%8C%890%E2%80%9D%E4%B8%BA%E4%BD%95%E8%97%8F%E5%BE%97%E8%BF%99%E4%B9%88%E6%B7%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232008"
     },
     {
       "title": "“天使面孔”女孩已10岁智力仅1岁",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A4%A9%E4%BD%BF%E9%9D%A2%E5%AD%94%E2%80%9D%E5%A5%B3%E5%AD%A9%E5%B7%B210%E5%B2%81%E6%99%BA%E5%8A%9B%E4%BB%851%E5%B2%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7040449"
+      "metric": "7138678"
     },
     {
-      "title": "全面推行中小学教师交流轮岗",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6945530"
+      "title": "金正恩与夫人逛天津提走一袋特产麻花",
+      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%8E%E5%A4%AB%E4%BA%BA%E9%80%9B%E5%A4%A9%E6%B4%A5%E6%8F%90%E8%B5%B0%E4%B8%80%E8%A2%8B%E7%89%B9%E4%BA%A7%E9%BA%BB%E8%8A%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7042495"
+    },
+    {
+      "title": "女子5万元买老破小靠拆迁赚了60万",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%905%E4%B8%87%E5%85%83%E4%B9%B0%E8%80%81%E7%A0%B4%E5%B0%8F%E9%9D%A0%E6%8B%86%E8%BF%81%E8%B5%9A%E4%BA%8660%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6949972"
     }
   ]
 }
