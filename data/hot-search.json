@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-04T01:01:21.649Z",
-  "lastAttemptAt": "2026-12-04T01:01:21.649Z",
+  "fetchedAt": "2026-12-04T01:30:35.309Z",
+  "lastAttemptAt": "2026-12-04T01:30:35.309Z",
   "data": [
+    {
+      "title": "金正恩结束访华 挥手作别笑容满面",
+      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E7%BB%93%E6%9D%9F%E8%AE%BF%E5%8D%8E+%E6%8C%A5%E6%89%8B%E4%BD%9C%E5%88%AB%E7%AC%91%E5%AE%B9%E6%BB%A1%E9%9D%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808418"
+    },
     {
       "title": "硬气！DeepSeek联手华为",
       "url": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809290"
-    },
-    {
-      "title": "金正恩为何去了天津",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BA%E4%BD%95%E5%8E%BB%E4%BA%86%E5%A4%A9%E6%B4%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714195"
+      "metric": "7713460"
     },
     {
       "title": "“中餐”申遗成功 都经历了什么",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619281"
+      "metric": "7619589"
     },
     {
-      "title": "大额存单上新！多家银行官宣开售",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523297"
+      "title": "国际油价显著下跌",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E6%98%BE%E8%91%97%E4%B8%8B%E8%B7%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7523808"
     },
     {
-      "title": "巩俐张艺谋“忘了初心”？别画地为牢",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E2%80%9C%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83%E2%80%9D%EF%BC%9F%E5%88%AB%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424192"
+      "title": "张恒：羁押1023天最煎熬的是担心家人",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E6%81%92%EF%BC%9A%E7%BE%81%E6%8A%BC1023%E5%A4%A9%E6%9C%80%E7%85%8E%E7%86%AC%E7%9A%84%E6%98%AF%E6%8B%85%E5%BF%83%E5%AE%B6%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7427782"
     },
     {
       "title": "男子吐槽翻盖垃圾桶设计反人类",
       "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%90%90%E6%A7%BD%E7%BF%BB%E7%9B%96%E5%9E%83%E5%9C%BE%E6%A1%B6%E8%AE%BE%E8%AE%A1%E5%8F%8D%E4%BA%BA%E7%B1%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328161"
+      "metric": "7332422"
     },
     {
       "title": "沈晓明被查 曾强调严查衙内腐败",
       "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%BC%BA%E8%B0%83%E4%B8%A5%E6%9F%A5%E8%A1%99%E5%86%85%E8%85%90%E8%B4%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235955"
+      "metric": "7235721"
     },
     {
-      "title": "赵心童1比6惨败张安达无缘8强",
-      "url": "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142200"
+      "title": "《红楼梦》小戏骨们集体“暴力长开”",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E9%9B%86%E4%BD%93%E2%80%9C%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140242"
     },
     {
-      "title": "张展硕回应破世界纪录夺金",
-      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%B1%95%E7%A1%95%E5%9B%9E%E5%BA%94%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046710"
+      "title": "全球年度女运动员收入排行 谷爱凌第4",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E5%B9%B4%E5%BA%A6%E5%A5%B3%E8%BF%90%E5%8A%A8%E5%91%98%E6%94%B6%E5%85%A5%E6%8E%92%E8%A1%8C+%E8%B0%B7%E7%88%B1%E5%87%8C%E7%AC%AC4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7043793"
     },
     {
-      "title": "上手12.7毫米大口径狙击步枪",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%89%8B12.7%E6%AF%AB%E7%B1%B3%E5%A4%A7%E5%8F%A3%E5%BE%84%E7%8B%99%E5%87%BB%E6%AD%A5%E6%9E%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6952932"
+      "title": "人形机器兵亮相 释放什么信号",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E5%BD%A2%E6%9C%BA%E5%99%A8%E5%85%B5%E4%BA%AE%E7%9B%B8+%E9%87%8A%E6%94%BE%E4%BB%80%E4%B9%88%E4%BF%A1%E5%8F%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6945602"
     }
   ]
 }
