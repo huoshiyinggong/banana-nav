@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-03T23:30:30.888Z",
-  "lastAttemptAt": "2026-12-03T23:30:30.888Z",
+  "fetchedAt": "2026-12-04T00:00:39.943Z",
+  "lastAttemptAt": "2026-12-04T00:00:39.943Z",
   "data": [
     {
-      "title": "“五险一金”升级为“六险一金”",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808939"
+      "title": "硬气！DeepSeek联手华为",
+      "url": "https://www.baidu.com/s?wd=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808659"
     },
     {
       "title": "大额存单上新！多家银行官宣开售",
       "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%8A%E6%96%B0%EF%BC%81%E5%A4%9A%E5%AE%B6%E9%93%B6%E8%A1%8C%E5%AE%98%E5%AE%A3%E5%BC%80%E5%94%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714563"
+      "metric": "7712273"
     },
     {
       "title": "“中餐”申遗成功 都经历了什么",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616497"
+      "metric": "7617457"
     },
     {
       "title": "金正恩逛天津 满满的松弛感",
       "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E9%80%9B%E5%A4%A9%E6%B4%A5+%E6%BB%A1%E6%BB%A1%E7%9A%84%E6%9D%BE%E5%BC%9B%E6%84%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522373"
+      "metric": "7522132"
     },
     {
       "title": "日右翼去中国使馆闹事 东京难辞其咎",
       "url": "https://www.baidu.com/s?wd=%E6%97%A5%E5%8F%B3%E7%BF%BC%E5%8E%BB%E4%B8%AD%E5%9B%BD%E4%BD%BF%E9%A6%86%E9%97%B9%E4%BA%8B+%E4%B8%9C%E4%BA%AC%E9%9A%BE%E8%BE%9E%E5%85%B6%E5%92%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425954"
+      "metric": "7428736"
     },
     {
-      "title": "西部第一大省再迎新机场",
-      "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E9%83%A8%E7%AC%AC%E4%B8%80%E5%A4%A7%E7%9C%81%E5%86%8D%E8%BF%8E%E6%96%B0%E6%9C%BA%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7327649"
+      "title": "沈晓明被查 曾强调严查衙内腐败",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5+%E6%9B%BE%E5%BC%BA%E8%B0%83%E4%B8%A5%E6%9F%A5%E8%A1%99%E5%86%85%E8%85%90%E8%B4%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7333922"
     },
     {
-      "title": "金正恩参观天津随行人员一路记笔记",
-      "url": "https://www.baidu.com/s?wd=%E9%87%91%E6%AD%A3%E6%81%A9%E5%8F%82%E8%A7%82%E5%A4%A9%E6%B4%A5%E9%9A%8F%E8%A1%8C%E4%BA%BA%E5%91%98%E4%B8%80%E8%B7%AF%E8%AE%B0%E7%AC%94%E8%AE%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237898"
+      "title": "“五险一金”升级为“六险一金”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BA%94%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D%E5%8D%87%E7%BA%A7%E4%B8%BA%E2%80%9C%E5%85%AD%E9%99%A9%E4%B8%80%E9%87%91%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7238432"
     },
     {
       "title": "赵心童1比6惨败张安达无缘8强",
       "url": "https://www.baidu.com/s?wd=%E8%B5%B5%E5%BF%83%E7%AB%A51%E6%AF%946%E6%83%A8%E8%B4%A5%E5%BC%A0%E5%AE%89%E8%BE%BE%E6%97%A0%E7%BC%988%E5%BC%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142194"
+      "metric": "7137277"
     },
     {
-      "title": "吴宜泽6比5丁俊晖晋级英锦赛8强",
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD6%E6%AF%945%E4%B8%81%E4%BF%8A%E6%99%96%E6%99%8B%E7%BA%A7%E8%8B%B1%E9%94%A6%E8%B5%9B8%E5%BC%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039940"
+      "title": "张展硕回应破世界纪录夺金",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%B1%95%E7%A1%95%E5%9B%9E%E5%BA%94%E7%A0%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7040212"
     },
     {
       "title": "倒计时3天！这些神秘装备即将揭晓",
       "url": "https://www.baidu.com/s?wd=%E5%80%92%E8%AE%A1%E6%97%B63%E5%A4%A9%EF%BC%81%E8%BF%99%E4%BA%9B%E7%A5%9E%E7%A7%98%E8%A3%85%E5%A4%87%E5%8D%B3%E5%B0%86%E6%8F%AD%E6%99%93&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948478"
+      "metric": "6951996"
     }
   ]
 }
