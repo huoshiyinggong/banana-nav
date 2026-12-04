@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-04T10:30:30.025Z",
-  "lastAttemptAt": "2026-12-04T10:30:30.025Z",
+  "fetchedAt": "2026-12-04T11:00:43.947Z",
+  "lastAttemptAt": "2026-12-04T11:00:43.947Z",
   "data": [
     {
       "title": "未来10年 孩子要往这些方向培养",
       "url": "https://www.baidu.com/s?wd=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808920"
+      "metric": "7808998"
     },
     {
-      "title": "蔡天凤案法官：这不是谋杀 是屠杀",
-      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%88%E6%B3%95%E5%AE%98%EF%BC%9A%E8%BF%99%E4%B8%8D%E6%98%AF%E8%B0%8B%E6%9D%80+%E6%98%AF%E5%B1%A0%E6%9D%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713735"
+      "title": "降温可超20℃！多地气温大跳水",
+      "url": "https://www.baidu.com/s?wd=%E9%99%8D%E6%B8%A9%E5%8F%AF%E8%B6%8520%E2%84%83%EF%BC%81%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7711791"
     },
     {
       "title": "中国的三张“身份牌”亮了",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%89%E5%BC%A0%E2%80%9C%E8%BA%AB%E4%BB%BD%E7%89%8C%E2%80%9D%E4%BA%AE%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615994"
+      "metric": "7618954"
     },
     {
-      "title": "官方回应卖个人闲置品要交税",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E5%8D%96%E4%B8%AA%E4%BA%BA%E9%97%B2%E7%BD%AE%E5%93%81%E8%A6%81%E4%BA%A4%E7%A8%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522320"
+      "title": "微信读书回应大量账号被封",
+      "url": "https://www.baidu.com/s?wd=%E5%BE%AE%E4%BF%A1%E8%AF%BB%E4%B9%A6%E5%9B%9E%E5%BA%94%E5%A4%A7%E9%87%8F%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7520480"
     },
     {
-      "title": "近百名挑山工抬1.5吨变压器上泰山",
-      "url": "https://www.baidu.com/s?wd=%E8%BF%91%E7%99%BE%E5%90%8D%E6%8C%91%E5%B1%B1%E5%B7%A5%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426249"
-    },
-    {
-      "title": "“南天门计划”将亮相珠海航展",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%97%E5%A4%A9%E9%97%A8%E8%AE%A1%E5%88%92%E2%80%9D%E5%B0%86%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328225"
-    },
-    {
-      "title": "中国中小学幼儿园教师1577万人",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235261"
-    },
-    {
-      "title": "黎姿改名马黎珈而冠夫姓",
-      "url": "https://www.baidu.com/s?wd=%E9%BB%8E%E5%A7%BF%E6%94%B9%E5%90%8D%E9%A9%AC%E9%BB%8E%E7%8F%88%E8%80%8C%E5%86%A0%E5%A4%AB%E5%A7%93&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140872"
-    },
-    {
-      "title": "许家印案 进入候选名单",
-      "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E5%AE%B6%E5%8D%B0%E6%A1%88+%E8%BF%9B%E5%85%A5%E5%80%99%E9%80%89%E5%90%8D%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043290"
+      "title": "87版《红楼梦》遭低俗改编",
+      "url": "https://www.baidu.com/s?wd=87%E7%89%88%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E9%81%AD%E4%BD%8E%E4%BF%97%E6%94%B9%E7%BC%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7424055"
     },
     {
       "title": "歼-20A一出场就是满屏压迫感",
       "url": "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E4%B8%80%E5%87%BA%E5%9C%BA%E5%B0%B1%E6%98%AF%E6%BB%A1%E5%B1%8F%E5%8E%8B%E8%BF%AB%E6%84%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948356"
+      "metric": "7333402"
+    },
+    {
+      "title": "黄仁勋听证会遭炮轰 特朗普声援",
+      "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E7%82%AE%E8%BD%B0+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E6%8F%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7238798"
+    },
+    {
+      "title": "网红脆皮捏捏火了",
+      "url": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7139588"
+    },
+    {
+      "title": "中国中小学幼儿园教师1577万人",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E6%95%99%E5%B8%881577%E4%B8%87%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7041699"
+    },
+    {
+      "title": "《两京十五日》豆瓣6.6分",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E8%B1%86%E7%93%A36.6%E5%88%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6950325"
     }
   ]
 }
