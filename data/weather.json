@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-05T22:00:40.974Z",
-  "lastAttemptAt": "2026-12-05T22:00:40.974Z",
+  "fetchedAt": "2026-12-05T22:50:41.518Z",
+  "lastAttemptAt": "2026-12-05T22:50:41.518Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
