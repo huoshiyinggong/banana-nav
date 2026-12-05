@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-05T01:30:39.394Z",
-  "lastAttemptAt": "2026-12-05T01:30:39.394Z",
+  "fetchedAt": "2026-12-05T02:00:40.064Z",
+  "lastAttemptAt": "2026-12-05T02:00:40.064Z",
   "data": [
+    {
+      "title": "歼-35A当着全场记者的镜头隐身消失",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-35A%E5%BD%93%E7%9D%80%E5%85%A8%E5%9C%BA%E8%AE%B0%E8%80%85%E7%9A%84%E9%95%9C%E5%A4%B4%E9%9A%90%E8%BA%AB%E6%B6%88%E5%A4%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7809485"
+    },
     {
       "title": "海军三型主战舰艇抵达珠海",
       "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808944"
-    },
-    {
-      "title": "小林制药毒保健品已致数百人死亡",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7711870"
+      "metric": "7712885"
     },
     {
       "title": "从“世界工厂”到“方案提供者”",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618114"
+      "metric": "7618067"
     },
     {
       "title": "沈海高速一隧道发生事故致22死",
       "url": "https://www.baidu.com/s?wd=%E6%B2%88%E6%B5%B7%E9%AB%98%E9%80%9F%E4%B8%80%E9%9A%A7%E9%81%93%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%E8%87%B422%E6%AD%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7524298"
+      "metric": "7520031"
     },
     {
       "title": "村民捡到长着猴脸的幼鸟",
       "url": "https://www.baidu.com/s?wd=%E6%9D%91%E6%B0%91%E6%8D%A1%E5%88%B0%E9%95%BF%E7%9D%80%E7%8C%B4%E8%84%B8%E7%9A%84%E5%B9%BC%E9%B8%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424857"
+      "metric": "7425035"
     },
     {
-      "title": "妈妈以后两眼一睁就是包饺子",
-      "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332171"
+      "title": "小林制药毒保健品已致数百人死亡",
+      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7331232"
     },
     {
       "title": "055型导弹驱逐舰上新啦",
       "url": "https://www.baidu.com/s?wd=055%E5%9E%8B%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E4%B8%8A%E6%96%B0%E5%95%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236056"
+      "metric": "7233483"
     },
     {
       "title": "高圆圆：这么近这么亲 周末到天津",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%9C%86%E5%9C%86%EF%BC%9A%E8%BF%99%E4%B9%88%E8%BF%91%E8%BF%99%E4%B9%88%E4%BA%B2+%E5%91%A8%E6%9C%AB%E5%88%B0%E5%A4%A9%E6%B4%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7141223"
+      "metric": "7137539"
     },
     {
-      "title": "蔡天凤丈夫和继父听到裁决失声痛哭",
-      "url": "https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7047938"
+      "title": "妈妈以后两眼一睁就是包饺子",
+      "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7046425"
     },
     {
       "title": "183舰正式亮相中国航展",
       "url": "https://www.baidu.com/s?wd=183%E8%88%B0%E6%AD%A3%E5%BC%8F%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951866"
+      "metric": "6944655"
     }
   ]
 }
