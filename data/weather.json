@@ -1,31 +1,31 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-05T04:00:39.105Z",
-  "lastAttemptAt": "2026-12-05T04:00:39.105Z",
+  "fetchedAt": "2026-12-05T05:00:38.846Z",
+  "lastAttemptAt": "2026-12-05T05:00:38.846Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
       "temp": "26",
-      "feelsLike": "27",
+      "feelsLike": "28",
       "text": "阴",
       "icon": "104",
-      "obsTime": "2026-12-05T11:48+08:00",
-      "windDir": "东风",
+      "obsTime": "2026-12-05T12:48+08:00",
+      "windDir": "东北风",
       "windScale": "3",
-      "windSpeed": "19",
-      "humidity": "78",
-      "precip": "0.4",
-      "pressure": "1008",
+      "windSpeed": "14",
+      "humidity": "75",
+      "precip": "0.0",
+      "pressure": "1007",
       "vis": "30",
       "cloud": "91",
       "dew": "7"
     },
     "range": {
       "min": "24",
-      "max": "29"
+      "max": "28"
     },
     "daily": [
       {
@@ -34,7 +34,7 @@
         "text": "小雨",
         "icon": "305",
         "tempMin": "24",
-        "tempMax": "29",
+        "tempMax": "28",
         "sunrise": "06:49",
         "sunset": "17:38",
         "humidity": "92",
@@ -75,7 +75,7 @@
         "label": "周二",
         "text": "雷阵雨",
         "icon": "302",
-        "tempMin": "22",
+        "tempMin": "24",
         "tempMax": "28",
         "sunrise": "06:51",
         "sunset": "17:39",
@@ -104,7 +104,7 @@
         "text": "小雨",
         "icon": "305",
         "tempMin": "15",
-        "tempMax": "23",
+        "tempMax": "21",
         "sunrise": "06:53",
         "sunset": "17:39",
         "humidity": "74",
@@ -115,9 +115,9 @@
       {
         "date": "2026-12-11",
         "label": "周五",
-        "text": "大雨",
-        "icon": "307",
-        "tempMin": "15",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "14",
         "tempMax": "18",
         "sunrise": "06:53",
         "sunset": "17:40",
@@ -161,7 +161,7 @@
         "label": "周二",
         "text": "雷阵雨",
         "icon": "302",
-        "tempMin": "22",
+        "tempMin": "24",
         "tempMax": "28",
         "sunrise": "06:51",
         "sunset": "17:39",
@@ -190,7 +190,7 @@
         "text": "小雨",
         "icon": "305",
         "tempMin": "15",
-        "tempMax": "23",
+        "tempMax": "21",
         "sunrise": "06:53",
         "sunset": "17:39",
         "humidity": "74",
@@ -201,9 +201,9 @@
       {
         "date": "2026-12-11",
         "label": "周五",
-        "text": "大雨",
-        "icon": "307",
-        "tempMin": "15",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "14",
         "tempMax": "18",
         "sunrise": "06:53",
         "sunset": "17:40",
@@ -215,16 +215,10 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-05T13:00+08:00",
-        "temp": "26",
-        "icon": "101",
-        "text": "多云"
-      },
-      {
         "fxTime": "2026-12-05T14:00+08:00",
         "temp": "27",
-        "icon": "305",
-        "text": "小雨"
+        "icon": "101",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-05T15:00+08:00",
@@ -357,9 +351,15 @@
         "temp": "28",
         "icon": "101",
         "text": "多云"
+      },
+      {
+        "fxTime": "2026-12-06T13:00+08:00",
+        "temp": "28",
+        "icon": "101",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-12-05T12:00+08:00",
+    "updateTime": "2026-12-05T12:54+08:00",
     "refer": {
       "sources": [
         "QWeather"
