@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-05T21:00:43.439Z",
-  "lastAttemptAt": "2026-12-05T21:00:43.439Z",
+  "fetchedAt": "2026-12-05T21:30:32.071Z",
+  "lastAttemptAt": "2026-12-05T21:30:32.071Z",
   "data": [
     {
       "title": "“生1个奖励1万 生10个奖励10万”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808884"
+      "metric": "7808177"
     },
     {
       "title": "最帅保洁大叔入职4A级景区",
       "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%B8%85%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C4A%E7%BA%A7%E6%99%AF%E5%8C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713723"
+      "metric": "7713611"
     },
     {
       "title": "世界最快高铁列车完成设计定型",
       "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619216"
+      "metric": "7619422"
     },
     {
       "title": "有参照物才知道万吨级导弹驱逐舰多大",
       "url": "https://www.baidu.com/s?wd=%E6%9C%89%E5%8F%82%E7%85%A7%E7%89%A9%E6%89%8D%E7%9F%A5%E9%81%93%E4%B8%87%E5%90%A8%E7%BA%A7%E5%AF%BC%E5%BC%B9%E9%A9%B1%E9%80%90%E8%88%B0%E5%A4%9A%E5%A4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521506"
+      "metric": "7520363"
     },
     {
       "title": "田曦薇获尖叫女演员奖",
       "url": "https://www.baidu.com/s?wd=%E7%94%B0%E6%9B%A6%E8%96%87%E8%8E%B7%E5%B0%96%E5%8F%AB%E5%A5%B3%E6%BC%94%E5%91%98%E5%A5%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424883"
+      "metric": "7425335"
     },
     {
       "title": "陆毅女儿出道首秀",
       "url": "https://www.baidu.com/s?wd=%E9%99%86%E6%AF%85%E5%A5%B3%E5%84%BF%E5%87%BA%E9%81%93%E9%A6%96%E7%A7%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332556"
+      "metric": "7332688"
     },
     {
       "title": "遭围殴身亡华人厨师每天工作超11小时",
       "url": "https://www.baidu.com/s?wd=%E9%81%AD%E5%9B%B4%E6%AE%B4%E8%BA%AB%E4%BA%A1%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E6%AF%8F%E5%A4%A9%E5%B7%A5%E4%BD%9C%E8%B6%8511%E5%B0%8F%E6%97%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235098"
-    },
-    {
-      "title": "“机器虎”亮相中国航展",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9C%BA%E5%99%A8%E8%99%8E%E2%80%9D%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7141934"
-    },
-    {
-      "title": "国务院安委会对福建隧道火灾挂牌督办",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046721"
+      "metric": "7232966"
     },
     {
       "title": "父母给精神发育迟滞女儿留千万遗产",
       "url": "https://www.baidu.com/s?wd=%E7%88%B6%E6%AF%8D%E7%BB%99%E7%B2%BE%E7%A5%9E%E5%8F%91%E8%82%B2%E8%BF%9F%E6%BB%9E%E5%A5%B3%E5%84%BF%E7%95%99%E5%8D%83%E4%B8%87%E9%81%97%E4%BA%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6953168"
+      "metric": "7136900"
+    },
+    {
+      "title": "国务院安委会对福建隧道火灾挂牌督办",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7044184"
+    },
+    {
+      "title": "李乃文胡军内场“闹掰”",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E8%83%A1%E5%86%9B%E5%86%85%E5%9C%BA%E2%80%9C%E9%97%B9%E6%8E%B0%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6949234"
     }
   ]
 }
