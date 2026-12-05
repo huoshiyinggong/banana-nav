@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-05T13:00:36.764Z",
-  "lastAttemptAt": "2026-12-05T13:00:36.764Z",
+  "fetchedAt": "2026-12-05T13:30:30.759Z",
+  "lastAttemptAt": "2026-12-05T13:30:30.759Z",
   "data": [
     {
       "title": "暴雨暴雪来了！大降温",
       "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%A8%E6%9A%B4%E9%9B%AA%E6%9D%A5%E4%BA%86%EF%BC%81%E5%A4%A7%E9%99%8D%E6%B8%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809004"
+      "metric": "7808567"
     },
     {
-      "title": "小区禁止外卖上楼 机器人送1次0.99元",
-      "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E5%8C%BA%E7%A6%81%E6%AD%A2%E5%A4%96%E5%8D%96%E4%B8%8A%E6%A5%BC+%E6%9C%BA%E5%99%A8%E4%BA%BA%E9%80%811%E6%AC%A10.99%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714464"
+      "title": "“生1个奖励1万 生10个奖励10万”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%9F1%E4%B8%AA%E5%A5%96%E5%8A%B11%E4%B8%87+%E7%94%9F10%E4%B8%AA%E5%A5%96%E5%8A%B110%E4%B8%87%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7712027"
     },
     {
       "title": "世界最快高铁列车完成设计定型",
       "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617121"
+      "metric": "7616691"
     },
     {
-      "title": "沈腾和白鹿像过年来串亲戚的",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%88%E8%85%BE%E5%92%8C%E7%99%BD%E9%B9%BF%E5%83%8F%E8%BF%87%E5%B9%B4%E6%9D%A5%E4%B8%B2%E4%BA%B2%E6%88%9A%E7%9A%84&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521949"
+      "title": "王楚钦爆冲名场面",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E7%88%86%E5%86%B2%E5%90%8D%E5%9C%BA%E9%9D%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7523832"
     },
     {
       "title": "国乒将与日本争冠",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%B9%92%E5%B0%86%E4%B8%8E%E6%97%A5%E6%9C%AC%E4%BA%89%E5%86%A0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7423736"
+      "metric": "7424438"
     },
     {
-      "title": "独居女孩遇害：房东2天后发现异常报警",
-      "url": "https://www.baidu.com/s?wd=%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E9%81%87%E5%AE%B3%EF%BC%9A%E6%88%BF%E4%B8%9C2%E5%A4%A9%E5%90%8E%E5%8F%91%E7%8E%B0%E5%BC%82%E5%B8%B8%E6%8A%A5%E8%AD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328784"
+      "title": "女明星不一定要穿裙子一样漂亮",
+      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E6%98%8E%E6%98%9F%E4%B8%8D%E4%B8%80%E5%AE%9A%E8%A6%81%E7%A9%BF%E8%A3%99%E5%AD%90%E4%B8%80%E6%A0%B7%E6%BC%82%E4%BA%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7334278"
     },
     {
-      "title": "L-15E高级教练机“回娘家”",
-      "url": "https://www.baidu.com/s?wd=L-15E%E9%AB%98%E7%BA%A7%E6%95%99%E7%BB%83%E6%9C%BA%E2%80%9C%E5%9B%9E%E5%A8%98%E5%AE%B6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234910"
+      "title": "上班开歼-35还是运-20",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E7%8F%AD%E5%BC%80%E6%AD%BC-35%E8%BF%98%E6%98%AF%E8%BF%90-20&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232905"
     },
     {
-      "title": "“山野系男明星”越来越多",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B1%B1%E9%87%8E%E7%B3%BB%E7%94%B7%E6%98%8E%E6%98%9F%E2%80%9D%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139204"
+      "title": "甲亢哥现身上海外滩打太极",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E7%8E%B0%E8%BA%AB%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E6%89%93%E5%A4%AA%E6%9E%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7135335"
     },
     {
       "title": "国务院安委会对福建隧道火灾挂牌督办",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E5%AF%B9%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E7%81%AB%E7%81%BE%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048873"
+      "metric": "7045433"
     },
     {
       "title": "林允造型被调侃像扑棱蛾子",
       "url": "https://www.baidu.com/s?wd=%E6%9E%97%E5%85%81%E9%80%A0%E5%9E%8B%E8%A2%AB%E8%B0%83%E4%BE%83%E5%83%8F%E6%89%91%E6%A3%B1%E8%9B%BE%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948816"
+      "metric": "6944887"
     }
   ]
 }
