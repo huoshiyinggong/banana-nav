@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-06T17:00:36.044Z",
-  "lastAttemptAt": "2026-12-06T17:00:36.044Z",
+  "fetchedAt": "2026-12-06T17:30:27.962Z",
+  "lastAttemptAt": "2026-12-06T17:30:27.962Z",
   "data": [
     {
       "title": "四连冠！国乒8比1力克日本",
       "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E8%BF%9E%E5%86%A0%EF%BC%81%E5%9B%BD%E4%B9%928%E6%AF%941%E5%8A%9B%E5%85%8B%E6%97%A5%E6%9C%AC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807966"
+      "metric": "7808783"
     },
     {
       "title": "杭州12月气温31°C 西湖边上演乱穿衣",
       "url": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E12%E6%9C%88%E6%B0%94%E6%B8%A931%C2%B0C+%E8%A5%BF%E6%B9%96%E8%BE%B9%E4%B8%8A%E6%BC%94%E4%B9%B1%E7%A9%BF%E8%A1%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712472"
+      "metric": "7712279"
     },
     {
       "title": "蓝天上的答卷",
       "url": "https://www.baidu.com/s?wd=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615777"
+      "metric": "7617135"
     },
     {
       "title": "你在南方艳阳高照 我在北方大雪纷飞",
       "url": "https://www.baidu.com/s?wd=%E4%BD%A0%E5%9C%A8%E5%8D%97%E6%96%B9%E8%89%B3%E9%98%B3%E9%AB%98%E7%85%A7+%E6%88%91%E5%9C%A8%E5%8C%97%E6%96%B9%E5%A4%A7%E9%9B%AA%E7%BA%B7%E9%A3%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522866"
+      "metric": "7522713"
     },
     {
       "title": "王楚钦打崩张本智和",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%89%93%E5%B4%A9%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427157"
+      "metric": "7427708"
     },
     {
       "title": "机器狼狼窝将展出",
       "url": "https://www.baidu.com/s?wd=%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%8B%BC%E7%AA%9D%E5%B0%86%E5%B1%95%E5%87%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332676"
-    },
-    {
-      "title": "浪琴向赵丽颖道歉",
-      "url": "https://www.baidu.com/s?wd=%E6%B5%AA%E7%90%B4%E5%90%91%E8%B5%B5%E4%B8%BD%E9%A2%96%E9%81%93%E6%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236255"
-    },
-    {
-      "title": "大同强降雪 红墙飞檐美如水墨画",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%90%8C%E5%BC%BA%E9%99%8D%E9%9B%AA+%E7%BA%A2%E5%A2%99%E9%A3%9E%E6%AA%90%E7%BE%8E%E5%A6%82%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7135756"
+      "metric": "7328705"
     },
     {
       "title": "1岁4个月娃乘车偶遇满车人民子弟兵",
       "url": "https://www.baidu.com/s?wd=1%E5%B2%814%E4%B8%AA%E6%9C%88%E5%A8%83%E4%B9%98%E8%BD%A6%E5%81%B6%E9%81%87%E6%BB%A1%E8%BD%A6%E4%BA%BA%E6%B0%91%E5%AD%90%E5%BC%9F%E5%85%B5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043561"
+      "metric": "7233859"
+    },
+    {
+      "title": "大同强降雪 红墙飞檐美如水墨画",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%90%8C%E5%BC%BA%E9%99%8D%E9%9B%AA+%E7%BA%A2%E5%A2%99%E9%A3%9E%E6%AA%90%E7%BE%8E%E5%A6%82%E6%B0%B4%E5%A2%A8%E7%94%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7135903"
+    },
+    {
+      "title": "天安门武警雪中站成最美风景",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A9%E5%AE%89%E9%97%A8%E6%AD%A6%E8%AD%A6%E9%9B%AA%E4%B8%AD%E7%AB%99%E6%88%90%E6%9C%80%E7%BE%8E%E9%A3%8E%E6%99%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7047385"
     },
     {
       "title": "斯诺克要成我们的新国球了吗",
       "url": "https://www.baidu.com/s?wd=%E6%96%AF%E8%AF%BA%E5%85%8B%E8%A6%81%E6%88%90%E6%88%91%E4%BB%AC%E7%9A%84%E6%96%B0%E5%9B%BD%E7%90%83%E4%BA%86%E5%90%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946509"
+      "metric": "6947636"
     }
   ]
 }
