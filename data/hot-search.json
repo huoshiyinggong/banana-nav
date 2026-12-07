@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-07T07:00:42.328Z",
-  "lastAttemptAt": "2026-12-07T07:00:42.328Z",
+  "fetchedAt": "2026-12-07T07:30:31.304Z",
+  "lastAttemptAt": "2026-12-07T07:30:31.304Z",
   "data": [
     {
       "title": "官方证实：梁杰财是中国公民",
       "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E8%AF%81%E5%AE%9E%EF%BC%9A%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808888"
+      "metric": "7808851"
     },
     {
       "title": "107个快递薅光老人养老钱",
       "url": "https://www.baidu.com/s?wd=107%E4%B8%AA%E5%BF%AB%E9%80%92%E8%96%85%E5%85%89%E8%80%81%E4%BA%BA%E5%85%BB%E8%80%81%E9%92%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712723"
+      "metric": "7714223"
     },
     {
       "title": "中国航展三十年的变与不变",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%B8%89%E5%8D%81%E5%B9%B4%E7%9A%84%E5%8F%98%E4%B8%8E%E4%B8%8D%E5%8F%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618827"
+      "metric": "7618045"
     },
     {
-      "title": "特朗普批准为梁杰财家属发放签证",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E5%8F%91%E6%94%BE%E7%AD%BE%E8%AF%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523043"
+      "title": "视频还原华人厨师地铁遭袭经过",
+      "url": "https://www.baidu.com/s?wd=%E8%A7%86%E9%A2%91%E8%BF%98%E5%8E%9F%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%9C%B0%E9%93%81%E9%81%AD%E8%A2%AD%E7%BB%8F%E8%BF%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7521808"
     },
     {
-      "title": "中国商飞航展首日拿下超200架订单",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%95%86%E9%A3%9E%E8%88%AA%E5%B1%95%E9%A6%96%E6%97%A5%E6%8B%BF%E4%B8%8B%E8%B6%85200%E6%9E%B6%E8%AE%A2%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428776"
+      "title": "歼-20A战机 眨眼没",
+      "url": "https://www.baidu.com/s?wd=%E6%AD%BC-20A%E6%88%98%E6%9C%BA+%E7%9C%A8%E7%9C%BC%E6%B2%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7426521"
     },
     {
       "title": "中央政治局会议研究2027年经济工作",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E7%A0%94%E7%A9%B62027%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331696"
-    },
-    {
-      "title": "特朗普回应华人厨师被殴身亡",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7233503"
-    },
-    {
-      "title": "中国航展开幕日高燃混剪",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E5%BC%80%E5%B9%95%E6%97%A5%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137028"
+      "metric": "7331533"
     },
     {
       "title": "沙特球员一脚踢飞老鼠染红",
       "url": "https://www.baidu.com/s?wd=%E6%B2%99%E7%89%B9%E7%90%83%E5%91%98%E4%B8%80%E8%84%9A%E8%B8%A2%E9%A3%9E%E8%80%81%E9%BC%A0%E6%9F%93%E7%BA%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046122"
+      "metric": "7234121"
+    },
+    {
+      "title": "中国航展开幕日高燃混剪",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E5%BC%80%E5%B9%95%E6%97%A5%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7141144"
     },
     {
       "title": "教育部：中小学幼儿园100%设置护学岗",
       "url": "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951942"
+      "metric": "7040304"
+    },
+    {
+      "title": "米粒影业宣布倒闭",
+      "url": "https://www.baidu.com/s?wd=%E7%B1%B3%E7%B2%92%E5%BD%B1%E4%B8%9A%E5%AE%A3%E5%B8%83%E5%80%92%E9%97%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6944679"
     }
   ]
 }
