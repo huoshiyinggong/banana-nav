@@ -1,25 +1,25 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-08T02:30:33.620Z",
-  "lastAttemptAt": "2026-12-08T02:30:33.620Z",
+  "fetchedAt": "2026-12-08T03:00:39.246Z",
+  "lastAttemptAt": "2026-12-08T03:00:39.246Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
       "temp": "24",
-      "feelsLike": "25",
-      "text": "阴",
-      "icon": "104",
-      "obsTime": "2026-12-08T10:05+08:00",
-      "windDir": "东风",
+      "feelsLike": "23",
+      "text": "阵雨",
+      "icon": "300",
+      "obsTime": "2026-12-08T10:37+08:00",
+      "windDir": "东北风",
       "windScale": "2",
       "windSpeed": "9",
-      "humidity": "92",
+      "humidity": "93",
       "precip": "2.5",
       "pressure": "1007",
-      "vis": "29",
+      "vis": "20",
       "cloud": "91",
       "dew": "7"
     },
@@ -215,12 +215,6 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-08T11:00+08:00",
-        "temp": "25",
-        "icon": "101",
-        "text": "多云"
-      },
-      {
         "fxTime": "2026-12-08T12:00+08:00",
         "temp": "26",
         "icon": "101",
@@ -357,9 +351,15 @@
         "temp": "25",
         "icon": "305",
         "text": "小雨"
+      },
+      {
+        "fxTime": "2026-12-09T11:00+08:00",
+        "temp": "25",
+        "icon": "305",
+        "text": "小雨"
       }
     ],
-    "updateTime": "2026-12-08T10:27+08:00",
+    "updateTime": "2026-12-08T10:53+08:00",
     "refer": {
       "sources": [
         "QWeather"
