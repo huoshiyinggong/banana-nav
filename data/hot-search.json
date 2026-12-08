@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-08T14:30:32.351Z",
-  "lastAttemptAt": "2026-12-08T14:30:32.351Z",
+  "fetchedAt": "2026-12-08T15:00:42.624Z",
+  "lastAttemptAt": "2026-12-08T15:00:42.624Z",
   "data": [
     {
       "title": "纽约又有2名亚裔遇袭",
       "url": "https://www.baidu.com/s?wd=%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808024"
+      "metric": "7808611"
     },
     {
-      "title": "学生盛两碗米饭被批“重大违纪”",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E7%94%9F%E7%9B%9B%E4%B8%A4%E7%A2%97%E7%B1%B3%E9%A5%AD%E8%A2%AB%E6%89%B9%E2%80%9C%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714077"
+      "title": "机票跌成“地板价”",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E2%80%9C%E5%9C%B0%E6%9D%BF%E4%BB%B7%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714579"
     },
     {
       "title": "6组数据 看懂2026中国经济新态势",
       "url": "https://www.baidu.com/s?wd=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616445"
+      "metric": "7617151"
     },
     {
-      "title": "梁杰财案12岁嫌疑人现状",
-      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8812%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E7%8E%B0%E7%8A%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7524349"
+      "title": "“养了128个人”不是霸座的理由",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%BB%E4%BA%86128%E4%B8%AA%E4%BA%BA%E2%80%9D%E4%B8%8D%E6%98%AF%E9%9C%B8%E5%BA%A7%E7%9A%84%E7%90%86%E7%94%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7522006"
+    },
+    {
+      "title": "郑州一30多年老店提前俩月放假过年",
+      "url": "https://www.baidu.com/s?wd=%E9%83%91%E5%B7%9E%E4%B8%8030%E5%A4%9A%E5%B9%B4%E8%80%81%E5%BA%97%E6%8F%90%E5%89%8D%E4%BF%A9%E6%9C%88%E6%94%BE%E5%81%87%E8%BF%87%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7428842"
     },
     {
       "title": "珠海原市长被开除党籍：使用假身份证",
       "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E5%8E%9F%E5%B8%82%E9%95%BF%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D%EF%BC%9A%E4%BD%BF%E7%94%A8%E5%81%87%E8%BA%AB%E4%BB%BD%E8%AF%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426736"
-    },
-    {
-      "title": "586元实体店买的衣服直播间仅售499元",
-      "url": "https://www.baidu.com/s?wd=586%E5%85%83%E5%AE%9E%E4%BD%93%E5%BA%97%E4%B9%B0%E7%9A%84%E8%A1%A3%E6%9C%8D%E7%9B%B4%E6%92%AD%E9%97%B4%E4%BB%85%E5%94%AE499%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328104"
+      "metric": "7329008"
     },
     {
       "title": "多部门介入调查顺丰“货到付款”乱象",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E8%B0%83%E6%9F%A5%E9%A1%BA%E4%B8%B0%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%B9%B1%E8%B1%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237884"
+      "metric": "7232611"
     },
     {
-      "title": "退休金流向网课直播间",
-      "url": "https://www.baidu.com/s?wd=%E9%80%80%E4%BC%91%E9%87%91%E6%B5%81%E5%90%91%E7%BD%91%E8%AF%BE%E7%9B%B4%E6%92%AD%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143072"
+      "title": "新版《傲慢与偏见》翻车",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%89%88%E3%80%8A%E5%82%B2%E6%85%A2%E4%B8%8E%E5%81%8F%E8%A7%81%E3%80%8B%E7%BF%BB%E8%BD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140225"
     },
     {
-      "title": "一张薄膜有望解决全球变暖",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E8%96%84%E8%86%9C%E6%9C%89%E6%9C%9B%E8%A7%A3%E5%86%B3%E5%85%A8%E7%90%83%E5%8F%98%E6%9A%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046545"
+      "title": "梁杰财案12岁嫌疑人现状",
+      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8812%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E7%8E%B0%E7%8A%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7047014"
     },
     {
-      "title": "豆瓣9.2分神剧《信号》续集播出",
-      "url": "https://www.baidu.com/s?wd=%E8%B1%86%E7%93%A39.2%E5%88%86%E7%A5%9E%E5%89%A7%E3%80%8A%E4%BF%A1%E5%8F%B7%E3%80%8B%E7%BB%AD%E9%9B%86%E6%92%AD%E5%87%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948046"
+      "title": "珠海航展现场带路“小黄车”太抢镜了",
+      "url": "https://www.baidu.com/s?wd=%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA%E5%B8%A6%E8%B7%AF%E2%80%9C%E5%B0%8F%E9%BB%84%E8%BD%A6%E2%80%9D%E5%A4%AA%E6%8A%A2%E9%95%9C%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6953135"
     }
   ]
 }
