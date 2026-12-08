@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-08T21:00:40.197Z",
-  "lastAttemptAt": "2026-12-08T21:00:40.197Z",
+  "fetchedAt": "2026-12-08T22:00:44.686Z",
+  "lastAttemptAt": "2026-12-08T22:00:44.686Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
@@ -12,20 +12,20 @@
       "feelsLike": "24",
       "text": "小雨",
       "icon": "305",
-      "obsTime": "2026-12-09T04:48+08:00",
+      "obsTime": "2026-12-09T05:37+08:00",
       "windDir": "东风",
       "windScale": "2",
-      "windSpeed": "9",
-      "humidity": "89",
-      "precip": "2.3",
+      "windSpeed": "6",
+      "humidity": "93",
+      "precip": "10.3",
       "pressure": "1004",
-      "vis": "9",
-      "cloud": "91",
+      "vis": "7",
+      "cloud": "99",
       "dew": "7"
     },
     "range": {
       "min": "16",
-      "max": "25"
+      "max": "24"
     },
     "daily": [
       {
@@ -34,7 +34,7 @@
         "text": "中雨",
         "icon": "306",
         "tempMin": "16",
-        "tempMax": "25",
+        "tempMax": "24",
         "sunrise": "06:52",
         "sunset": "17:39",
         "humidity": "82",
@@ -215,12 +215,6 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-09T06:00+08:00",
-        "temp": "24",
-        "icon": "302",
-        "text": "雷阵雨"
-      },
-      {
         "fxTime": "2026-12-09T07:00+08:00",
         "temp": "24",
         "icon": "302",
@@ -357,9 +351,15 @@
         "temp": "17",
         "icon": "305",
         "text": "小雨"
+      },
+      {
+        "fxTime": "2026-12-10T06:00+08:00",
+        "temp": "17",
+        "icon": "305",
+        "text": "小雨"
       }
     ],
-    "updateTime": "2026-12-09T04:59+08:00",
+    "updateTime": "2026-12-09T05:52+08:00",
     "refer": {
       "sources": [
         "QWeather"
