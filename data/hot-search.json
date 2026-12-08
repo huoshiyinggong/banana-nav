@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-08T00:44:10.052Z",
-  "lastAttemptAt": "2026-12-08T00:44:10.052Z",
+  "fetchedAt": "2026-12-08T01:00:40.269Z",
+  "lastAttemptAt": "2026-12-08T01:00:40.269Z",
   "data": [
     {
       "title": "中央定调2027年经济 释放重要信号",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809358"
+      "metric": "7808186"
     },
     {
       "title": "司机高速路上开智驾睡觉冲进施工区",
       "url": "https://www.baidu.com/s?wd=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712257"
+      "metric": "7713134"
     },
     {
       "title": "多地迎“雪假” 学生怎么过",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619406"
+      "metric": "7617093"
     },
     {
-      "title": "中方强烈谴责巴基斯坦恐袭事件",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520472"
+      "title": "近3000亿元“红包”落地近半",
+      "url": "https://www.baidu.com/s?wd=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7519830"
+    },
+    {
+      "title": "3.8万余份孕妇血样被非法走私出境",
+      "url": "https://www.baidu.com/s?wd=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7423930"
     },
     {
       "title": "75岁硬核奶奶称年轻30岁能飞运-20",
       "url": "https://www.baidu.com/s?wd=75%E5%B2%81%E7%A1%AC%E6%A0%B8%E5%A5%B6%E5%A5%B6%E7%A7%B0%E5%B9%B4%E8%BD%BB30%E5%B2%81%E8%83%BD%E9%A3%9E%E8%BF%90-20&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424487"
-    },
-    {
-      "title": "中国30年前是买家 30年后是卖家",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD30%E5%B9%B4%E5%89%8D%E6%98%AF%E4%B9%B0%E5%AE%B6+30%E5%B9%B4%E5%90%8E%E6%98%AF%E5%8D%96%E5%AE%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333909"
-    },
-    {
-      "title": "美股收盘：英伟达连跌4天收跌5.72%",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%BF%9E%E8%B7%8C4%E5%A4%A9%E6%94%B6%E8%B7%8C5.72%25&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237619"
-    },
-    {
-      "title": "贾玲短视频账号停更10个月",
-      "url": "https://www.baidu.com/s?wd=%E8%B4%BE%E7%8E%B2%E7%9F%AD%E8%A7%86%E9%A2%91%E8%B4%A6%E5%8F%B7%E5%81%9C%E6%9B%B410%E4%B8%AA%E6%9C%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143086"
+      "metric": "7334084"
     },
     {
       "title": "特斯拉市值一夜蒸发1.1万亿元",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89%E5%B8%82%E5%80%BC%E4%B8%80%E5%A4%9C%E8%92%B8%E5%8F%911.1%E4%B8%87%E4%BA%BF%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039716"
+      "metric": "7233795"
     },
     {
-      "title": "又一亚裔乘客纽约地铁遇袭 民众奔逃",
-      "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BA%9A%E8%A3%94%E4%B9%98%E5%AE%A2%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E9%81%87%E8%A2%AD+%E6%B0%91%E4%BC%97%E5%A5%94%E9%80%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946620"
+      "title": "甲亢哥路边吃鸡柳好吃到尖叫爆鸣",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E8%B7%AF%E8%BE%B9%E5%90%83%E9%B8%A1%E6%9F%B3%E5%A5%BD%E5%90%83%E5%88%B0%E5%B0%96%E5%8F%AB%E7%88%86%E9%B8%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7136342"
+    },
+    {
+      "title": "中方强烈谴责巴基斯坦恐袭事件",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7045970"
+    },
+    {
+      "title": "美股开启23小时交易 如何影响A股",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%BC%80%E5%90%AF23%E5%B0%8F%E6%97%B6%E4%BA%A4%E6%98%93+%E5%A6%82%E4%BD%95%E5%BD%B1%E5%93%8DA%E8%82%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6947808"
     }
   ]
 }
