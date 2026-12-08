@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-08T00:44:10.052Z",
-  "lastAttemptAt": "2026-12-08T00:44:10.052Z",
+  "fetchedAt": "2026-12-08T01:30:39.350Z",
+  "lastAttemptAt": "2026-12-08T01:30:39.350Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
@@ -10,16 +10,16 @@
     "current": {
       "temp": "24",
       "feelsLike": "25",
-      "text": "多云",
-      "icon": "101",
-      "obsTime": "2026-12-08T08:25+08:00",
+      "text": "阴",
+      "icon": "104",
+      "obsTime": "2026-12-08T09:05+08:00",
       "windDir": "东风",
       "windScale": "2",
       "windSpeed": "9",
-      "humidity": "94",
+      "humidity": "93",
       "precip": "0.0",
       "pressure": "1006",
-      "vis": "30",
+      "vis": "25",
       "cloud": "91",
       "dew": "7"
     },
@@ -215,32 +215,26 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-08T09:00+08:00",
-        "temp": "26",
-        "icon": "101",
-        "text": "多云"
-      },
-      {
         "fxTime": "2026-12-08T10:00+08:00",
-        "temp": "27",
+        "temp": "25",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-08T11:00+08:00",
-        "temp": "28",
-        "icon": "305",
-        "text": "小雨"
+        "temp": "25",
+        "icon": "101",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-08T12:00+08:00",
-        "temp": "28",
+        "temp": "26",
         "icon": "305",
         "text": "小雨"
       },
       {
         "fxTime": "2026-12-08T13:00+08:00",
-        "temp": "28",
+        "temp": "27",
         "icon": "305",
         "text": "小雨"
       },
@@ -357,9 +351,15 @@
         "temp": "25",
         "icon": "302",
         "text": "雷阵雨"
+      },
+      {
+        "fxTime": "2026-12-09T09:00+08:00",
+        "temp": "25",
+        "icon": "305",
+        "text": "小雨"
       }
     ],
-    "updateTime": "2026-12-08T08:39+08:00",
+    "updateTime": "2026-12-08T09:29+08:00",
     "refer": {
       "sources": [
         "QWeather"
