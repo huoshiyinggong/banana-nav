@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-09T10:30:36.695Z",
-  "lastAttemptAt": "2026-12-09T10:30:36.695Z",
+  "fetchedAt": "2026-12-09T11:00:42.354Z",
+  "lastAttemptAt": "2026-12-09T11:00:42.354Z",
   "data": [
     {
       "title": "涉案金额超22亿 杨有林被执行死刑",
       "url": "https://www.baidu.com/s?wd=%E6%B6%89%E6%A1%88%E9%87%91%E9%A2%9D%E8%B6%8522%E4%BA%BF+%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809083"
+      "metric": "7807882"
     },
     {
-      "title": "梁杰财案嫌犯母亲法庭外大骂摄影师",
-      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712251"
+      "title": "放弃年休假可以要求单位补偿吗",
+      "url": "https://www.baidu.com/s?wd=%E6%94%BE%E5%BC%83%E5%B9%B4%E4%BC%91%E5%81%87%E5%8F%AF%E4%BB%A5%E8%A6%81%E6%B1%82%E5%8D%95%E4%BD%8D%E8%A1%A5%E5%81%BF%E5%90%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7713061"
     },
     {
       "title": "30年航展 见证航空工业时代跨越",
       "url": "https://www.baidu.com/s?wd=30%E5%B9%B4%E8%88%AA%E5%B1%95+%E8%A7%81%E8%AF%81%E8%88%AA%E7%A9%BA%E5%B7%A5%E4%B8%9A%E6%97%B6%E4%BB%A3%E8%B7%A8%E8%B6%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618410"
+      "metric": "7616355"
     },
     {
       "title": "明年国补还有吗",
       "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%9B%BD%E8%A1%A5%E8%BF%98%E6%9C%89%E5%90%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523755"
+      "metric": "7520118"
     },
     {
       "title": "为什么中国车主喜欢又大又长的车",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%AD%E5%9B%BD%E8%BD%A6%E4%B8%BB%E5%96%9C%E6%AC%A2%E5%8F%88%E5%A4%A7%E5%8F%88%E9%95%BF%E7%9A%84%E8%BD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425657"
+      "metric": "7429094"
     },
     {
-      "title": "一个排打出一个连的火力",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E4%B8%AA%E6%8E%92%E6%89%93%E5%87%BA%E4%B8%80%E4%B8%AA%E8%BF%9E%E7%9A%84%E7%81%AB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328764"
+      "title": "梁杰财案嫌犯母亲法庭外大骂摄影师",
+      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7329246"
     },
     {
       "title": "现在的馒头界早已是next level",
       "url": "https://www.baidu.com/s?wd=%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%A6%92%E5%A4%B4%E7%95%8C%E6%97%A9%E5%B7%B2%E6%98%AFnext+level&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232939"
+      "metric": "7232001"
     },
     {
       "title": "物业清楼道被业主索赔1万 法院：不赔",
       "url": "https://www.baidu.com/s?wd=%E7%89%A9%E4%B8%9A%E6%B8%85%E6%A5%BC%E9%81%93%E8%A2%AB%E4%B8%9A%E4%B8%BB%E7%B4%A2%E8%B5%941%E4%B8%87+%E6%B3%95%E9%99%A2%EF%BC%9A%E4%B8%8D%E8%B5%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138661"
+      "metric": "7139103"
     },
     {
       "title": "《流浪地球3》新角色",
       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E6%96%B0%E8%A7%92%E8%89%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7047315"
+      "metric": "7043475"
     },
     {
       "title": "女孩丢失95元报警 民警找回还多给5块",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%A9%E4%B8%A2%E5%A4%B195%E5%85%83%E6%8A%A5%E8%AD%A6+%E6%B0%91%E8%AD%A6%E6%89%BE%E5%9B%9E%E8%BF%98%E5%A4%9A%E7%BB%995%E5%9D%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6947379"
+      "metric": "6950848"
     }
   ]
 }
