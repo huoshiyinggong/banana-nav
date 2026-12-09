@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-09T16:30:38.659Z",
-  "lastAttemptAt": "2026-12-09T16:30:38.659Z",
+  "fetchedAt": "2026-12-09T17:00:44.619Z",
+  "lastAttemptAt": "2026-12-09T17:00:44.619Z",
   "data": [
     {
       "title": "顺丰回应“货到付款”事件",
       "url": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%BA%8B%E4%BB%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809324"
+      "metric": "7808162"
     },
     {
       "title": "“老辈子种菜真是没轻没重的”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E8%BE%88%E5%AD%90%E7%A7%8D%E8%8F%9C%E7%9C%9F%E6%98%AF%E6%B2%A1%E8%BD%BB%E6%B2%A1%E9%87%8D%E7%9A%84%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713341"
+      "metric": "7713010"
     },
     {
       "title": "“青春小店”如何激发城市活力",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616518"
+      "metric": "7618782"
     },
     {
       "title": "王晶电影《麻将女王》内地票房3.5万",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%B6%E7%94%B5%E5%BD%B1%E3%80%8A%E9%BA%BB%E5%B0%86%E5%A5%B3%E7%8E%8B%E3%80%8B%E5%86%85%E5%9C%B0%E7%A5%A8%E6%88%BF3.5%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522310"
+      "metric": "7520239"
     },
     {
       "title": "俞敏洪开始“卖课”了",
       "url": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%BC%80%E5%A7%8B%E2%80%9C%E5%8D%96%E8%AF%BE%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425061"
-    },
-    {
-      "title": "不让学生吃饱不配办学",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E8%AE%A9%E5%AD%A6%E7%94%9F%E5%90%83%E9%A5%B1%E4%B8%8D%E9%85%8D%E5%8A%9E%E5%AD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330560"
+      "metric": "7426067"
     },
     {
       "title": "为什么大多数女鞋都从成都发货",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%A5%B3%E9%9E%8B%E9%83%BD%E4%BB%8E%E6%88%90%E9%83%BD%E5%8F%91%E8%B4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234177"
+      "metric": "7328021"
     },
     {
-      "title": "1万元1天只赚2毛钱 余额宝们不香了",
-      "url": "https://www.baidu.com/s?wd=1%E4%B8%87%E5%85%831%E5%A4%A9%E5%8F%AA%E8%B5%9A2%E6%AF%9B%E9%92%B1+%E4%BD%99%E9%A2%9D%E5%AE%9D%E4%BB%AC%E4%B8%8D%E9%A6%99%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7135723"
+      "title": "谢娜10年没联系张卫健",
+      "url": "https://www.baidu.com/s?wd=%E8%B0%A2%E5%A8%9C10%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7231586"
     },
     {
       "title": "西交大副教授有不正当关系？多方回应",
       "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E4%BA%A4%E5%A4%A7%E5%89%AF%E6%95%99%E6%8E%88%E6%9C%89%E4%B8%8D%E6%AD%A3%E5%BD%93%E5%85%B3%E7%B3%BB%EF%BC%9F%E5%A4%9A%E6%96%B9%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045179"
+      "metric": "7142243"
+    },
+    {
+      "title": "男子辞职减肥7个月瘦50斤",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%BE%9E%E8%81%8C%E5%87%8F%E8%82%A57%E4%B8%AA%E6%9C%88%E7%98%A650%E6%96%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7039555"
     },
     {
       "title": "洪秀柱率团参观中国航展",
       "url": "https://www.baidu.com/s?wd=%E6%B4%AA%E7%A7%80%E6%9F%B1%E7%8E%87%E5%9B%A2%E5%8F%82%E8%A7%82%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951918"
+      "metric": "6947865"
     }
   ]
 }
