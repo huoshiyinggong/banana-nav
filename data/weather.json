@@ -1,25 +1,25 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-09T20:00:41.927Z",
-  "lastAttemptAt": "2026-12-09T20:00:41.927Z",
+  "fetchedAt": "2026-12-09T21:00:39.297Z",
+  "lastAttemptAt": "2026-12-09T21:00:39.297Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "17",
-      "feelsLike": "15",
-      "text": "多云",
-      "icon": "151",
-      "obsTime": "2026-12-10T03:48+08:00",
+      "temp": "16",
+      "feelsLike": "14",
+      "text": "阴",
+      "icon": "104",
+      "obsTime": "2026-12-10T04:37+08:00",
       "windDir": "北风",
       "windScale": "3",
-      "windSpeed": "15",
-      "humidity": "89",
-      "precip": "0.0",
+      "windSpeed": "18",
+      "humidity": "88",
+      "precip": "0.9",
       "pressure": "1010",
-      "vis": "16",
+      "vis": "30",
       "cloud": "100",
       "dew": "7"
     },
@@ -122,7 +122,7 @@
         "sunrise": "06:56",
         "sunset": "17:41",
         "humidity": "70",
-        "precip": "3.3",
+        "precip": "2.2",
         "pressure": "1012",
         "uvIndex": "1"
       }
@@ -208,23 +208,17 @@
         "sunrise": "06:56",
         "sunset": "17:41",
         "humidity": "70",
-        "precip": "3.3",
+        "precip": "2.2",
         "pressure": "1012",
         "uvIndex": "1"
       }
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-10T05:00+08:00",
-        "temp": "17",
-        "icon": "151",
-        "text": "多云"
-      },
-      {
         "fxTime": "2026-12-10T06:00+08:00",
         "temp": "16",
-        "icon": "302",
-        "text": "雷阵雨"
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-10T07:00+08:00",
@@ -357,9 +351,15 @@
         "temp": "15",
         "icon": "151",
         "text": "多云"
+      },
+      {
+        "fxTime": "2026-12-11T05:00+08:00",
+        "temp": "14",
+        "icon": "151",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-12-10T03:59+08:00",
+    "updateTime": "2026-12-10T04:54+08:00",
     "refer": {
       "sources": [
         "QWeather"

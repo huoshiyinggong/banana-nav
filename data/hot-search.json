@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-09T20:30:30.491Z",
-  "lastAttemptAt": "2026-12-09T20:30:30.491Z",
+  "fetchedAt": "2026-12-09T21:00:39.297Z",
+  "lastAttemptAt": "2026-12-09T21:00:39.297Z",
   "data": [
     {
       "title": "顺丰回应“货到付款”事件",
       "url": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%BA%8B%E4%BB%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808463"
+      "metric": "7809532"
     },
     {
       "title": "“老辈子种菜真是没轻没重的”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E8%BE%88%E5%AD%90%E7%A7%8D%E8%8F%9C%E7%9C%9F%E6%98%AF%E6%B2%A1%E8%BD%BB%E6%B2%A1%E9%87%8D%E7%9A%84%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712844"
+      "metric": "7713525"
     },
     {
       "title": "“青春小店”如何激发城市活力",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619222"
+      "metric": "7618374"
     },
     {
       "title": "王晶电影《麻将女王》内地票房3.5万",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%B6%E7%94%B5%E5%BD%B1%E3%80%8A%E9%BA%BB%E5%B0%86%E5%A5%B3%E7%8E%8B%E3%80%8B%E5%86%85%E5%9C%B0%E7%A5%A8%E6%88%BF3.5%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7524157"
+      "metric": "7521490"
     },
     {
       "title": "俞敏洪开始“卖课”了",
       "url": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%BC%80%E5%A7%8B%E2%80%9C%E5%8D%96%E8%AF%BE%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427634"
-    },
-    {
-      "title": "比特币大涨 重新升破5万美元",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E5%A4%A7%E6%B6%A8+%E9%87%8D%E6%96%B0%E5%8D%87%E7%A0%B45%E4%B8%87%E7%BE%8E%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332171"
-    },
-    {
-      "title": "中俄蒙罕见公开表态 日本心虚了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E4%BF%84%E8%92%99%E7%BD%95%E8%A7%81%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81+%E6%97%A5%E6%9C%AC%E5%BF%83%E8%99%9A%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237026"
+      "metric": "7429303"
     },
     {
       "title": "对巨贪适用死刑 击碎腐败侥幸",
       "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%B7%A8%E8%B4%AA%E9%80%82%E7%94%A8%E6%AD%BB%E5%88%91+%E5%87%BB%E7%A2%8E%E8%85%90%E8%B4%A5%E4%BE%A5%E5%B9%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140524"
+      "metric": "7329515"
     },
     {
-      "title": "谢娜10年没联系张卫健",
-      "url": "https://www.baidu.com/s?wd=%E8%B0%A2%E5%A8%9C10%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045005"
+      "title": "贴息政策倒计时 银行坐不住了",
+      "url": "https://www.baidu.com/s?wd=%E8%B4%B4%E6%81%AF%E6%94%BF%E7%AD%96%E5%80%92%E8%AE%A1%E6%97%B6+%E9%93%B6%E8%A1%8C%E5%9D%90%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7231583"
+    },
+    {
+      "title": "比特币大涨 重新升破5万美元",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%94%E7%89%B9%E5%B8%81%E5%A4%A7%E6%B6%A8+%E9%87%8D%E6%96%B0%E5%8D%87%E7%A0%B45%E4%B8%87%E7%BE%8E%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140368"
+    },
+    {
+      "title": "大漠叔叔：中国新装备先进得像开挂",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%BC%A0%E5%8F%94%E5%8F%94%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%A3%85%E5%A4%87%E5%85%88%E8%BF%9B%E5%BE%97%E5%83%8F%E5%BC%80%E6%8C%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7048899"
     },
     {
       "title": "洪秀柱率团参观中国航展",
       "url": "https://www.baidu.com/s?wd=%E6%B4%AA%E7%A7%80%E6%9F%B1%E7%8E%87%E5%9B%A2%E5%8F%82%E8%A7%82%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946788"
+      "metric": "6947362"
     }
   ]
 }
