@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-09T22:16:40.931Z",
-  "lastAttemptAt": "2026-12-09T22:16:40.931Z",
+  "fetchedAt": "2026-12-09T22:30:31.831Z",
+  "lastAttemptAt": "2026-12-09T22:30:31.831Z",
   "data": [
     {
       "title": "顺丰回应“货到付款”事件",
       "url": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E2%80%9D%E4%BA%8B%E4%BB%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808881"
+      "metric": "7808171"
     },
     {
       "title": "“老辈子种菜真是没轻没重的”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%80%81%E8%BE%88%E5%AD%90%E7%A7%8D%E8%8F%9C%E7%9C%9F%E6%98%AF%E6%B2%A1%E8%BD%BB%E6%B2%A1%E9%87%8D%E7%9A%84%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714003"
+      "metric": "7714275"
     },
     {
       "title": "“青春小店”如何激发城市活力",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616947"
+      "metric": "7618073"
     },
     {
       "title": "王晶电影《麻将女王》内地票房3.5万",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%99%B6%E7%94%B5%E5%BD%B1%E3%80%8A%E9%BA%BB%E5%B0%86%E5%A5%B3%E7%8E%8B%E3%80%8B%E5%86%85%E5%9C%B0%E7%A5%A8%E6%88%BF3.5%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522115"
+      "metric": "7521390"
     },
     {
       "title": "俞敏洪开始“卖课”了",
       "url": "https://www.baidu.com/s?wd=%E4%BF%9E%E6%95%8F%E6%B4%AA%E5%BC%80%E5%A7%8B%E2%80%9C%E5%8D%96%E8%AF%BE%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427963"
+      "metric": "7425681"
     },
     {
       "title": "男子辞职减肥7个月瘦50斤",
       "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%BE%9E%E8%81%8C%E5%87%8F%E8%82%A57%E4%B8%AA%E6%9C%88%E7%98%A650%E6%96%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333911"
+      "metric": "7333442"
     },
     {
       "title": "谢娜10年没联系张卫健",
       "url": "https://www.baidu.com/s?wd=%E8%B0%A2%E5%A8%9C10%E5%B9%B4%E6%B2%A1%E8%81%94%E7%B3%BB%E5%BC%A0%E5%8D%AB%E5%81%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235185"
+      "metric": "7236616"
     },
     {
-      "title": "大漠叔叔：中国新装备先进得像开挂",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E6%BC%A0%E5%8F%94%E5%8F%94%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%96%B0%E8%A3%85%E5%A4%87%E5%85%88%E8%BF%9B%E5%BE%97%E5%83%8F%E5%BC%80%E6%8C%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138764"
+      "title": "贴息政策倒计时 银行坐不住了",
+      "url": "https://www.baidu.com/s?wd=%E8%B4%B4%E6%81%AF%E6%94%BF%E7%AD%96%E5%80%92%E8%AE%A1%E6%97%B6+%E9%93%B6%E8%A1%8C%E5%9D%90%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7135910"
     },
     {
       "title": "在3人微信群“八卦”同事被告上法庭",
       "url": "https://www.baidu.com/s?wd=%E5%9C%A83%E4%BA%BA%E5%BE%AE%E4%BF%A1%E7%BE%A4%E2%80%9C%E5%85%AB%E5%8D%A6%E2%80%9D%E5%90%8C%E4%BA%8B%E8%A2%AB%E5%91%8A%E4%B8%8A%E6%B3%95%E5%BA%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039603"
+      "metric": "7046830"
     },
     {
       "title": "洪秀柱率团参观中国航展",
       "url": "https://www.baidu.com/s?wd=%E6%B4%AA%E7%A7%80%E6%9F%B1%E7%8E%87%E5%9B%A2%E5%8F%82%E8%A7%82%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6947992"
+      "metric": "6950260"
     }
   ]
 }
