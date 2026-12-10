@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-10T09:00:46.998Z",
-  "lastAttemptAt": "2026-12-10T09:00:46.998Z",
+  "fetchedAt": "2026-12-10T09:30:36.047Z",
+  "lastAttemptAt": "2026-12-10T09:30:36.047Z",
   "data": [
     {
       "title": "华春莹代表中国政府赠送“和韵梅瓶”",
       "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E6%98%A5%E8%8E%B9%E4%BB%A3%E8%A1%A8%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%B5%A0%E9%80%81%E2%80%9C%E5%92%8C%E9%9F%B5%E6%A2%85%E7%93%B6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809518"
+      "metric": "7807918"
     },
     {
       "title": "抢跑胖东来 郑州酒店老板们杀疯了",
       "url": "https://www.baidu.com/s?wd=%E6%8A%A2%E8%B7%91%E8%83%96%E4%B8%9C%E6%9D%A5+%E9%83%91%E5%B7%9E%E9%85%92%E5%BA%97%E8%80%81%E6%9D%BF%E4%BB%AC%E6%9D%80%E7%96%AF%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713212"
+      "metric": "7712076"
     },
     {
       "title": "中式生活何以走红海外",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616323"
-    },
-    {
-      "title": "东北师范大学将迎109天超长暑假",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%B0%86%E8%BF%8E109%E5%A4%A9%E8%B6%85%E9%95%BF%E6%9A%91%E5%81%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519631"
-    },
-    {
-      "title": "男子开会时被解雇 手机“诡异”黑屏",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%BC%80%E4%BC%9A%E6%97%B6%E8%A2%AB%E8%A7%A3%E9%9B%87+%E6%89%8B%E6%9C%BA%E2%80%9C%E8%AF%A1%E5%BC%82%E2%80%9D%E9%BB%91%E5%B1%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424918"
-    },
-    {
-      "title": "顺丰道歉：涉事人员全部停职",
-      "url": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E9%81%93%E6%AD%89%EF%BC%9A%E6%B6%89%E4%BA%8B%E4%BA%BA%E5%91%98%E5%85%A8%E9%83%A8%E5%81%9C%E8%81%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328703"
-    },
-    {
-      "title": "中方回应“美将禁止进口中国汽车”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E7%BE%8E%E5%B0%86%E7%A6%81%E6%AD%A2%E8%BF%9B%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237035"
-    },
-    {
-      "title": "湖南卫视跨年演唱会官宣",
-      "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%AE%98%E5%AE%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136156"
+      "metric": "7617169"
     },
     {
       "title": "张雪打算挖人当CEO：我管2000人累死了",
       "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E9%9B%AA%E6%89%93%E7%AE%97%E6%8C%96%E4%BA%BA%E5%BD%93CEO%EF%BC%9A%E6%88%91%E7%AE%A12000%E4%BA%BA%E7%B4%AF%E6%AD%BB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7040064"
+      "metric": "7519938"
     },
     {
       "title": "员工工区喝奶茶罚2000 公司：为了健康",
       "url": "https://www.baidu.com/s?wd=%E5%91%98%E5%B7%A5%E5%B7%A5%E5%8C%BA%E5%96%9D%E5%A5%B6%E8%8C%B6%E7%BD%9A2000+%E5%85%AC%E5%8F%B8%EF%BC%9A%E4%B8%BA%E4%BA%86%E5%81%A5%E5%BA%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946325"
+      "metric": "7427581"
+    },
+    {
+      "title": "顺丰道歉：涉事人员全部停职",
+      "url": "https://www.baidu.com/s?wd=%E9%A1%BA%E4%B8%B0%E9%81%93%E6%AD%89%EF%BC%9A%E6%B6%89%E4%BA%8B%E4%BA%BA%E5%91%98%E5%85%A8%E9%83%A8%E5%81%9C%E8%81%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7327757"
+    },
+    {
+      "title": "东北师范大学将迎109天超长暑假",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%B0%86%E8%BF%8E109%E5%A4%A9%E8%B6%85%E9%95%BF%E6%9A%91%E5%81%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7233297"
+    },
+    {
+      "title": "中方回应“美将禁止进口中国汽车”",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E7%BE%8E%E5%B0%86%E7%A6%81%E6%AD%A2%E8%BF%9B%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7137434"
+    },
+    {
+      "title": "男子开会时被解雇 手机“诡异”黑屏",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%BC%80%E4%BC%9A%E6%97%B6%E8%A2%AB%E8%A7%A3%E9%9B%87+%E6%89%8B%E6%9C%BA%E2%80%9C%E8%AF%A1%E5%BC%82%E2%80%9D%E9%BB%91%E5%B1%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7044363"
+    },
+    {
+      "title": "马天宇穿王子璇的毛衣",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%A9%BF%E7%8E%8B%E5%AD%90%E7%92%87%E7%9A%84%E6%AF%9B%E8%A1%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6952138"
     }
   ]
 }
