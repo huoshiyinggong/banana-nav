@@ -281,6 +281,12 @@
         "url": "https://console.compshare.cn/light-gpu/resources/create?ImageId=Yi67WB8LEhyQ&ImageType=Community&VersionName=v1.3",
         "description": "",
         "icon": "https://a.favicon.im/console.compshare.cn?larger=true"
+      },
+      {
+        "name": "秘塔",
+        "url": "https://metaso.cn/minimax-h3",
+        "description": "",
+        "icon": "https://a.favicon.im/metaso.cn?larger=true"
       }
     ],
     "title": "AI"
