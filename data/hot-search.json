@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-10T13:30:32.992Z",
-  "lastAttemptAt": "2026-12-10T13:30:32.992Z",
+  "fetchedAt": "2026-12-10T14:00:43.467Z",
+  "lastAttemptAt": "2026-12-10T14:00:43.467Z",
   "data": [
     {
       "title": "中央定调：明年继续“国补”",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%EF%BC%9A%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809315"
+      "metric": "7809080"
     },
     {
       "title": "商务部副部长：我们想买 他们不卖",
       "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%EF%BC%9A%E6%88%91%E4%BB%AC%E6%83%B3%E4%B9%B0+%E4%BB%96%E4%BB%AC%E4%B8%8D%E5%8D%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713767"
+      "metric": "7712160"
     },
     {
       "title": "中国加入世贸组织25周年",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618952"
+      "metric": "7617669"
     },
     {
       "title": "小米18起售价5499元",
       "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520342"
+      "metric": "7520877"
     },
     {
       "title": "Kindle越卖越贵 年轻人为何买单",
       "url": "https://www.baidu.com/s?wd=Kindle%E8%B6%8A%E5%8D%96%E8%B6%8A%E8%B4%B5+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B9%B0%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425330"
+      "metric": "7426230"
     },
     {
       "title": "适当提高退休人员基本养老金",
       "url": "https://www.baidu.com/s?wd=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329962"
+      "metric": "7328843"
     },
     {
       "title": "夫妻长期熬夜高压工作双双患癌",
       "url": "https://www.baidu.com/s?wd=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E7%86%AC%E5%A4%9C%E9%AB%98%E5%8E%8B%E5%B7%A5%E4%BD%9C%E5%8F%8C%E5%8F%8C%E6%82%A3%E7%99%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238216"
+      "metric": "7235137"
     },
     {
-      "title": "云南大叔8年用废铁手搓300多辆车",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%91%E5%8D%97%E5%A4%A7%E5%8F%948%E5%B9%B4%E7%94%A8%E5%BA%9F%E9%93%81%E6%89%8B%E6%90%93300%E5%A4%9A%E8%BE%86%E8%BD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138189"
+      "title": "凭什么要我来证明“我的睫毛是我的”",
+      "url": "https://www.baidu.com/s?wd=%E5%87%AD%E4%BB%80%E4%B9%88%E8%A6%81%E6%88%91%E6%9D%A5%E8%AF%81%E6%98%8E%E2%80%9C%E6%88%91%E7%9A%84%E7%9D%AB%E6%AF%9B%E6%98%AF%E6%88%91%E7%9A%84%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138938"
     },
     {
       "title": "国乒男单总决赛2战2负",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%B9%92%E7%94%B7%E5%8D%95%E6%80%BB%E5%86%B3%E8%B5%9B2%E6%88%982%E8%B4%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041623"
+      "metric": "7048037"
     },
     {
       "title": "张萌质问马天宇为什么向公司艺人泄密",
       "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%90%8C%E8%B4%A8%E9%97%AE%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%91%E5%85%AC%E5%8F%B8%E8%89%BA%E4%BA%BA%E6%B3%84%E5%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948911"
+      "metric": "6944817"
     }
   ]
 }
