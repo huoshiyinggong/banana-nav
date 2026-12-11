@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-11T09:30:34.608Z",
-  "lastAttemptAt": "2026-12-11T09:30:34.608Z",
+  "fetchedAt": "2026-12-11T10:00:39.119Z",
+  "lastAttemptAt": "2026-12-11T10:00:39.119Z",
   "data": [
     {
       "title": "幼儿园要招2岁娃了",
       "url": "https://www.baidu.com/s?wd=%E5%B9%BC%E5%84%BF%E5%9B%AD%E8%A6%81%E6%8B%9B2%E5%B2%81%E5%A8%83%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808719"
+      "metric": "7807899"
     },
     {
       "title": "中方回应普京最新涉华表态",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712527"
+      "metric": "7713629"
     },
     {
       "title": "中国汽车如何“扎根”全球市场",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615869"
+      "metric": "7617122"
     },
     {
       "title": "中央定调股市和楼市",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E8%82%A1%E5%B8%82%E5%92%8C%E6%A5%BC%E5%B8%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520984"
+      "metric": "7523119"
     },
     {
       "title": "“雨再大我都要来”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9B%A8%E5%86%8D%E5%A4%A7%E6%88%91%E9%83%BD%E8%A6%81%E6%9D%A5%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424079"
+      "metric": "7429348"
     },
     {
       "title": "被报道后镇政府4小时还清44万欠款",
       "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%8A%A5%E9%81%93%E5%90%8E%E9%95%87%E6%94%BF%E5%BA%9C4%E5%B0%8F%E6%97%B6%E8%BF%98%E6%B8%8544%E4%B8%87%E6%AC%A0%E6%AC%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333212"
+      "metric": "7327874"
     },
     {
-      "title": "周迅：当下最想组建家庭",
-      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E8%BF%85%EF%BC%9A%E5%BD%93%E4%B8%8B%E6%9C%80%E6%83%B3%E7%BB%84%E5%BB%BA%E5%AE%B6%E5%BA%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7239031"
+      "title": "爱吃苹果糖的人天塌了",
+      "url": "https://www.baidu.com/s?wd=%E7%88%B1%E5%90%83%E8%8B%B9%E6%9E%9C%E7%B3%96%E7%9A%84%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235147"
     },
     {
       "title": "今年最松弛的明星综艺来了",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E6%9D%BE%E5%BC%9B%E7%9A%84%E6%98%8E%E6%98%9F%E7%BB%BC%E8%89%BA%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143550"
+      "metric": "7138656"
     },
     {
       "title": "美国传奇歌手唐・麦克林因心脏病去世",
       "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BC%A0%E5%A5%87%E6%AD%8C%E6%89%8B%E5%94%90%E3%83%BB%E9%BA%A6%E5%85%8B%E6%9E%97%E5%9B%A0%E5%BF%83%E8%84%8F%E7%97%85%E5%8E%BB%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048024"
+      "metric": "7042856"
     },
     {
       "title": "甲亢哥学粤剧像极了平时上课的我们",
       "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E5%AD%A6%E7%B2%A4%E5%89%A7%E5%83%8F%E6%9E%81%E4%BA%86%E5%B9%B3%E6%97%B6%E4%B8%8A%E8%AF%BE%E7%9A%84%E6%88%91%E4%BB%AC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6947356"
+      "metric": "6950054"
     }
   ]
 }
