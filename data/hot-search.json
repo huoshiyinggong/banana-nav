@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-11T23:00:46.968Z",
-  "lastAttemptAt": "2026-12-11T23:00:46.968Z",
+  "fetchedAt": "2026-12-11T23:30:31.477Z",
+  "lastAttemptAt": "2026-12-11T23:30:31.477Z",
   "data": [
     {
       "title": "谁能不爱这个“胖妞”",
       "url": "https://www.baidu.com/s?wd=%E8%B0%81%E8%83%BD%E4%B8%8D%E7%88%B1%E8%BF%99%E4%B8%AA%E2%80%9C%E8%83%96%E5%A6%9E%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809531"
+      "metric": "7808122"
     },
     {
-      "title": "特朗普谈中方将出席G20峰会",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E4%B8%AD%E6%96%B9%E5%B0%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713607"
+      "title": "明年的钱流向何处",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E7%9A%84%E9%92%B1%E6%B5%81%E5%90%91%E4%BD%95%E5%A4%84&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7713153"
     },
     {
       "title": "大国粮仓是如何交出高分答卷的",
       "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617025"
-    },
-    {
-      "title": "中国证监会出重拳 开出1.1亿元罚单",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%AF%81%E7%9B%91%E4%BC%9A%E5%87%BA%E9%87%8D%E6%8B%B3+%E5%BC%80%E5%87%BA1.1%E4%BA%BF%E5%85%83%E7%BD%9A%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519730"
-    },
-    {
-      "title": "女子衣服被高铁门夹住遭拖行",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E8%A1%A3%E6%9C%8D%E8%A2%AB%E9%AB%98%E9%93%81%E9%97%A8%E5%A4%B9%E4%BD%8F%E9%81%AD%E6%8B%96%E8%A1%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427458"
-    },
-    {
-      "title": "闪婚后丈夫发现妻子患精神分裂症",
-      "url": "https://www.baidu.com/s?wd=%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328846"
-    },
-    {
-      "title": "好客山东 2元配音vs2000元配音",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%BD%E5%AE%A2%E5%B1%B1%E4%B8%9C+2%E5%85%83%E9%85%8D%E9%9F%B3vs2000%E5%85%83%E9%85%8D%E9%9F%B3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235400"
-    },
-    {
-      "title": "吴克群回应被台当局扬言处罚",
-      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%AC%E8%A8%80%E5%A4%84%E7%BD%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139384"
-    },
-    {
-      "title": "张萌中了肝吸虫连续发烧2周",
-      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%90%8C%E4%B8%AD%E4%BA%86%E8%82%9D%E5%90%B8%E8%99%AB%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%83%A72%E5%91%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7040225"
+      "metric": "7618814"
     },
     {
       "title": "全国多地将冷如三九四九",
       "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%B0%86%E5%86%B7%E5%A6%82%E4%B8%89%E4%B9%9D%E5%9B%9B%E4%B9%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6952409"
+      "metric": "7521578"
+    },
+    {
+      "title": "姐姐和园区老板打心理战救出弟弟",
+      "url": "https://www.baidu.com/s?wd=%E5%A7%90%E5%A7%90%E5%92%8C%E5%9B%AD%E5%8C%BA%E8%80%81%E6%9D%BF%E6%89%93%E5%BF%83%E7%90%86%E6%88%98%E6%95%91%E5%87%BA%E5%BC%9F%E5%BC%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7426058"
+    },
+    {
+      "title": "闪婚后丈夫发现妻子患精神分裂症",
+      "url": "https://www.baidu.com/s?wd=%E9%97%AA%E5%A9%9A%E5%90%8E%E4%B8%88%E5%A4%AB%E5%8F%91%E7%8E%B0%E5%A6%BB%E5%AD%90%E6%82%A3%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%97%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7329422"
+    },
+    {
+      "title": "张萌中了肝吸虫连续发烧2周",
+      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E8%90%8C%E4%B8%AD%E4%BA%86%E8%82%9D%E5%90%B8%E8%99%AB%E8%BF%9E%E7%BB%AD%E5%8F%91%E7%83%A72%E5%91%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7237506"
+    },
+    {
+      "title": "吴克群回应被台当局扬言处罚",
+      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%AC%E8%A8%80%E5%A4%84%E7%BD%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138580"
+    },
+    {
+      "title": "一张等了很久的照片在中国航展拍了",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%BC%A0%E7%AD%89%E4%BA%86%E5%BE%88%E4%B9%85%E7%9A%84%E7%85%A7%E7%89%87%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E6%8B%8D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7046968"
+    },
+    {
+      "title": "谁是2026年最烂电影",
+      "url": "https://www.baidu.com/s?wd=%E8%B0%81%E6%98%AF2026%E5%B9%B4%E6%9C%80%E7%83%82%E7%94%B5%E5%BD%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6950954"
     }
   ]
 }
