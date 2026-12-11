@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-11T08:00:38.498Z",
-  "lastAttemptAt": "2026-12-11T08:00:38.498Z",
+  "fetchedAt": "2026-12-11T08:30:30.491Z",
+  "lastAttemptAt": "2026-12-11T08:30:30.491Z",
   "data": [
-    {
-      "title": "习近平将赴美国出席G20峰会",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808323"
-    },
     {
       "title": "中央定调股市和楼市",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%E8%82%A1%E5%B8%82%E5%92%8C%E6%A5%BC%E5%B8%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713367"
+      "metric": "7809443"
+    },
+    {
+      "title": "中方回应普京最新涉华表态",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E6%99%AE%E4%BA%AC%E6%9C%80%E6%96%B0%E6%B6%89%E5%8D%8E%E8%A1%A8%E6%80%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714482"
     },
     {
       "title": "中国汽车如何“扎根”全球市场",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A6%82%E4%BD%95%E2%80%9C%E6%89%8E%E6%A0%B9%E2%80%9D%E5%85%A8%E7%90%83%E5%B8%82%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617880"
+      "metric": "7618156"
+    },
+    {
+      "title": "内塔尼亚胡为什么下台了",
+      "url": "https://www.baidu.com/s?wd=%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8B%E5%8F%B0%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7522432"
+    },
+    {
+      "title": "卢伟冰：每个手机厂商都在巨额亏损",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%A2%E4%BC%9F%E5%86%B0%EF%BC%9A%E6%AF%8F%E4%B8%AA%E6%89%8B%E6%9C%BA%E5%8E%82%E5%95%86%E9%83%BD%E5%9C%A8%E5%B7%A8%E9%A2%9D%E4%BA%8F%E6%8D%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7427725"
     },
     {
       "title": "周迅：当下最想组建家庭",
       "url": "https://www.baidu.com/s?wd=%E5%91%A8%E8%BF%85%EF%BC%9A%E5%BD%93%E4%B8%8B%E6%9C%80%E6%83%B3%E7%BB%84%E5%BB%BA%E5%AE%B6%E5%BA%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521764"
-    },
-    {
-      "title": "王曼昱3比4不敌早田希娜",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%9B%BC%E6%98%B13%E6%AF%944%E4%B8%8D%E6%95%8C%E6%97%A9%E7%94%B0%E5%B8%8C%E5%A8%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427670"
+      "metric": "7331357"
     },
     {
       "title": "家长称女儿学号14不吉利举报老师",
       "url": "https://www.baidu.com/s?wd=%E5%AE%B6%E9%95%BF%E7%A7%B0%E5%A5%B3%E5%84%BF%E5%AD%A6%E5%8F%B714%E4%B8%8D%E5%90%89%E5%88%A9%E4%B8%BE%E6%8A%A5%E8%80%81%E5%B8%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331979"
+      "metric": "7239055"
     },
     {
-      "title": "扎克伯格宣布妻子怀四胎",
-      "url": "https://www.baidu.com/s?wd=%E6%89%8E%E5%85%8B%E4%BC%AF%E6%A0%BC%E5%AE%A3%E5%B8%83%E5%A6%BB%E5%AD%90%E6%80%80%E5%9B%9B%E8%83%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232885"
+      "title": "甲亢哥深圳首播被女机器人整懵",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%B7%B1%E5%9C%B3%E9%A6%96%E6%92%AD%E8%A2%AB%E5%A5%B3%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%95%B4%E6%87%B5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7143803"
     },
     {
-      "title": "河南一企业不考勤不罚款食堂不要钱",
-      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E4%BC%81%E4%B8%9A%E4%B8%8D%E8%80%83%E5%8B%A4%E4%B8%8D%E7%BD%9A%E6%AC%BE%E9%A3%9F%E5%A0%82%E4%B8%8D%E8%A6%81%E9%92%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143536"
+      "title": "中国游戏拿下两项大奖",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E6%88%8F%E6%8B%BF%E4%B8%8B%E4%B8%A4%E9%A1%B9%E5%A4%A7%E5%A5%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7045703"
     },
     {
-      "title": "温瑞博4比0张禹珍 晋级男单八强",
-      "url": "https://www.baidu.com/s?wd=%E6%B8%A9%E7%91%9E%E5%8D%9A4%E6%AF%940%E5%BC%A0%E7%A6%B9%E7%8F%8D+%E6%99%8B%E7%BA%A7%E7%94%B7%E5%8D%95%E5%85%AB%E5%BC%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046203"
-    },
-    {
-      "title": "空军军乐团指挥：欢迎群众点歌",
-      "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B%E5%86%9B%E4%B9%90%E5%9B%A2%E6%8C%87%E6%8C%A5%EF%BC%9A%E6%AC%A2%E8%BF%8E%E7%BE%A4%E4%BC%97%E7%82%B9%E6%AD%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948106"
+      "title": "“雨再大我都要来”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%9B%A8%E5%86%8D%E5%A4%A7%E6%88%91%E9%83%BD%E8%A6%81%E6%9D%A5%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6945269"
     }
   ]
 }
