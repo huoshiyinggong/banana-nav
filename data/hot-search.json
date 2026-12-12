@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-12T10:30:31.158Z",
-  "lastAttemptAt": "2026-12-12T10:30:31.158Z",
+  "fetchedAt": "2026-12-12T10:30:52.755Z",
+  "lastAttemptAt": "2026-12-12T10:30:52.755Z",
   "data": [
     {
       "title": "电影《狂徒末路》剧组违规调用警力",
       "url": "https://www.baidu.com/s?wd=%E7%94%B5%E5%BD%B1%E3%80%8A%E7%8B%82%E5%BE%92%E6%9C%AB%E8%B7%AF%E3%80%8B%E5%89%A7%E7%BB%84%E8%BF%9D%E8%A7%84%E8%B0%83%E7%94%A8%E8%AD%A6%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808501"
+      "metric": "7808351"
     },
     {
       "title": "打虎！卢小青被查",
       "url": "https://www.baidu.com/s?wd=%E6%89%93%E8%99%8E%EF%BC%81%E5%8D%A2%E5%B0%8F%E9%9D%92%E8%A2%AB%E6%9F%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712211"
+      "metric": "7712620"
     },
     {
       "title": "关于对外开放 有个新提法",
       "url": "https://www.baidu.com/s?wd=%E5%85%B3%E4%BA%8E%E5%AF%B9%E5%A4%96%E5%BC%80%E6%94%BE+%E6%9C%89%E4%B8%AA%E6%96%B0%E6%8F%90%E6%B3%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617968"
+      "metric": "7619113"
     },
     {
       "title": "一涨再涨 “牛肉自由”没了吗",
       "url": "https://www.baidu.com/s?wd=%E4%B8%80%E6%B6%A8%E5%86%8D%E6%B6%A8+%E2%80%9C%E7%89%9B%E8%82%89%E8%87%AA%E7%94%B1%E2%80%9D%E6%B2%A1%E4%BA%86%E5%90%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521413"
+      "metric": "7523727"
     },
     {
       "title": "甲亢哥 史上最强闯中态度",
       "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5+%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%BA%E9%97%AF%E4%B8%AD%E6%80%81%E5%BA%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425201"
+      "metric": "7423714"
     },
     {
       "title": "国家医保局：追回医保基金312亿元",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%8C%BB%E4%BF%9D%E5%B1%80%EF%BC%9A%E8%BF%BD%E5%9B%9E%E5%8C%BB%E4%BF%9D%E5%9F%BA%E9%87%91312%E4%BA%BF%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333110"
+      "metric": "7327841"
     },
     {
       "title": "空军军乐团奏响《射雕英雄传》主题曲",
       "url": "https://www.baidu.com/s?wd=%E7%A9%BA%E5%86%9B%E5%86%9B%E4%B9%90%E5%9B%A2%E5%A5%8F%E5%93%8D%E3%80%8A%E5%B0%84%E9%9B%95%E8%8B%B1%E9%9B%84%E4%BC%A0%E3%80%8B%E4%B8%BB%E9%A2%98%E6%9B%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238031"
+      "metric": "7234163"
     },
     {
       "title": "张本美和：世界第三与自身实力不符",
       "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E6%9C%AC%E7%BE%8E%E5%92%8C%EF%BC%9A%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%89%E4%B8%8E%E8%87%AA%E8%BA%AB%E5%AE%9E%E5%8A%9B%E4%B8%8D%E7%AC%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138204"
+      "metric": "7136057"
     },
     {
       "title": "四大平台 付费AI短剧",
       "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0+%E4%BB%98%E8%B4%B9AI%E7%9F%AD%E5%89%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043839"
+      "metric": "7040295"
     },
     {
       "title": "蒯曼苦战7局击败陈熠",
       "url": "https://www.baidu.com/s?wd=%E8%92%AF%E6%9B%BC%E8%8B%A6%E6%88%987%E5%B1%80%E5%87%BB%E8%B4%A5%E9%99%88%E7%86%A0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6949630"
+      "metric": "6945111"
     }
   ]
 }
