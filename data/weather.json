@@ -1,22 +1,22 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-13T09:00:38.104Z",
-  "lastAttemptAt": "2026-12-13T09:00:38.104Z",
+  "fetchedAt": "2026-12-13T10:00:43.357Z",
+  "lastAttemptAt": "2026-12-13T10:00:43.357Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "23",
-      "feelsLike": "23",
-      "text": "晴",
-      "icon": "100",
-      "obsTime": "2026-12-13T16:48+08:00",
-      "windDir": "西风",
-      "windScale": "2",
-      "windSpeed": "10",
-      "humidity": "81",
+      "temp": "22",
+      "feelsLike": "24",
+      "text": "多云",
+      "icon": "151",
+      "obsTime": "2026-12-13T17:37+08:00",
+      "windDir": "西南风",
+      "windScale": "1",
+      "windSpeed": "5",
+      "humidity": "87",
       "precip": "0.0",
       "pressure": "1006",
       "vis": "30",
@@ -94,7 +94,7 @@
         "sunrise": "06:57",
         "sunset": "17:42",
         "humidity": "78",
-        "precip": "0.3",
+        "precip": "0.0",
         "pressure": "1010",
         "uvIndex": "1"
       },
@@ -108,9 +108,9 @@
         "sunrise": "06:57",
         "sunset": "17:42",
         "humidity": "79",
-        "precip": "0.2",
+        "precip": "1.0",
         "pressure": "1010",
-        "uvIndex": "3"
+        "uvIndex": "1"
       },
       {
         "date": "2026-12-19",
@@ -180,7 +180,7 @@
         "sunrise": "06:57",
         "sunset": "17:42",
         "humidity": "78",
-        "precip": "0.3",
+        "precip": "0.0",
         "pressure": "1010",
         "uvIndex": "1"
       },
@@ -194,9 +194,9 @@
         "sunrise": "06:57",
         "sunset": "17:42",
         "humidity": "79",
-        "precip": "0.2",
+        "precip": "1.0",
         "pressure": "1010",
-        "uvIndex": "3"
+        "uvIndex": "1"
       },
       {
         "date": "2026-12-19",
@@ -215,12 +215,6 @@
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-13T18:00+08:00",
-        "temp": "23",
-        "icon": "150",
-        "text": "晴"
-      },
-      {
         "fxTime": "2026-12-13T19:00+08:00",
         "temp": "22",
         "icon": "150",
@@ -234,13 +228,13 @@
       },
       {
         "fxTime": "2026-12-13T21:00+08:00",
-        "temp": "21",
+        "temp": "20",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-13T22:00+08:00",
-        "temp": "20",
+        "temp": "19",
         "icon": "150",
         "text": "晴"
       },
@@ -264,25 +258,25 @@
       },
       {
         "fxTime": "2026-12-14T02:00+08:00",
-        "temp": "17",
+        "temp": "18",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-14T03:00+08:00",
-        "temp": "17",
+        "temp": "18",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-14T04:00+08:00",
-        "temp": "17",
+        "temp": "18",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-14T05:00+08:00",
-        "temp": "17",
+        "temp": "18",
         "icon": "150",
         "text": "晴"
       },
@@ -312,7 +306,7 @@
       },
       {
         "fxTime": "2026-12-14T10:00+08:00",
-        "temp": "19",
+        "temp": "20",
         "icon": "100",
         "text": "晴"
       },
@@ -330,7 +324,7 @@
       },
       {
         "fxTime": "2026-12-14T13:00+08:00",
-        "temp": "22",
+        "temp": "21",
         "icon": "100",
         "text": "晴"
       },
@@ -342,24 +336,30 @@
       },
       {
         "fxTime": "2026-12-14T15:00+08:00",
-        "temp": "23",
+        "temp": "22",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-14T16:00+08:00",
-        "temp": "23",
+        "temp": "22",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-14T17:00+08:00",
-        "temp": "23",
+        "temp": "22",
         "icon": "100",
+        "text": "晴"
+      },
+      {
+        "fxTime": "2026-12-14T18:00+08:00",
+        "temp": "21",
+        "icon": "150",
         "text": "晴"
       }
     ],
-    "updateTime": "2026-12-13T17:00+08:00",
+    "updateTime": "2026-12-13T17:53+08:00",
     "refer": {
       "sources": [
         "QWeather"
