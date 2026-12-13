@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-13T22:00:38.323Z",
-  "lastAttemptAt": "2026-12-13T22:00:38.323Z",
+  "fetchedAt": "2026-12-13T22:30:35.322Z",
+  "lastAttemptAt": "2026-12-13T22:30:35.322Z",
   "data": [
     {
       "title": "习近平抵达美国迈阿密出席G20峰会",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E7%BE%8E%E5%9B%BD%E8%BF%88%E9%98%BF%E5%AF%86%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807890"
+      "metric": "7808410"
     },
     {
       "title": "礼兵分列红毯两侧欢迎习主席",
       "url": "https://www.baidu.com/s?wd=%E7%A4%BC%E5%85%B5%E5%88%86%E5%88%97%E7%BA%A2%E6%AF%AF%E4%B8%A4%E4%BE%A7%E6%AC%A2%E8%BF%8E%E4%B9%A0%E4%B8%BB%E5%B8%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713442"
+      "metric": "7713522"
     },
     {
       "title": "从APEC到G20 中国方案汇聚发展合力",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616342"
+      "metric": "7617989"
     },
     {
       "title": "特朗普：将为G20与会政要举行晚宴",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521257"
+      "metric": "7522893"
     },
     {
       "title": "8省区部分地区有大到暴雪",
       "url": "https://www.baidu.com/s?wd=8%E7%9C%81%E5%8C%BA%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%E6%9C%89%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428940"
+      "metric": "7428331"
     },
     {
       "title": "医保不再为价高药多付费",
       "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333567"
+      "metric": "7332099"
     },
     {
       "title": "孙颖莎4比3王艺迪夺得女单冠军",
       "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237026"
+      "metric": "7237921"
     },
     {
       "title": "“我是人民警察 不会害你”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139206"
+      "metric": "7140066"
     },
     {
       "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
       "url": "https://www.baidu.com/s?wd=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042436"
+      "metric": "7042452"
     },
     {
       "title": "60秒看G20峰会举办地迈阿密",
       "url": "https://www.baidu.com/s?wd=60%E7%A7%92%E7%9C%8BG20%E5%B3%B0%E4%BC%9A%E4%B8%BE%E5%8A%9E%E5%9C%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6953212"
+      "metric": "6948089"
     }
   ]
 }
