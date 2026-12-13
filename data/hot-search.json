@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-13T12:30:31.453Z",
-  "lastAttemptAt": "2026-12-13T12:30:31.453Z",
+  "fetchedAt": "2026-12-13T13:00:37.202Z",
+  "lastAttemptAt": "2026-12-13T13:00:37.202Z",
   "data": [
     {
       "title": "南京大屠杀照片震动欧美",
       "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808206"
+      "metric": "7807946"
     },
     {
       "title": "财政部：将适当提高养老金",
       "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713174"
+      "metric": "7713637"
     },
     {
-      "title": "G20峰会看点前瞻",
-      "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617412"
+      "title": "从APEC到G20 中国方案汇聚发展合力",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7616466"
     },
     {
       "title": "湖北多地紧急通知可临时停课",
       "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522969"
+      "metric": "7521365"
     },
     {
       "title": "特朗普：将为G20与会政要举行晚宴",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7423776"
+      "metric": "7429222"
     },
     {
-      "title": "医保不再为价高药多付费",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329702"
+      "title": "官方：本轮雨雪冰冻致灾风险不容小觑",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%EF%BC%9A%E6%9C%AC%E8%BD%AE%E9%9B%A8%E9%9B%AA%E5%86%B0%E5%86%BB%E8%87%B4%E7%81%BE%E9%A3%8E%E9%99%A9%E4%B8%8D%E5%AE%B9%E5%B0%8F%E8%A7%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7330312"
     },
     {
-      "title": "三轮雨雪暴击 南方暴雪可能超预期",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E8%BD%AE%E9%9B%A8%E9%9B%AA%E6%9A%B4%E5%87%BB+%E5%8D%97%E6%96%B9%E6%9A%B4%E9%9B%AA%E5%8F%AF%E8%83%BD%E8%B6%85%E9%A2%84%E6%9C%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7231587"
+      "title": "孙颖莎与王艺迪争冠 刘诗雯负责挑边",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E4%B8%8E%E7%8E%8B%E8%89%BA%E8%BF%AA%E4%BA%89%E5%86%A0+%E5%88%98%E8%AF%97%E9%9B%AF%E8%B4%9F%E8%B4%A3%E6%8C%91%E8%BE%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232333"
     },
     {
-      "title": "英国首相囤大量水和狗粮备战风险",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E5%9B%A4%E5%A4%A7%E9%87%8F%E6%B0%B4%E5%92%8C%E7%8B%97%E7%B2%AE%E5%A4%87%E6%88%98%E9%A3%8E%E9%99%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142282"
+      "title": "河南一公司检测报告造假 3人被刑拘",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E4%B8%80%E5%85%AC%E5%8F%B8%E6%A3%80%E6%B5%8B%E6%8A%A5%E5%91%8A%E9%80%A0%E5%81%87+3%E4%BA%BA%E8%A2%AB%E5%88%91%E6%8B%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7136255"
     },
     {
-      "title": "一组数据看经济蓬勃新动能",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041380"
+      "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
+      "url": "https://www.baidu.com/s?wd=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7047961"
     },
     {
-      "title": "中国奥委会原秘书长魏纪中逝世",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E5%A5%A5%E5%A7%94%E4%BC%9A%E5%8E%9F%E7%A7%98%E4%B9%A6%E9%95%BF%E9%AD%8F%E7%BA%AA%E4%B8%AD%E9%80%9D%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6950698"
+      "title": "游客冒雪爬老君山冰美式越喝冰越多",
+      "url": "https://www.baidu.com/s?wd=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6948927"
     }
   ]
 }
