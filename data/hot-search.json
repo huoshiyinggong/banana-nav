@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-13T13:30:29.574Z",
-  "lastAttemptAt": "2026-12-13T13:30:29.574Z",
+  "fetchedAt": "2026-12-13T14:00:38.733Z",
+  "lastAttemptAt": "2026-12-13T14:00:38.733Z",
   "data": [
+    {
+      "title": "孙颖莎4比3王艺迪夺得女单冠军",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E4%E6%AF%943%E7%8E%8B%E8%89%BA%E8%BF%AA%E5%A4%BA%E5%BE%97%E5%A5%B3%E5%8D%95%E5%86%A0%E5%86%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7807979"
+    },
     {
       "title": "财政部：将适当提高养老金",
       "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809397"
-    },
-    {
-      "title": "南京大屠杀照片震动欧美",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712629"
+      "metric": "7714233"
     },
     {
       "title": "从APEC到G20 中国方案汇聚发展合力",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618033"
+      "metric": "7618901"
     },
     {
-      "title": "医保不再为价高药多付费",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E4%B8%8D%E5%86%8D%E4%B8%BA%E4%BB%B7%E9%AB%98%E8%8D%AF%E5%A4%9A%E4%BB%98%E8%B4%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521507"
+      "title": "南京大屠杀照片震动欧美",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%85%A7%E7%89%87%E9%9C%87%E5%8A%A8%E6%AC%A7%E7%BE%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7521242"
     },
     {
       "title": "湖北多地紧急通知可临时停课",
       "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8C%97%E5%A4%9A%E5%9C%B0%E7%B4%A7%E6%80%A5%E9%80%9A%E7%9F%A5%E5%8F%AF%E4%B8%B4%E6%97%B6%E5%81%9C%E8%AF%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427799"
+      "metric": "7427614"
     },
     {
       "title": "特朗普：将为G20与会政要举行晚宴",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E5%B0%86%E4%B8%BAG20%E4%B8%8E%E4%BC%9A%E6%94%BF%E8%A6%81%E4%B8%BE%E8%A1%8C%E6%99%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330252"
-    },
-    {
-      "title": "孙颖莎与王艺迪争冠 刘诗雯负责挑边",
-      "url": "https://www.baidu.com/s?wd=%E5%AD%99%E9%A2%96%E8%8E%8E%E4%B8%8E%E7%8E%8B%E8%89%BA%E8%BF%AA%E4%BA%89%E5%86%A0+%E5%88%98%E8%AF%97%E9%9B%AF%E8%B4%9F%E8%B4%A3%E6%8C%91%E8%BE%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235812"
+      "metric": "7333500"
     },
     {
       "title": "游客冒雪爬老君山冰美式越喝冰越多",
       "url": "https://www.baidu.com/s?wd=%E6%B8%B8%E5%AE%A2%E5%86%92%E9%9B%AA%E7%88%AC%E8%80%81%E5%90%9B%E5%B1%B1%E5%86%B0%E7%BE%8E%E5%BC%8F%E8%B6%8A%E5%96%9D%E5%86%B0%E8%B6%8A%E5%A4%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142146"
+      "metric": "7238046"
+    },
+    {
+      "title": "“我是人民警察 不会害你”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E6%98%AF%E4%BA%BA%E6%B0%91%E8%AD%A6%E5%AF%9F+%E4%B8%8D%E4%BC%9A%E5%AE%B3%E4%BD%A0%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7143141"
     },
     {
       "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
       "url": "https://www.baidu.com/s?wd=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045435"
+      "metric": "7046942"
     },
     {
-      "title": "三峡之巅雪后直拍太美了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%B3%A1%E4%B9%8B%E5%B7%85%E9%9B%AA%E5%90%8E%E7%9B%B4%E6%8B%8D%E5%A4%AA%E7%BE%8E%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6945725"
+      "title": "景区回应演员大雪中跳水",
+      "url": "https://www.baidu.com/s?wd=%E6%99%AF%E5%8C%BA%E5%9B%9E%E5%BA%94%E6%BC%94%E5%91%98%E5%A4%A7%E9%9B%AA%E4%B8%AD%E8%B7%B3%E6%B0%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6946817"
     }
   ]
 }
