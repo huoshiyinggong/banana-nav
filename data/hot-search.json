@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-14T01:00:37.895Z",
-  "lastAttemptAt": "2026-12-14T01:00:37.895Z",
+  "fetchedAt": "2026-12-14T01:30:38.796Z",
+  "lastAttemptAt": "2026-12-14T01:30:38.796Z",
   "data": [
     {
       "title": "特朗普发文欢迎后补充专机抵达画面",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808387"
+      "metric": "7808265"
     },
     {
-      "title": "甘肃地震已致14人遇难",
-      "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B414%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712738"
+      "title": "地震已致甘肃14人遇难",
+      "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7713845"
     },
     {
       "title": "从APEC到G20 中国方案汇聚发展合力",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615984"
+      "metric": "7618214"
     },
     {
       "title": "甘肃会宁5.8级地震",
       "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523901"
+      "metric": "7522816"
     },
     {
-      "title": "中美元首将历史性实现年内四次会晤",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%B0%86%E5%8E%86%E5%8F%B2%E6%80%A7%E5%AE%9E%E7%8E%B0%E5%B9%B4%E5%86%85%E5%9B%9B%E6%AC%A1%E4%BC%9A%E6%99%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426377"
+      "title": "G20为什么叫“20”却有21个成员",
+      "url": "https://www.baidu.com/s?wd=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7428255"
     },
     {
       "title": "女子机洗窗帘后天塌了",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%9C%BA%E6%B4%97%E7%AA%97%E5%B8%98%E5%90%8E%E5%A4%A9%E5%A1%8C%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332214"
+      "metric": "7327588"
     },
     {
-      "title": "巴西选手雨果首夺WTT总决赛冠军",
-      "url": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%A5%BF%E9%80%89%E6%89%8B%E9%9B%A8%E6%9E%9C%E9%A6%96%E5%A4%BAWTT%E6%80%BB%E5%86%B3%E8%B5%9B%E5%86%A0%E5%86%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7233310"
+      "title": "官方最新研判：极端情况要果断封路",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E7%A0%94%E5%88%A4%EF%BC%9A%E6%9E%81%E7%AB%AF%E6%83%85%E5%86%B5%E8%A6%81%E6%9E%9C%E6%96%AD%E5%B0%81%E8%B7%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7236847"
     },
     {
       "title": "央视曝光后苏州连夜核查处置",
       "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E8%8B%8F%E5%B7%9E%E8%BF%9E%E5%A4%9C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142262"
+      "metric": "7136311"
     },
     {
       "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
       "url": "https://www.baidu.com/s?wd=%E5%85%AD%E9%81%93%E7%99%BD%E7%83%9F%E5%AF%84%E5%93%80%E6%80%9D+%E6%88%98%E9%B9%B0%E5%A5%8B%E9%A3%9E%E6%85%B0%E5%BF%A0%E9%AD%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043920"
+      "metric": "7045676"
     },
     {
-      "title": "车锁完好 后备厢的茅台现金一夜消失",
-      "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E9%94%81%E5%AE%8C%E5%A5%BD+%E5%90%8E%E5%A4%87%E5%8E%A2%E7%9A%84%E8%8C%85%E5%8F%B0%E7%8E%B0%E9%87%91%E4%B8%80%E5%A4%9C%E6%B6%88%E5%A4%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951984"
+      "title": "暴雪冰冻低温大风 四预警齐发",
+      "url": "https://www.baidu.com/s?wd=%E6%9A%B4%E9%9B%AA%E5%86%B0%E5%86%BB%E4%BD%8E%E6%B8%A9%E5%A4%A7%E9%A3%8E+%E5%9B%9B%E9%A2%84%E8%AD%A6%E9%BD%90%E5%8F%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6948325"
     }
   ]
 }
