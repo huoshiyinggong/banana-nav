@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-14T03:30:29.229Z",
-  "lastAttemptAt": "2026-12-14T03:30:29.229Z",
+  "fetchedAt": "2026-12-14T04:00:38.533Z",
+  "lastAttemptAt": "2026-12-14T04:00:38.533Z",
   "data": [
     {
       "title": "习近平对甘肃5.8级地震作重要指示",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%AF%B9%E7%94%98%E8%82%835.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%BD%9C%E9%87%8D%E8%A6%81%E6%8C%87%E7%A4%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808492"
+      "metric": "7808452"
     },
     {
       "title": "特朗普发文欢迎后补充专机抵达画面",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712072"
+      "metric": "7711988"
     },
     {
       "title": "70秒看懂G20峰会是个什么会",
       "url": "https://www.baidu.com/s?wd=70%E7%A7%92%E7%9C%8B%E6%87%82G20%E5%B3%B0%E4%BC%9A%E6%98%AF%E4%B8%AA%E4%BB%80%E4%B9%88%E4%BC%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618543"
+      "metric": "7616178"
     },
     {
-      "title": "俄外长抵美 穿短袖牛仔裤走下舷梯",
-      "url": "https://www.baidu.com/s?wd=%E4%BF%84%E5%A4%96%E9%95%BF%E6%8A%B5%E7%BE%8E+%E7%A9%BF%E7%9F%AD%E8%A2%96%E7%89%9B%E4%BB%94%E8%A3%A4%E8%B5%B0%E4%B8%8B%E8%88%B7%E6%A2%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523475"
+      "title": "高市早苗带着“投名状”赴美",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%B8%A6%E7%9D%80%E2%80%9C%E6%8A%95%E5%90%8D%E7%8A%B6%E2%80%9D%E8%B5%B4%E7%BE%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7522145"
     },
     {
-      "title": "官方最新研判：极端情况要果断封路",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E6%9C%80%E6%96%B0%E7%A0%94%E5%88%A4%EF%BC%9A%E6%9E%81%E7%AB%AF%E6%83%85%E5%86%B5%E8%A6%81%E6%9E%9C%E6%96%AD%E5%B0%81%E8%B7%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427845"
+      "title": "12年花近40亿美元 贾跃亭放弃造车",
+      "url": "https://www.baidu.com/s?wd=12%E5%B9%B4%E8%8A%B1%E8%BF%9140%E4%BA%BF%E7%BE%8E%E5%85%83+%E8%B4%BE%E8%B7%83%E4%BA%AD%E6%94%BE%E5%BC%83%E9%80%A0%E8%BD%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7429115"
     },
     {
       "title": "甘肃地震救援最新情况",
       "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E6%95%91%E6%8F%B4%E6%9C%80%E6%96%B0%E6%83%85%E5%86%B5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332947"
+      "metric": "7329840"
     },
     {
       "title": "班级群接龙驱逐9岁学生",
       "url": "https://www.baidu.com/s?wd=%E7%8F%AD%E7%BA%A7%E7%BE%A4%E6%8E%A5%E9%BE%99%E9%A9%B1%E9%80%909%E5%B2%81%E5%AD%A6%E7%94%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232255"
+      "metric": "7238714"
     },
     {
       "title": "24岁小伙存款400万立遗嘱留给母亲",
       "url": "https://www.baidu.com/s?wd=24%E5%B2%81%E5%B0%8F%E4%BC%99%E5%AD%98%E6%AC%BE400%E4%B8%87%E7%AB%8B%E9%81%97%E5%98%B1%E7%95%99%E7%BB%99%E6%AF%8D%E4%BA%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143389"
+      "metric": "7140292"
     },
     {
       "title": "看见中国经济的确定性力量",
       "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E8%A7%81%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E7%9A%84%E7%A1%AE%E5%AE%9A%E6%80%A7%E5%8A%9B%E9%87%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042808"
+      "metric": "7041682"
     },
     {
-      "title": "人民日报评职校实习乱象",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E8%81%8C%E6%A0%A1%E5%AE%9E%E4%B9%A0%E4%B9%B1%E8%B1%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6950876"
+      "title": "央视曝光后包头连夜开展核查处置",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E5%90%8E%E5%8C%85%E5%A4%B4%E8%BF%9E%E5%A4%9C%E5%BC%80%E5%B1%95%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6943989"
     }
   ]
 }
