@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-15T02:30:29.480Z",
-  "lastAttemptAt": "2026-12-15T02:30:29.480Z",
+  "fetchedAt": "2026-12-15T03:00:49.674Z",
+  "lastAttemptAt": "2026-12-15T03:00:49.674Z",
   "data": [
     {
-      "title": "G20领导人晚宴特朗普亲自安排座次",
-      "url": "https://www.baidu.com/s?wd=G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92%E5%BA%A7%E6%AC%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808742"
+      "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7809001"
     },
     {
       "title": "武汉暴雪",
       "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713098"
+      "metric": "7714162"
     },
     {
       "title": "战机飞越致敬 欢迎二十国集团领导人",
       "url": "https://www.baidu.com/s?wd=%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E8%87%B4%E6%95%AC+%E6%AC%A2%E8%BF%8E%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618630"
+      "metric": "7616296"
     },
     {
-      "title": "普京：当总统期间仅一次“勃然大怒”",
-      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%EF%BC%9A%E5%BD%93%E6%80%BB%E7%BB%9F%E6%9C%9F%E9%97%B4%E4%BB%85%E4%B8%80%E6%AC%A1%E2%80%9C%E5%8B%83%E7%84%B6%E5%A4%A7%E6%80%92%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521461"
+      "title": "G20领导人晚宴特朗普亲自安排座次",
+      "url": "https://www.baidu.com/s?wd=G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92%E5%BA%A7%E6%AC%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7521006"
     },
     {
       "title": "片仔癀对渐冻症有疗效？公司回应",
       "url": "https://www.baidu.com/s?wd=%E7%89%87%E4%BB%94%E7%99%80%E5%AF%B9%E6%B8%90%E5%86%BB%E7%97%87%E6%9C%89%E7%96%97%E6%95%88%EF%BC%9F%E5%85%AC%E5%8F%B8%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428701"
-    },
-    {
-      "title": "儿子400元帽子被亲妈给牛犊戴上了",
-      "url": "https://www.baidu.com/s?wd=%E5%84%BF%E5%AD%90400%E5%85%83%E5%B8%BD%E5%AD%90%E8%A2%AB%E4%BA%B2%E5%A6%88%E7%BB%99%E7%89%9B%E7%8A%8A%E6%88%B4%E4%B8%8A%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7327700"
-    },
-    {
-      "title": "G20欢迎晚宴菜单",
-      "url": "https://www.baidu.com/s?wd=G20%E6%AC%A2%E8%BF%8E%E6%99%9A%E5%AE%B4%E8%8F%9C%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238648"
+      "metric": "7425661"
     },
     {
       "title": "甘肃会宁5.8级地震为何伤亡较重",
       "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140572"
+      "metric": "7331441"
     },
     {
-      "title": "致敬风雪夜的守护者",
-      "url": "https://www.baidu.com/s?wd=%E8%87%B4%E6%95%AC%E9%A3%8E%E9%9B%AA%E5%A4%9C%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7040744"
+      "title": "G20欢迎晚宴菜单",
+      "url": "https://www.baidu.com/s?wd=G20%E6%AC%A2%E8%BF%8E%E6%99%9A%E5%AE%B4%E8%8F%9C%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232559"
     },
     {
       "title": "两个最清澈的群体相遇了",
       "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E4%B8%AA%E6%9C%80%E6%B8%85%E6%BE%88%E7%9A%84%E7%BE%A4%E4%BD%93%E7%9B%B8%E9%81%87%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944546"
+      "metric": "7143734"
+    },
+    {
+      "title": "致敬风雪夜的守护者",
+      "url": "https://www.baidu.com/s?wd=%E8%87%B4%E6%95%AC%E9%A3%8E%E9%9B%AA%E5%A4%9C%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7044044"
+    },
+    {
+      "title": "不是流感 这种病毒来势汹汹",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E6%98%AF%E6%B5%81%E6%84%9F+%E8%BF%99%E7%A7%8D%E7%97%85%E6%AF%92%E6%9D%A5%E5%8A%BF%E6%B1%B9%E6%B1%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6949284"
     }
   ]
 }
