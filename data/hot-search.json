@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-15T03:00:49.674Z",
-  "lastAttemptAt": "2026-12-15T03:00:49.674Z",
+  "fetchedAt": "2026-12-15T03:30:33.172Z",
+  "lastAttemptAt": "2026-12-15T03:30:33.172Z",
   "data": [
     {
       "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809001"
-    },
-    {
-      "title": "武汉暴雪",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714162"
-    },
-    {
-      "title": "战机飞越致敬 欢迎二十国集团领导人",
-      "url": "https://www.baidu.com/s?wd=%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E8%87%B4%E6%95%AC+%E6%AC%A2%E8%BF%8E%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616296"
+      "metric": "7809433"
     },
     {
       "title": "G20领导人晚宴特朗普亲自安排座次",
       "url": "https://www.baidu.com/s?wd=G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%9A%E5%AE%B4%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92%E5%BA%A7%E6%AC%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521006"
+      "metric": "7713535"
     },
     {
-      "title": "片仔癀对渐冻症有疗效？公司回应",
-      "url": "https://www.baidu.com/s?wd=%E7%89%87%E4%BB%94%E7%99%80%E5%AF%B9%E6%B8%90%E5%86%BB%E7%97%87%E6%9C%89%E7%96%97%E6%95%88%EF%BC%9F%E5%85%AC%E5%8F%B8%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425661"
+      "title": "战机飞越致敬 欢迎二十国集团领导人",
+      "url": "https://www.baidu.com/s?wd=%E6%88%98%E6%9C%BA%E9%A3%9E%E8%B6%8A%E8%87%B4%E6%95%AC+%E6%AC%A2%E8%BF%8E%E4%BA%8C%E5%8D%81%E5%9B%BD%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7617289"
     },
     {
-      "title": "甘肃会宁5.8级地震为何伤亡较重",
-      "url": "https://www.baidu.com/s?wd=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87%E4%B8%BA%E4%BD%95%E4%BC%A4%E4%BA%A1%E8%BE%83%E9%87%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331441"
+      "title": "特朗普在G20介绍习主席：我的好朋友",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9C%A8G20%E4%BB%8B%E7%BB%8D%E4%B9%A0%E4%B8%BB%E5%B8%AD%EF%BC%9A%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7520584"
     },
     {
-      "title": "G20欢迎晚宴菜单",
-      "url": "https://www.baidu.com/s?wd=G20%E6%AC%A2%E8%BF%8E%E6%99%9A%E5%AE%B4%E8%8F%9C%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232559"
+      "title": "二线豪车指导价已失去参考价值",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%8C%E7%BA%BF%E8%B1%AA%E8%BD%A6%E6%8C%87%E5%AF%BC%E4%BB%B7%E5%B7%B2%E5%A4%B1%E5%8E%BB%E5%8F%82%E8%80%83%E4%BB%B7%E5%80%BC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7424278"
     },
     {
-      "title": "两个最清澈的群体相遇了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E4%B8%AA%E6%9C%80%E6%B8%85%E6%BE%88%E7%9A%84%E7%BE%A4%E4%BD%93%E7%9B%B8%E9%81%87%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143734"
+      "title": "男子自制空调房放羊一觉睡丢107只羊",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%87%AA%E5%88%B6%E7%A9%BA%E8%B0%83%E6%88%BF%E6%94%BE%E7%BE%8A%E4%B8%80%E8%A7%89%E7%9D%A1%E4%B8%A2107%E5%8F%AA%E7%BE%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7328103"
     },
     {
-      "title": "致敬风雪夜的守护者",
-      "url": "https://www.baidu.com/s?wd=%E8%87%B4%E6%95%AC%E9%A3%8E%E9%9B%AA%E5%A4%9C%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7044044"
+      "title": "特朗普送的“东道主礼物”曝光",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E2%80%9C%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E2%80%9D%E6%9B%9D%E5%85%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7238937"
     },
     {
       "title": "不是流感 这种病毒来势汹汹",
       "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E6%98%AF%E6%B5%81%E6%84%9F+%E8%BF%99%E7%A7%8D%E7%97%85%E6%AF%92%E6%9D%A5%E5%8A%BF%E6%B1%B9%E6%B1%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6949284"
+      "metric": "7138688"
+    },
+    {
+      "title": "致敬风雪夜的守护者",
+      "url": "https://www.baidu.com/s?wd=%E8%87%B4%E6%95%AC%E9%A3%8E%E9%9B%AA%E5%A4%9C%E7%9A%84%E5%AE%88%E6%8A%A4%E8%80%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7045648"
+    },
+    {
+      "title": "两个最清澈的群体相遇了",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E4%B8%AA%E6%9C%80%E6%B8%85%E6%BE%88%E7%9A%84%E7%BE%A4%E4%BD%93%E7%9B%B8%E9%81%87%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6948344"
     }
   ]
 }
