@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-16T04:30:20.928Z",
-  "lastAttemptAt": "2026-12-16T04:30:20.928Z",
+  "fetchedAt": "2026-12-16T05:00:34.392Z",
+  "lastAttemptAt": "2026-12-16T05:00:34.392Z",
   "data": [
     {
       "title": "习近平出席特朗普举行的晚宴",
       "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809431"
+      "metric": "7809009"
     },
     {
-      "title": "电脑价格创纪录上涨",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E5%88%9B%E7%BA%AA%E5%BD%95%E4%B8%8A%E6%B6%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712872"
+      "title": "中美元首达成重要共识",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7712542"
     },
     {
       "title": "11月国民经济成绩单公布",
       "url": "https://www.baidu.com/s?wd=11%E6%9C%88%E5%9B%BD%E6%B0%91%E7%BB%8F%E6%B5%8E%E6%88%90%E7%BB%A9%E5%8D%95%E5%85%AC%E5%B8%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619032"
+      "metric": "7616156"
     },
     {
-      "title": "第四套人民币贰角纸币上的姑娘是谁",
-      "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%9B%9B%E5%A5%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%B0%E8%A7%92%E7%BA%B8%E5%B8%81%E4%B8%8A%E7%9A%84%E5%A7%91%E5%A8%98%E6%98%AF%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520180"
+      "title": "电脑价格创纪录上涨",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E5%88%9B%E7%BA%AA%E5%BD%95%E4%B8%8A%E6%B6%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7519834"
     },
     {
       "title": "《复联5》口碑崩了",
       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E5%8F%A3%E7%A2%91%E5%B4%A9%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424939"
+      "metric": "7428268"
     },
     {
-      "title": "刷新历史：武汉这场雪65年来同期最大",
-      "url": "https://www.baidu.com/s?wd=%E5%88%B7%E6%96%B0%E5%8E%86%E5%8F%B2%EF%BC%9A%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA65%E5%B9%B4%E6%9D%A5%E5%90%8C%E6%9C%9F%E6%9C%80%E5%A4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329499"
+      "title": "第四套人民币贰角纸币上的姑娘是谁",
+      "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%9B%9B%E5%A5%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%B0%E8%A7%92%E7%BA%B8%E5%B8%81%E4%B8%8A%E7%9A%84%E5%A7%91%E5%A8%98%E6%98%AF%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7332142"
     },
     {
-      "title": "吉林省委常委、统战部部长邱江被查",
-      "url": "https://www.baidu.com/s?wd=%E5%90%89%E6%9E%97%E7%9C%81%E5%A7%94%E5%B8%B8%E5%A7%94%E3%80%81%E7%BB%9F%E6%88%98%E9%83%A8%E9%83%A8%E9%95%BF%E9%82%B1%E6%B1%9F%E8%A2%AB%E6%9F%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238785"
+      "title": "特朗普表示美方对台政策不变",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E7%A4%BA%E7%BE%8E%E6%96%B9%E5%AF%B9%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8F%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7231598"
     },
     {
-      "title": "4000元网购羽绒服只收到一包清洁剂",
-      "url": "https://www.baidu.com/s?wd=4000%E5%85%83%E7%BD%91%E8%B4%AD%E7%BE%BD%E7%BB%92%E6%9C%8D%E5%8F%AA%E6%94%B6%E5%88%B0%E4%B8%80%E5%8C%85%E6%B8%85%E6%B4%81%E5%89%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139961"
+      "title": "丈夫去世 153万被每笔49900分次取空",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%88%E5%A4%AB%E5%8E%BB%E4%B8%96+153%E4%B8%87%E8%A2%AB%E6%AF%8F%E7%AC%9449900%E5%88%86%E6%AC%A1%E5%8F%96%E7%A9%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7144005"
     },
     {
       "title": "经济发展不断上“新”",
       "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E4%B8%8D%E6%96%AD%E4%B8%8A%E2%80%9C%E6%96%B0%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7044503"
+      "metric": "7042093"
     },
     {
-      "title": "老人离世将财产全留给邻居",
-      "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA%E7%A6%BB%E4%B8%96%E5%B0%86%E8%B4%A2%E4%BA%A7%E5%85%A8%E7%95%99%E7%BB%99%E9%82%BB%E5%B1%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6950115"
+      "title": "刷新历史：武汉这场雪65年来同期最大",
+      "url": "https://www.baidu.com/s?wd=%E5%88%B7%E6%96%B0%E5%8E%86%E5%8F%B2%EF%BC%9A%E6%AD%A6%E6%B1%89%E8%BF%99%E5%9C%BA%E9%9B%AA65%E5%B9%B4%E6%9D%A5%E5%90%8C%E6%9C%9F%E6%9C%80%E5%A4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6944402"
     }
   ]
 }
