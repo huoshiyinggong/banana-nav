@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-16T07:30:26.566Z",
-  "lastAttemptAt": "2026-12-16T07:30:26.566Z",
+  "fetchedAt": "2026-12-16T08:00:26.077Z",
+  "lastAttemptAt": "2026-12-16T08:00:26.077Z",
   "data": [
     {
       "title": "特朗普：美国愿向中国出口更多芯片",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%84%BF%E5%90%91%E4%B8%AD%E5%9B%BD%E5%87%BA%E5%8F%A3%E6%9B%B4%E5%A4%9A%E8%8A%AF%E7%89%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808281"
+      "metric": "7809499"
     },
     {
       "title": "特朗普突然结束发言：要和习主席晚宴",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E7%84%B6%E7%BB%93%E6%9D%9F%E5%8F%91%E8%A8%80%EF%BC%9A%E8%A6%81%E5%92%8C%E4%B9%A0%E4%B8%BB%E5%B8%AD%E6%99%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714126"
+      "metric": "7712906"
     },
     {
       "title": "经济全球化仍是时代大势",
       "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616216"
+      "metric": "7616945"
     },
     {
       "title": "雪天有人点外卖存负罪感 外卖员回应",
       "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520237"
+      "metric": "7523072"
     },
     {
-      "title": "奶龙告了奶蛙",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B6%E9%BE%99%E5%91%8A%E4%BA%86%E5%A5%B6%E8%9B%99&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427964"
-    },
-    {
-      "title": "中美元首达成重要共识",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332188"
+      "title": "超4000万部手机定位信息泄露",
+      "url": "https://www.baidu.com/s?wd=%E8%B6%854000%E4%B8%87%E9%83%A8%E6%89%8B%E6%9C%BA%E5%AE%9A%E4%BD%8D%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7429117"
     },
     {
       "title": "特朗普：不支持台湾地区领导人的举动",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%8D%E6%94%AF%E6%8C%81%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E4%B8%BE%E5%8A%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235178"
+      "metric": "7328301"
+    },
+    {
+      "title": "中美元首达成重要共识",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BE%BE%E6%88%90%E9%87%8D%E8%A6%81%E5%85%B1%E8%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7236269"
     },
     {
       "title": "第四套人民币贰角纸币上的姑娘是谁",
       "url": "https://www.baidu.com/s?wd=%E7%AC%AC%E5%9B%9B%E5%A5%97%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%B0%E8%A7%92%E7%BA%B8%E5%B8%81%E4%B8%8A%E7%9A%84%E5%A7%91%E5%A8%98%E6%98%AF%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136810"
+      "metric": "7139880"
     },
     {
       "title": "G20经贸合作在全球形成良好示范效应",
       "url": "https://www.baidu.com/s?wd=G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%9C%A8%E5%85%A8%E7%90%83%E5%BD%A2%E6%88%90%E8%89%AF%E5%A5%BD%E7%A4%BA%E8%8C%83%E6%95%88%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7047813"
+      "metric": "7043397"
     },
     {
-      "title": "特朗普：乌克兰永远不会加入北约",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%8A%A0%E5%85%A5%E5%8C%97%E7%BA%A6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951782"
+      "title": "美财经女主持意外被巴菲特列入遗嘱",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%B4%A2%E7%BB%8F%E5%A5%B3%E4%B8%BB%E6%8C%81%E6%84%8F%E5%A4%96%E8%A2%AB%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%88%97%E5%85%A5%E9%81%97%E5%98%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6944706"
     }
   ]
 }
