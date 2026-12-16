@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-16T10:30:27.268Z",
-  "lastAttemptAt": "2026-12-16T10:30:27.268Z",
+  "fetchedAt": "2026-12-16T11:00:27.986Z",
+  "lastAttemptAt": "2026-12-16T11:00:27.986Z",
   "data": [
     {
-      "title": "王毅：中美元首晚宴气氛比预想得好",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%AF%85%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%99%9A%E5%AE%B4%E6%B0%94%E6%B0%9B%E6%AF%94%E9%A2%84%E6%83%B3%E5%BE%97%E5%A5%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808334"
+      "title": "毛宁发布中美元首合照",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%8F%91%E5%B8%83%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%90%88%E7%85%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808524"
     },
     {
       "title": "高市被提醒想想蘑菇云下曾发生什么",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714243"
+      "metric": "7712948"
     },
     {
       "title": "经济全球化仍是时代大势",
       "url": "https://www.baidu.com/s?wd=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617642"
+      "metric": "7617616"
     },
     {
       "title": "特朗普点名赖清德 “台独”遭暴击",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E8%B5%96%E6%B8%85%E5%BE%B7+%E2%80%9C%E5%8F%B0%E7%8B%AC%E2%80%9D%E9%81%AD%E6%9A%B4%E5%87%BB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521304"
+      "metric": "7520724"
     },
     {
-      "title": "男子零下25度穿短袖游长白山雪岭",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%9B%B6%E4%B8%8B25%E5%BA%A6%E7%A9%BF%E7%9F%AD%E8%A2%96%E6%B8%B8%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%AA%E5%B2%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428553"
+      "title": "世界那么大我想去看看辞职老师现状",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7426647"
     },
     {
       "title": "小伙甲状腺术后狂飙英文 医生：正常",
       "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E4%BC%99%E7%94%B2%E7%8A%B6%E8%85%BA%E6%9C%AF%E5%90%8E%E7%8B%82%E9%A3%99%E8%8B%B1%E6%96%87+%E5%8C%BB%E7%94%9F%EF%BC%9A%E6%AD%A3%E5%B8%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331979"
+      "metric": "7331172"
     },
     {
       "title": "中方回应中日领导人在G20简短交谈",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E4%B8%AD%E6%97%A5%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%9C%A8G20%E7%AE%80%E7%9F%AD%E4%BA%A4%E8%B0%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234581"
+      "metric": "7231689"
     },
     {
-      "title": "雪天有人点外卖存负罪感 外卖员回应",
-      "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139927"
+      "title": "男子零下25度穿短袖游长白山雪岭",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E9%9B%B6%E4%B8%8B25%E5%BA%A6%E7%A9%BF%E7%9F%AD%E8%A2%96%E6%B8%B8%E9%95%BF%E7%99%BD%E5%B1%B1%E9%9B%AA%E5%B2%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7139105"
     },
     {
       "title": "G20经贸合作在全球形成良好示范效应",
       "url": "https://www.baidu.com/s?wd=G20%E7%BB%8F%E8%B4%B8%E5%90%88%E4%BD%9C%E5%9C%A8%E5%85%A8%E7%90%83%E5%BD%A2%E6%88%90%E8%89%AF%E5%A5%BD%E7%A4%BA%E8%8C%83%E6%95%88%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042012"
+      "metric": "7044105"
     },
     {
-      "title": "毛宁发布中美元首合照",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%8F%91%E5%B8%83%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%90%88%E7%85%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6948663"
+      "title": "雪天有人点外卖存负罪感 外卖员回应",
+      "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%A4%A9%E6%9C%89%E4%BA%BA%E7%82%B9%E5%A4%96%E5%8D%96%E5%AD%98%E8%B4%9F%E7%BD%AA%E6%84%9F+%E5%A4%96%E5%8D%96%E5%91%98%E5%9B%9E%E5%BA%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6944409"
     }
   ]
 }
