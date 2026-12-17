@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-16T23:30:26.200Z",
-  "lastAttemptAt": "2026-12-16T23:30:26.200Z",
+  "fetchedAt": "2026-12-17T00:00:29.804Z",
+  "lastAttemptAt": "2026-12-17T00:00:29.804Z",
   "data": [
     {
-      "title": "特朗普罕见点名台湾地区领导人",
-      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809356"
+      "title": "人民日报评充电宝再出“新规”",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E5%85%85%E7%94%B5%E5%AE%9D%E5%86%8D%E5%87%BA%E2%80%9C%E6%96%B0%E8%A7%84%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7807854"
     },
     {
-      "title": "高市离开后墨西哥女总统表情亮了",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%A6%BB%E5%BC%80%E5%90%8E%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%A5%B3%E6%80%BB%E7%BB%9F%E8%A1%A8%E6%83%85%E4%BA%AE%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713724"
+      "title": "胖东来发布“洗发水”调查报告",
+      "url": "https://www.baidu.com/s?wd=%E8%83%96%E4%B8%9C%E6%9D%A5%E5%8F%91%E5%B8%83%E2%80%9C%E6%B4%97%E5%8F%91%E6%B0%B4%E2%80%9D%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7713450"
     },
     {
       "title": "数读消费市场新动向",
       "url": "https://www.baidu.com/s?wd=%E6%95%B0%E8%AF%BB%E6%B6%88%E8%B4%B9%E5%B8%82%E5%9C%BA%E6%96%B0%E5%8A%A8%E5%90%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619040"
+      "metric": "7618719"
     },
     {
       "title": "三大政策性银行 集体发声",
       "url": "https://www.baidu.com/s?wd=%E4%B8%89%E5%A4%A7%E6%94%BF%E7%AD%96%E6%80%A7%E9%93%B6%E8%A1%8C+%E9%9B%86%E4%BD%93%E5%8F%91%E5%A3%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522762"
+      "metric": "7522604"
     },
     {
       "title": "最后一批00后要成年了",
       "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%90%8E%E4%B8%80%E6%89%B900%E5%90%8E%E8%A6%81%E6%88%90%E5%B9%B4%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425247"
+      "metric": "7427979"
     },
     {
       "title": "“不要可怜孩子冷 可怜的是家长”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%B8%8D%E8%A6%81%E5%8F%AF%E6%80%9C%E5%AD%A9%E5%AD%90%E5%86%B7+%E5%8F%AF%E6%80%9C%E7%9A%84%E6%98%AF%E5%AE%B6%E9%95%BF%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328914"
+      "metric": "7327617"
     },
     {
-      "title": "武汉暴雪后又有暴雪",
-      "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E6%B1%89%E6%9A%B4%E9%9B%AA%E5%90%8E%E5%8F%88%E6%9C%89%E6%9A%B4%E9%9B%AA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234088"
+      "title": "特朗普罕见点名台湾地区领导人",
+      "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%BD%95%E8%A7%81%E7%82%B9%E5%90%8D%E5%8F%B0%E6%B9%BE%E5%9C%B0%E5%8C%BA%E9%A2%86%E5%AF%BC%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7234302"
     },
     {
       "title": "山东舰入列七周年",
       "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E8%88%B0%E5%85%A5%E5%88%97%E4%B8%83%E5%91%A8%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137360"
+      "metric": "7138996"
     },
     {
       "title": "看不见的六张网 托起热气腾腾的日子",
       "url": "https://www.baidu.com/s?wd=%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91+%E6%89%98%E8%B5%B7%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E6%97%A5%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041552"
+      "metric": "7039429"
     },
     {
       "title": "《复联5》观众看后直呼不该拍",
       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E8%A7%82%E4%BC%97%E7%9C%8B%E5%90%8E%E7%9B%B4%E5%91%BC%E4%B8%8D%E8%AF%A5%E6%8B%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946635"
+      "metric": "6945758"
     }
   ]
 }
