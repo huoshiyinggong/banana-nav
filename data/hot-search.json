@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-17T11:00:26.177Z",
-  "lastAttemptAt": "2026-12-17T11:00:26.177Z",
+  "fetchedAt": "2026-12-17T11:30:32.851Z",
+  "lastAttemptAt": "2026-12-17T11:30:32.851Z",
   "data": [
-    {
-      "title": "涉幽灵外卖 快手被罚没4.17亿元",
-      "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96+%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A%E6%B2%A14.17%E4%BA%BF%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809375"
-    },
     {
       "title": "特朗普对赖清德发出严重警告",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712180"
-    },
-    {
-      "title": "体现在全球治理中的大国担当",
-      "url": "https://www.baidu.com/s?wd=%E4%BD%93%E7%8E%B0%E5%9C%A8%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E4%B8%AD%E7%9A%84%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617226"
-    },
-    {
-      "title": "高市早苗在G20上告了三状没人理",
-      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%9C%A8G20%E4%B8%8A%E5%91%8A%E4%BA%86%E4%B8%89%E7%8A%B6%E6%B2%A1%E4%BA%BA%E7%90%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7524193"
-    },
-    {
-      "title": "一颗苹果33元 谁在为水果刺客买单",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%A2%97%E8%8B%B9%E6%9E%9C33%E5%85%83+%E8%B0%81%E5%9C%A8%E4%B8%BA%E6%B0%B4%E6%9E%9C%E5%88%BA%E5%AE%A2%E4%B9%B0%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427648"
-    },
-    {
-      "title": "C罗打破尘封近90年头球纪录",
-      "url": "https://www.baidu.com/s?wd=C%E7%BD%97%E6%89%93%E7%A0%B4%E5%B0%98%E5%B0%81%E8%BF%9190%E5%B9%B4%E5%A4%B4%E7%90%83%E7%BA%AA%E5%BD%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329822"
-    },
-    {
-      "title": "菲律宾副总统莎拉被定罪免职",
-      "url": "https://www.baidu.com/s?wd=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%8E%8E%E6%8B%89%E8%A2%AB%E5%AE%9A%E7%BD%AA%E5%85%8D%E8%81%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236983"
-    },
-    {
-      "title": "DeepSeek投了一位95后",
-      "url": "https://www.baidu.com/s?wd=DeepSeek%E6%8A%95%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138221"
-    },
-    {
-      "title": "“十五五”高铁建设重在联网补网强链",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E9%AB%98%E9%93%81%E5%BB%BA%E8%AE%BE%E9%87%8D%E5%9C%A8%E8%81%94%E7%BD%91%E8%A1%A5%E7%BD%91%E5%BC%BA%E9%93%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046781"
+      "metric": "7808096"
     },
     {
       "title": "新入职教师发极端思想博文被开除",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%85%A5%E8%81%8C%E6%95%99%E5%B8%88%E5%8F%91%E6%9E%81%E7%AB%AF%E6%80%9D%E6%83%B3%E5%8D%9A%E6%96%87%E8%A2%AB%E5%BC%80%E9%99%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6943740"
+      "metric": "7713297"
+    },
+    {
+      "title": "体现在全球治理中的大国担当",
+      "url": "https://www.baidu.com/s?wd=%E4%BD%93%E7%8E%B0%E5%9C%A8%E5%85%A8%E7%90%83%E6%B2%BB%E7%90%86%E4%B8%AD%E7%9A%84%E5%A4%A7%E5%9B%BD%E6%8B%85%E5%BD%93&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7617491"
+    },
+    {
+      "title": "一颗苹果33元 谁在为水果刺客买单",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E9%A2%97%E8%8B%B9%E6%9E%9C33%E5%85%83+%E8%B0%81%E5%9C%A8%E4%B8%BA%E6%B0%B4%E6%9E%9C%E5%88%BA%E5%AE%A2%E4%B9%B0%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7521799"
+    },
+    {
+      "title": "高市早苗在G20上告了三状没人理",
+      "url": "https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%9C%A8G20%E4%B8%8A%E5%91%8A%E4%BA%86%E4%B8%89%E7%8A%B6%E6%B2%A1%E4%BA%BA%E7%90%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7425798"
+    },
+    {
+      "title": "涉幽灵外卖 快手被罚没4.17亿元",
+      "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%B9%BD%E7%81%B5%E5%A4%96%E5%8D%96+%E5%BF%AB%E6%89%8B%E8%A2%AB%E7%BD%9A%E6%B2%A14.17%E4%BA%BF%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7333290"
+    },
+    {
+      "title": "加拿大总理拿美国席牌逗笑特朗普",
+      "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%80%BB%E7%90%86%E6%8B%BF%E7%BE%8E%E5%9B%BD%E5%B8%AD%E7%89%8C%E9%80%97%E7%AC%91%E7%89%B9%E6%9C%97%E6%99%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235480"
+    },
+    {
+      "title": "DeepSeek投了一位95后",
+      "url": "https://www.baidu.com/s?wd=DeepSeek%E6%8A%95%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138597"
+    },
+    {
+      "title": "“十五五”高铁建设重在联网补网强链",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E9%AB%98%E9%93%81%E5%BB%BA%E8%AE%BE%E9%87%8D%E5%9C%A8%E8%81%94%E7%BD%91%E8%A1%A5%E7%BD%91%E5%BC%BA%E9%93%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7042296"
+    },
+    {
+      "title": "羊年春晚官宣",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6952501"
     }
   ]
 }
