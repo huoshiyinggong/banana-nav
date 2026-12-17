@@ -1,21 +1,21 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-17T04:30:27.982Z",
-  "lastAttemptAt": "2026-12-17T04:30:27.982Z",
+  "fetchedAt": "2026-12-17T05:00:28.582Z",
+  "lastAttemptAt": "2026-12-17T05:00:28.582Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "17",
-      "feelsLike": "15",
+      "temp": "18",
+      "feelsLike": "16",
       "text": "阴",
       "icon": "104",
-      "obsTime": "2026-12-17T12:15+08:00",
+      "obsTime": "2026-12-17T12:48+08:00",
       "windDir": "北风",
-      "windScale": "2",
-      "windSpeed": "11",
+      "windScale": "3",
+      "windSpeed": "13",
       "humidity": "75",
       "precip": "0.0",
       "pressure": "1012",
@@ -24,8 +24,8 @@
       "dew": "13"
     },
     "range": {
-      "min": "12",
-      "max": "17"
+      "min": "14",
+      "max": "18"
     },
     "daily": [
       {
@@ -33,8 +33,8 @@
         "label": "今天",
         "text": "阴",
         "icon": "104",
-        "tempMin": "12",
-        "tempMax": "17",
+        "tempMin": "14",
+        "tempMax": "18",
         "sunrise": "06:57",
         "sunset": "17:42",
         "humidity": "74",
@@ -75,8 +75,8 @@
         "label": "周日",
         "text": "多云",
         "icon": "101",
-        "tempMin": "8",
-        "tempMax": "16",
+        "tempMin": "9",
+        "tempMax": "12",
         "sunrise": "06:58",
         "sunset": "17:43",
         "humidity": "65",
@@ -89,8 +89,8 @@
         "label": "周一",
         "text": "多云",
         "icon": "101",
-        "tempMin": "9",
-        "tempMax": "15",
+        "tempMin": "10",
+        "tempMax": "13",
         "sunrise": "06:59",
         "sunset": "17:44",
         "humidity": "62",
@@ -103,7 +103,7 @@
         "label": "周二",
         "text": "多云",
         "icon": "101",
-        "tempMin": "12",
+        "tempMin": "14",
         "tempMax": "18",
         "sunrise": "06:59",
         "sunset": "17:44",
@@ -115,10 +115,10 @@
       {
         "date": "2026-12-23",
         "label": "周三",
-        "text": "阴",
-        "icon": "104",
-        "tempMin": "15",
-        "tempMax": "19",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "16",
+        "tempMax": "20",
         "sunrise": "07:00",
         "sunset": "17:45",
         "humidity": "75",
@@ -161,8 +161,8 @@
         "label": "周日",
         "text": "多云",
         "icon": "101",
-        "tempMin": "8",
-        "tempMax": "16",
+        "tempMin": "9",
+        "tempMax": "12",
         "sunrise": "06:58",
         "sunset": "17:43",
         "humidity": "65",
@@ -175,8 +175,8 @@
         "label": "周一",
         "text": "多云",
         "icon": "101",
-        "tempMin": "9",
-        "tempMax": "15",
+        "tempMin": "10",
+        "tempMax": "13",
         "sunrise": "06:59",
         "sunset": "17:44",
         "humidity": "62",
@@ -189,7 +189,7 @@
         "label": "周二",
         "text": "多云",
         "icon": "101",
-        "tempMin": "12",
+        "tempMin": "14",
         "tempMax": "18",
         "sunrise": "06:59",
         "sunset": "17:44",
@@ -201,10 +201,10 @@
       {
         "date": "2026-12-23",
         "label": "周三",
-        "text": "阴",
-        "icon": "104",
-        "tempMin": "15",
-        "tempMax": "19",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "16",
+        "tempMax": "20",
         "sunrise": "07:00",
         "sunset": "17:45",
         "humidity": "75",
@@ -214,12 +214,6 @@
       }
     ],
     "hourly": [
-      {
-        "fxTime": "2026-12-17T13:00+08:00",
-        "temp": "17",
-        "icon": "104",
-        "text": "阴"
-      },
       {
         "fxTime": "2026-12-17T14:00+08:00",
         "temp": "17",
@@ -357,9 +351,15 @@
         "temp": "18",
         "icon": "305",
         "text": "小雨"
+      },
+      {
+        "fxTime": "2026-12-18T13:00+08:00",
+        "temp": "18",
+        "icon": "305",
+        "text": "小雨"
       }
     ],
-    "updateTime": "2026-12-17T12:28+08:00",
+    "updateTime": "2026-12-17T13:00+08:00",
     "refer": {
       "sources": [
         "QWeather"
