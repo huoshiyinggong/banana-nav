@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-17T23:30:50.084Z",
-  "lastAttemptAt": "2026-12-17T23:30:50.084Z",
+  "fetchedAt": "2026-12-18T00:00:30.300Z",
+  "lastAttemptAt": "2026-12-18T00:00:30.300Z",
   "data": [
-    {
-      "title": "英伟达暴涨近12% 美股科技股狂飙",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%B4%E6%B6%A8%E8%BF%9112%25+%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E7%8B%82%E9%A3%99&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809689"
-    },
     {
       "title": "今天夜间将迎降雪最强时段",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%A4%A9%E5%A4%9C%E9%97%B4%E5%B0%86%E8%BF%8E%E9%99%8D%E9%9B%AA%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713282"
+      "metric": "7809476"
+    },
+    {
+      "title": "英伟达暴涨近12% 美股科技股狂飙",
+      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%B4%E6%B6%A8%E8%BF%9112%25+%E7%BE%8E%E8%82%A1%E7%A7%91%E6%8A%80%E8%82%A1%E7%8B%82%E9%A3%99&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714671"
     },
     {
       "title": "为世界经济开辟更广阔的发展空间",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618337"
-    },
-    {
-      "title": "自称捐款100万实际捐0.1元男子被拘",
-      "url": "https://www.baidu.com/s?wd=%E8%87%AA%E7%A7%B0%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%900.1%E5%85%83%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8B%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523646"
+      "metric": "7618221"
     },
     {
       "title": "手机出现这行字 马上拔卡",
       "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424091"
+      "metric": "7520259"
     },
     {
-      "title": "2027年的立春除夕春节连一块了",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E7%9A%84%E7%AB%8B%E6%98%A5%E9%99%A4%E5%A4%95%E6%98%A5%E8%8A%82%E8%BF%9E%E4%B8%80%E5%9D%97%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332671"
+      "title": "人民日报评“声称捐百万实为一毛”",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7428285"
     },
     {
-      "title": "劲牌全员涨薪6千元 每周工作4天半",
-      "url": "https://www.baidu.com/s?wd=%E5%8A%B2%E7%89%8C%E5%85%A8%E5%91%98%E6%B6%A8%E8%96%AA6%E5%8D%83%E5%85%83+%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C4%E5%A4%A9%E5%8D%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236543"
-    },
-    {
-      "title": "大衣哥称已查清抹黑自己的人员",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E8%A1%A3%E5%93%A5%E7%A7%B0%E5%B7%B2%E6%9F%A5%E6%B8%85%E6%8A%B9%E9%BB%91%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BA%BA%E5%91%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140168"
-    },
-    {
-      "title": "对濒死猪肉事件必须一查到底",
-      "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E6%BF%92%E6%AD%BB%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E5%BF%85%E9%A1%BB%E4%B8%80%E6%9F%A5%E5%88%B0%E5%BA%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041799"
+      "title": "几十元手搓“保暖房”火了 太危险",
+      "url": "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7331501"
     },
     {
       "title": "孩子养到3岁半发现非亲生",
       "url": "https://www.baidu.com/s?wd=%E5%AD%A9%E5%AD%90%E5%85%BB%E5%88%B03%E5%B2%81%E5%8D%8A%E5%8F%91%E7%8E%B0%E9%9D%9E%E4%BA%B2%E7%94%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6952337"
+      "metric": "7232600"
+    },
+    {
+      "title": "自称捐款100万实际捐0.1元男子被拘",
+      "url": "https://www.baidu.com/s?wd=%E8%87%AA%E7%A7%B0%E6%8D%90%E6%AC%BE100%E4%B8%87%E5%AE%9E%E9%99%85%E6%8D%900.1%E5%85%83%E7%94%B7%E5%AD%90%E8%A2%AB%E6%8B%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7142102"
+    },
+    {
+      "title": "两轮强雨雪为何“盯”上同一片区域",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E8%BD%AE%E5%BC%BA%E9%9B%A8%E9%9B%AA%E4%B8%BA%E4%BD%95%E2%80%9C%E7%9B%AF%E2%80%9D%E4%B8%8A%E5%90%8C%E4%B8%80%E7%89%87%E5%8C%BA%E5%9F%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7040114"
+    },
+    {
+      "title": "吴宜泽锁定年终世界第一",
+      "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%94%81%E5%AE%9A%E5%B9%B4%E7%BB%88%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6953650"
     }
   ]
 }
