@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-18T01:30:22.301Z",
-  "lastAttemptAt": "2026-12-18T01:30:22.301Z",
+  "fetchedAt": "2026-12-18T01:47:37.833Z",
+  "lastAttemptAt": "2026-12-18T01:47:37.833Z",
   "data": [
     {
       "title": "人民日报评“声称捐百万实为一毛”",
       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809103"
+      "metric": "7808971"
     },
     {
       "title": "日本最害怕的事还是来了",
       "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9C%80%E5%AE%B3%E6%80%95%E7%9A%84%E4%BA%8B%E8%BF%98%E6%98%AF%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712919"
+      "metric": "7713956"
     },
     {
       "title": "为世界经济开辟更广阔的发展空间",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617752"
+      "metric": "7619595"
     },
     {
       "title": "男子多次开房 每次拆一根内存条",
       "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E5%BC%80%E6%88%BF+%E6%AF%8F%E6%AC%A1%E6%8B%86%E4%B8%80%E6%A0%B9%E5%86%85%E5%AD%98%E6%9D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523911"
+      "metric": "7523008"
     },
     {
       "title": "手机出现这行字 马上拔卡",
       "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424078"
+      "metric": "7424862"
     },
     {
       "title": "特朗普的否决被否决",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%90%A6%E5%86%B3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332317"
+      "metric": "7328703"
+    },
+    {
+      "title": "孩子养到3岁半发现非亲生",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%A9%E5%AD%90%E5%85%BB%E5%88%B03%E5%B2%81%E5%8D%8A%E5%8F%91%E7%8E%B0%E9%9D%9E%E4%BA%B2%E7%94%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235849"
+    },
+    {
+      "title": "几十元手搓“保暖房”火了 太危险",
+      "url": "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138539"
     },
     {
       "title": "今天夜间将迎降雪最强时段",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%A4%A9%E5%A4%9C%E9%97%B4%E5%B0%86%E8%BF%8E%E9%99%8D%E9%9B%AA%E6%9C%80%E5%BC%BA%E6%97%B6%E6%AE%B5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236079"
-    },
-    {
-      "title": "两轮强雨雪为何“盯”上同一片区域",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E8%BD%AE%E5%BC%BA%E9%9B%A8%E9%9B%AA%E4%B8%BA%E4%BD%95%E2%80%9C%E7%9B%AF%E2%80%9D%E4%B8%8A%E5%90%8C%E4%B8%80%E7%89%87%E5%8C%BA%E5%9F%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138813"
-    },
-    {
-      "title": "AI用22分钟破解打马赛克的聊天记录",
-      "url": "https://www.baidu.com/s?wd=AI%E7%94%A822%E5%88%86%E9%92%9F%E7%A0%B4%E8%A7%A3%E6%89%93%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045833"
+      "metric": "7039756"
     },
     {
       "title": "《复联5》难看到把全球观众都气哭了",
       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E9%9A%BE%E7%9C%8B%E5%88%B0%E6%8A%8A%E5%85%A8%E7%90%83%E8%A7%82%E4%BC%97%E9%83%BD%E6%B0%94%E5%93%AD%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6949319"
+      "metric": "6951100"
     }
   ]
 }
