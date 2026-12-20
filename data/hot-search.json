@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-20T00:00:28.312Z",
-  "lastAttemptAt": "2026-12-20T00:00:28.312Z",
+  "fetchedAt": "2026-12-20T00:30:38.011Z",
+  "lastAttemptAt": "2026-12-20T00:30:38.011Z",
   "data": [
     {
       "title": "日本防卫省盯上了硫磺岛",
       "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E7%9B%AF%E4%B8%8A%E4%BA%86%E7%A1%AB%E7%A3%BA%E5%B2%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809334"
+      "metric": "7809136"
     },
     {
       "title": "又一位《中国好声音》歌手去世年仅40岁",
       "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BD%8D%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%A5%BD%E5%A3%B0%E9%9F%B3%E3%80%8B%E6%AD%8C%E6%89%8B%E5%8E%BB%E4%B8%96%E5%B9%B4%E4%BB%8540%E5%B2%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714334"
+      "metric": "7712963"
     },
     {
       "title": "为世界经济开辟更广阔的发展空间",
       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616592"
+      "metric": "7619031"
     },
     {
       "title": "取这种微信名称将被封号",
       "url": "https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521849"
+      "metric": "7520322"
     },
     {
       "title": "导演魏东去世 享年58岁",
       "url": "https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427989"
-    },
-    {
-      "title": "注意！手机出现这行字马上拔卡",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330411"
-    },
-    {
-      "title": "澳门回归27周年",
-      "url": "https://www.baidu.com/s?wd=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238051"
+      "metric": "7427193"
     },
     {
       "title": "中央巡查组反馈情况 山西省省长表态",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137797"
+      "metric": "7327498"
+    },
+    {
+      "title": "澳门回归27周年",
+      "url": "https://www.baidu.com/s?wd=%E6%BE%B3%E9%97%A8%E5%9B%9E%E5%BD%9227%E5%91%A8%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235899"
+    },
+    {
+      "title": "注意！手机出现这行字马上拔卡",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7140513"
     },
     {
       "title": "吴宜泽晋级苏格兰赛决赛",
       "url": "https://www.baidu.com/s?wd=%E5%90%B4%E5%AE%9C%E6%B3%BD%E6%99%8B%E7%BA%A7%E8%8B%8F%E6%A0%BC%E5%85%B0%E8%B5%9B%E5%86%B3%E8%B5%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7040436"
+      "metric": "7041995"
     },
     {
-      "title": "日本发生8级或以上大地震概率提高",
-      "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%8F%91%E7%94%9F8%E7%BA%A7%E6%88%96%E4%BB%A5%E4%B8%8A%E5%A4%A7%E5%9C%B0%E9%9C%87%E6%A6%82%E7%8E%87%E6%8F%90%E9%AB%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951220"
+      "title": "朋友圈只敢晒“二级快乐”",
+      "url": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6950289"
     }
   ]
 }
