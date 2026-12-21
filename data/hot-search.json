@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-21T07:30:25.674Z",
-  "lastAttemptAt": "2026-12-21T07:30:25.674Z",
+  "fetchedAt": "2026-12-21T08:00:31.036Z",
+  "lastAttemptAt": "2026-12-21T08:00:31.036Z",
   "data": [
     {
       "title": "上海市交通委：清退8万人、8万辆车不实",
       "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809739"
+      "metric": "7809408"
     },
     {
       "title": "毛宁向世界分享AI复原后的圆明园",
       "url": "https://www.baidu.com/s?wd=%E6%AF%9B%E5%AE%81%E5%90%91%E4%B8%96%E7%95%8C%E5%88%86%E4%BA%ABAI%E5%A4%8D%E5%8E%9F%E5%90%8E%E7%9A%84%E5%9C%86%E6%98%8E%E5%9B%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714175"
+      "metric": "7712926"
     },
     {
       "title": "这些百姓关心的事项落地如何",
       "url": "https://www.baidu.com/s?wd=%E8%BF%99%E4%BA%9B%E7%99%BE%E5%A7%93%E5%85%B3%E5%BF%83%E7%9A%84%E4%BA%8B%E9%A1%B9%E8%90%BD%E5%9C%B0%E5%A6%82%E4%BD%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619454"
+      "metric": "7618821"
     },
     {
       "title": "新郎新娘伴郎伴娘个个肌肉扎实",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E9%83%8E%E6%96%B0%E5%A8%98%E4%BC%B4%E9%83%8E%E4%BC%B4%E5%A8%98%E4%B8%AA%E4%B8%AA%E8%82%8C%E8%82%89%E6%89%8E%E5%AE%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520330"
+      "metric": "7521521"
     },
     {
       "title": "高速上凌晨三车逆行 正向司机懵了",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E9%80%9F%E4%B8%8A%E5%87%8C%E6%99%A8%E4%B8%89%E8%BD%A6%E9%80%86%E8%A1%8C+%E6%AD%A3%E5%90%91%E5%8F%B8%E6%9C%BA%E6%87%B5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7423594"
-    },
-    {
-      "title": "“我们没有 您有吗？”后续来了",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%BB%AC%E6%B2%A1%E6%9C%89+%E6%82%A8%E6%9C%89%E5%90%97%EF%BC%9F%E2%80%9D%E5%90%8E%E7%BB%AD%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329155"
-    },
-    {
-      "title": "对台湾广播主持人徐曼逝世",
-      "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%B9%BF%E6%92%AD%E4%B8%BB%E6%8C%81%E4%BA%BA%E5%BE%90%E6%9B%BC%E9%80%9D%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7233089"
+      "metric": "7427001"
     },
     {
       "title": "AI智能体不听话 竟自主办婚礼生女儿",
       "url": "https://www.baidu.com/s?wd=AI%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8D%E5%90%AC%E8%AF%9D+%E7%AB%9F%E8%87%AA%E4%B8%BB%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%94%9F%E5%A5%B3%E5%84%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139611"
+      "metric": "7327962"
     },
     {
-      "title": "80岁罗家英自曝肌肉流失已站不稳",
-      "url": "https://www.baidu.com/s?wd=80%E5%B2%81%E7%BD%97%E5%AE%B6%E8%8B%B1%E8%87%AA%E6%9B%9D%E8%82%8C%E8%82%89%E6%B5%81%E5%A4%B1%E5%B7%B2%E7%AB%99%E4%B8%8D%E7%A8%B3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048780"
+      "title": "对台湾广播主持人徐曼逝世",
+      "url": "https://www.baidu.com/s?wd=%E5%AF%B9%E5%8F%B0%E6%B9%BE%E5%B9%BF%E6%92%AD%E4%B8%BB%E6%8C%81%E4%BA%BA%E5%BE%90%E6%9B%BC%E9%80%9D%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235698"
     },
     {
-      "title": "A股收盘：网络安全板块爆发多股涨停",
-      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%9D%BF%E5%9D%97%E7%88%86%E5%8F%91%E5%A4%9A%E8%82%A1%E6%B6%A8%E5%81%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6953757"
+      "title": "立春除夕春节三连 下次在2084年",
+      "url": "https://www.baidu.com/s?wd=%E7%AB%8B%E6%98%A5%E9%99%A4%E5%A4%95%E6%98%A5%E8%8A%82%E4%B8%89%E8%BF%9E+%E4%B8%8B%E6%AC%A1%E5%9C%A82084%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7143764"
+    },
+    {
+      "title": "华境S五座上市标配华为乾崑技术",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E5%A2%83S%E4%BA%94%E5%BA%A7%E4%B8%8A%E5%B8%82%E6%A0%87%E9%85%8D%E5%8D%8E%E4%B8%BA%E4%B9%BE%E5%B4%91%E6%8A%80%E6%9C%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7041366"
+    },
+    {
+      "title": "学院通报学生穿单衣跳舞拍视频集赞",
+      "url": "https://www.baidu.com/s?wd=%E5%AD%A6%E9%99%A2%E9%80%9A%E6%8A%A5%E5%AD%A6%E7%94%9F%E7%A9%BF%E5%8D%95%E8%A1%A3%E8%B7%B3%E8%88%9E%E6%8B%8D%E8%A7%86%E9%A2%91%E9%9B%86%E8%B5%9E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6952621"
     }
   ]
 }
