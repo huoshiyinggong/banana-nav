@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-22T01:00:36.600Z",
-  "lastAttemptAt": "2026-12-22T01:00:36.600Z",
+  "fetchedAt": "2026-12-22T01:30:23.738Z",
+  "lastAttemptAt": "2026-12-22T01:30:23.738Z",
   "data": [
     {
-      "title": "上海的哥日入破千 乘客排队200余位",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E7%9A%84%E5%93%A5%E6%97%A5%E5%85%A5%E7%A0%B4%E5%8D%83+%E4%B9%98%E5%AE%A2%E6%8E%92%E9%98%9F200%E4%BD%99%E4%BD%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808283"
+      "title": "冬至四不做五不吃",
+      "url": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808469"
     },
     {
       "title": "更多人将有“第二份养老金”",
       "url": "https://www.baidu.com/s?wd=%E6%9B%B4%E5%A4%9A%E4%BA%BA%E5%B0%86%E6%9C%89%E2%80%9C%E7%AC%AC%E4%BA%8C%E4%BB%BD%E5%85%BB%E8%80%81%E9%87%91%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714619"
+      "metric": "7712487"
     },
     {
       "title": "小病不出村 乡村医疗有了新变化",
       "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E7%97%85%E4%B8%8D%E5%87%BA%E6%9D%91+%E4%B9%A1%E6%9D%91%E5%8C%BB%E7%96%97%E6%9C%89%E4%BA%86%E6%96%B0%E5%8F%98%E5%8C%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619432"
+      "metric": "7619226"
     },
     {
       "title": "冬至起为啥“一天长一线”",
       "url": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E8%B5%B7%E4%B8%BA%E5%95%A5%E2%80%9C%E4%B8%80%E5%A4%A9%E9%95%BF%E4%B8%80%E7%BA%BF%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522614"
+      "metric": "7519780"
     },
     {
       "title": "“暂且封为杭州最帅的男人！”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9A%82%E4%B8%94%E5%B0%81%E4%B8%BA%E6%9D%AD%E5%B7%9E%E6%9C%80%E5%B8%85%E7%9A%84%E7%94%B7%E4%BA%BA%EF%BC%81%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426202"
+      "metric": "7428377"
     },
     {
-      "title": "58元剪发 结账超900元",
-      "url": "https://www.baidu.com/s?wd=58%E5%85%83%E5%89%AA%E5%8F%91+%E7%BB%93%E8%B4%A6%E8%B6%85900%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7332442"
+      "title": "王菲回复陈奕迅邀请：不了吧",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E8%8F%B2%E5%9B%9E%E5%A4%8D%E9%99%88%E5%A5%95%E8%BF%85%E9%82%80%E8%AF%B7%EF%BC%9A%E4%B8%8D%E4%BA%86%E5%90%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7327490"
     },
     {
       "title": "今夜最长 此后向光",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%A4%9C%E6%9C%80%E9%95%BF+%E6%AD%A4%E5%90%8E%E5%90%91%E5%85%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237700"
+      "metric": "7237432"
     },
     {
       "title": "耐克终止与杜兰特合作",
       "url": "https://www.baidu.com/s?wd=%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136693"
+      "metric": "7141480"
     },
     {
       "title": "冬至三候有讲究 寒意已超往年",
       "url": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E4%B8%89%E5%80%99%E6%9C%89%E8%AE%B2%E7%A9%B6+%E5%AF%92%E6%84%8F%E5%B7%B2%E8%B6%85%E5%BE%80%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7046321"
+      "metric": "7040367"
     },
     {
       "title": "黄仁勋发表致英伟达员工年终信",
       "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%8F%91%E8%A1%A8%E8%87%B4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%91%98%E5%B7%A5%E5%B9%B4%E7%BB%88%E4%BF%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6953176"
+      "metric": "6953248"
     }
   ]
 }
