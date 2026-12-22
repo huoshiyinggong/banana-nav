@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-22T15:30:25.561Z",
-  "lastAttemptAt": "2026-12-22T15:30:25.561Z",
+  "fetchedAt": "2026-12-22T16:00:31.200Z",
+  "lastAttemptAt": "2026-12-22T16:00:31.200Z",
   "data": [
     {
       "title": "别把豪车降价当捡漏",
       "url": "https://www.baidu.com/s?wd=%E5%88%AB%E6%8A%8A%E8%B1%AA%E8%BD%A6%E9%99%8D%E4%BB%B7%E5%BD%93%E6%8D%A1%E6%BC%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808235"
+      "metric": "7808441"
     },
     {
       "title": "父母紧急给确诊白血病孩子冻精",
       "url": "https://www.baidu.com/s?wd=%E7%88%B6%E6%AF%8D%E7%B4%A7%E6%80%A5%E7%BB%99%E7%A1%AE%E8%AF%8A%E7%99%BD%E8%A1%80%E7%97%85%E5%AD%A9%E5%AD%90%E5%86%BB%E7%B2%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713251"
+      "metric": "7713556"
     },
     {
       "title": "鼓励民营企业参与国家重大项目建设",
       "url": "https://www.baidu.com/s?wd=%E9%BC%93%E5%8A%B1%E6%B0%91%E8%90%A5%E4%BC%81%E4%B8%9A%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E9%87%8D%E5%A4%A7%E9%A1%B9%E7%9B%AE%E5%BB%BA%E8%AE%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618324"
-    },
-    {
-      "title": "结婚前2天收到去世6年爷爷的红包",
-      "url": "https://www.baidu.com/s?wd=%E7%BB%93%E5%A9%9A%E5%89%8D2%E5%A4%A9%E6%94%B6%E5%88%B0%E5%8E%BB%E4%B8%966%E5%B9%B4%E7%88%B7%E7%88%B7%E7%9A%84%E7%BA%A2%E5%8C%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519921"
+      "metric": "7616285"
     },
     {
       "title": "梁咏琪拒绝刘德华拥抱 用牵手代替",
       "url": "https://www.baidu.com/s?wd=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1+%E7%94%A8%E7%89%B5%E6%89%8B%E4%BB%A3%E6%9B%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424095"
+      "metric": "7520842"
     },
     {
-      "title": "男子称结婚17年 分居长达14年",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E7%A7%B0%E7%BB%93%E5%A9%9A17%E5%B9%B4+%E5%88%86%E5%B1%85%E9%95%BF%E8%BE%BE14%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328236"
-    },
-    {
-      "title": "刘强东“拯救”俞浩背后都是生意",
-      "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E2%80%9C%E6%8B%AF%E6%95%91%E2%80%9D%E4%BF%9E%E6%B5%A9%E8%83%8C%E5%90%8E%E9%83%BD%E6%98%AF%E7%94%9F%E6%84%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232066"
+      "title": "结婚前2天收到去世6年爷爷的红包",
+      "url": "https://www.baidu.com/s?wd=%E7%BB%93%E5%A9%9A%E5%89%8D2%E5%A4%A9%E6%94%B6%E5%88%B0%E5%8E%BB%E4%B8%966%E5%B9%B4%E7%88%B7%E7%88%B7%E7%9A%84%E7%BA%A2%E5%8C%85&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7425641"
     },
     {
       "title": "不抽烟生活规律 60岁女子却查出肺癌",
       "url": "https://www.baidu.com/s?wd=%E4%B8%8D%E6%8A%BD%E7%83%9F%E7%94%9F%E6%B4%BB%E8%A7%84%E5%BE%8B+60%E5%B2%81%E5%A5%B3%E5%AD%90%E5%8D%B4%E6%9F%A5%E5%87%BA%E8%82%BA%E7%99%8C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137206"
+      "metric": "7330530"
     },
     {
-      "title": "专家提醒火锅背后的“危机”",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%E7%81%AB%E9%94%85%E8%83%8C%E5%90%8E%E7%9A%84%E2%80%9C%E5%8D%B1%E6%9C%BA%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7044044"
+      "title": "刘强东“拯救”俞浩背后都是生意",
+      "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E2%80%9C%E6%8B%AF%E6%95%91%E2%80%9D%E4%BF%9E%E6%B5%A9%E8%83%8C%E5%90%8E%E9%83%BD%E6%98%AF%E7%94%9F%E6%84%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232108"
+    },
+    {
+      "title": "男子称结婚17年 分居长达14年",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E7%A7%B0%E7%BB%93%E5%A9%9A17%E5%B9%B4+%E5%88%86%E5%B1%85%E9%95%BF%E8%BE%BE14%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7137737"
     },
     {
       "title": "存12万元被点钞机震落1700元",
       "url": "https://www.baidu.com/s?wd=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6943174"
+      "metric": "7044383"
+    },
+    {
+      "title": "河南正集体“胖东来化”",
+      "url": "https://www.baidu.com/s?wd=%E6%B2%B3%E5%8D%97%E6%AD%A3%E9%9B%86%E4%BD%93%E2%80%9C%E8%83%96%E4%B8%9C%E6%9D%A5%E5%8C%96%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6943757"
     }
   ]
 }
