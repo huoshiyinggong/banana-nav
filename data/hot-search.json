@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-22T09:30:26.483Z",
-  "lastAttemptAt": "2026-12-22T09:30:26.483Z",
+  "fetchedAt": "2026-12-22T09:35:37.243Z",
+  "lastAttemptAt": "2026-12-22T09:35:37.243Z",
   "data": [
     {
       "title": "湖南烟花厂38死爆炸事故调查报告",
       "url": "https://www.baidu.com/s?wd=%E6%B9%96%E5%8D%97%E7%83%9F%E8%8A%B1%E5%8E%8238%E6%AD%BB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85%E8%B0%83%E6%9F%A5%E6%8A%A5%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807912"
+      "metric": "7809307"
     },
     {
       "title": "存12万元被点钞机震落1700元",
       "url": "https://www.baidu.com/s?wd=%E5%AD%9812%E4%B8%87%E5%85%83%E8%A2%AB%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714283"
+      "metric": "7713276"
     },
     {
       "title": "元旦春节北京都有谁啊 来一起跨年",
       "url": "https://www.baidu.com/s?wd=%E5%85%83%E6%97%A6%E6%98%A5%E8%8A%82%E5%8C%97%E4%BA%AC%E9%83%BD%E6%9C%89%E8%B0%81%E5%95%8A+%E6%9D%A5%E4%B8%80%E8%B5%B7%E8%B7%A8%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615901"
+      "metric": "7618075"
     },
     {
       "title": "订婚宴被民警叫停 男方一家反松口气",
       "url": "https://www.baidu.com/s?wd=%E8%AE%A2%E5%A9%9A%E5%AE%B4%E8%A2%AB%E6%B0%91%E8%AD%A6%E5%8F%AB%E5%81%9C+%E7%94%B7%E6%96%B9%E4%B8%80%E5%AE%B6%E5%8F%8D%E6%9D%BE%E5%8F%A3%E6%B0%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519974"
+      "metric": "7522544"
     },
     {
       "title": "3名中管干部因烟花厂爆炸被问责",
       "url": "https://www.baidu.com/s?wd=3%E5%90%8D%E4%B8%AD%E7%AE%A1%E5%B9%B2%E9%83%A8%E5%9B%A0%E7%83%9F%E8%8A%B1%E5%8E%82%E7%88%86%E7%82%B8%E8%A2%AB%E9%97%AE%E8%B4%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7426913"
+      "metric": "7427580"
     },
     {
       "title": "京东宣布向追觅注资",
       "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C%E5%AE%A3%E5%B8%83%E5%90%91%E8%BF%BD%E8%A7%85%E6%B3%A8%E8%B5%84&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333448"
+      "metric": "7328939"
     },
     {
       "title": "冬至为什么非吃饺子不可",
       "url": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9D%9E%E5%90%83%E9%A5%BA%E5%AD%90%E4%B8%8D%E5%8F%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238953"
-    },
-    {
-      "title": "中方：强烈敦促美方立即停止错误做法",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%94%99%E8%AF%AF%E5%81%9A%E6%B3%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142258"
-    },
-    {
-      "title": "上海出租车司机：努努力1天能跑1300元",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%EF%BC%9A%E5%8A%AA%E5%8A%AA%E5%8A%9B1%E5%A4%A9%E8%83%BD%E8%B7%911300%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041469"
+      "metric": "7234709"
     },
     {
       "title": "小时候五毛钱的时髦 突然又火了",
       "url": "https://www.baidu.com/s?wd=%E5%B0%8F%E6%97%B6%E5%80%99%E4%BA%94%E6%AF%9B%E9%92%B1%E7%9A%84%E6%97%B6%E9%AB%A6+%E7%AA%81%E7%84%B6%E5%8F%88%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944300"
+      "metric": "7137149"
+    },
+    {
+      "title": "中方：强烈敦促美方立即停止错误做法",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%BC%BA%E7%83%88%E6%95%A6%E4%BF%83%E7%BE%8E%E6%96%B9%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%94%99%E8%AF%AF%E5%81%9A%E6%B3%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7046882"
+    },
+    {
+      "title": "“花坛藏尸案”凶手想赔200万求谅解",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%8A%B1%E5%9D%9B%E8%97%8F%E5%B0%B8%E6%A1%88%E2%80%9D%E5%87%B6%E6%89%8B%E6%83%B3%E8%B5%94200%E4%B8%87%E6%B1%82%E8%B0%85%E8%A7%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6949766"
     }
   ]
 }
