@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-23T15:23:54.818Z",
-  "lastAttemptAt": "2026-12-23T15:23:54.818Z",
+  "fetchedAt": "2026-12-23T15:30:24.022Z",
+  "lastAttemptAt": "2026-12-23T15:30:24.022Z",
   "data": [
     {
       "title": "多地延长职工医保最低缴费年限",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807969"
+      "metric": "7808623"
     },
     {
       "title": "李斌谈折叠方向盘：折叠起来干嘛",
       "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E8%B0%88%E6%8A%98%E5%8F%A0%E6%96%B9%E5%90%91%E7%9B%98%EF%BC%9A%E6%8A%98%E5%8F%A0%E8%B5%B7%E6%9D%A5%E5%B9%B2%E5%98%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713176"
+      "metric": "7711950"
     },
     {
       "title": "高能同步辐射光源通过国家验收",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616567"
-    },
-    {
-      "title": "李乃文在暗示谁",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E5%9C%A8%E6%9A%97%E7%A4%BA%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521858"
-    },
-    {
-      "title": "山西运城一厂区发生爆炸",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424024"
+      "metric": "7616556"
     },
     {
       "title": "男子想一夜暴富 偷4万元彩票刮到天亮",
       "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333873"
+      "metric": "7521020"
+    },
+    {
+      "title": "山西运城一厂区发生爆炸",
+      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7426771"
     },
     {
       "title": "00后模特车祸截肢 穿机械腿重返T台",
       "url": "https://www.baidu.com/s?wd=00%E5%90%8E%E6%A8%A1%E7%89%B9%E8%BD%A6%E7%A5%B8%E6%88%AA%E8%82%A2+%E7%A9%BF%E6%9C%BA%E6%A2%B0%E8%85%BF%E9%87%8D%E8%BF%94T%E5%8F%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232305"
+      "metric": "7332071"
+    },
+    {
+      "title": "李乃文在暗示谁",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E5%9C%A8%E6%9A%97%E7%A4%BA%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7238999"
     },
     {
       "title": "中国明星侧颜火到海外",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143399"
+      "metric": "7136639"
     },
     {
       "title": "老人39万卖房给儿子6年没收到钱",
       "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA39%E4%B8%87%E5%8D%96%E6%88%BF%E7%BB%99%E5%84%BF%E5%AD%906%E5%B9%B4%E6%B2%A1%E6%94%B6%E5%88%B0%E9%92%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7047226"
+      "metric": "7042478"
     },
     {
       "title": "韩国新生儿增长创纪录",
       "url": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E6%96%B0%E7%94%9F%E5%84%BF%E5%A2%9E%E9%95%BF%E5%88%9B%E7%BA%AA%E5%BD%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944873"
+      "metric": "6948161"
     }
   ]
 }
