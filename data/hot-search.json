@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-23T20:00:27.330Z",
-  "lastAttemptAt": "2026-12-23T20:00:27.330Z",
+  "fetchedAt": "2026-12-23T20:30:25.162Z",
+  "lastAttemptAt": "2026-12-23T20:30:25.162Z",
   "data": [
     {
       "title": "多地延长职工医保最低缴费年限",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809090"
+      "metric": "7808741"
     },
     {
       "title": "国家级都市圈再+1",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7711811"
+      "metric": "7713109"
     },
     {
       "title": "高能同步辐射光源通过国家验收",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617713"
-    },
-    {
-      "title": "4架无人机抬棺上山 当地：不违反规定",
-      "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1+%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522673"
-    },
-    {
-      "title": "一天赚多少？脆皮捏捏老板笑而不语",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%80%E5%A4%A9%E8%B5%9A%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E8%80%81%E6%9D%BF%E7%AC%91%E8%80%8C%E4%B8%8D%E8%AF%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427541"
-    },
-    {
-      "title": "山西运城一厂区发生爆炸",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330262"
+      "metric": "7618644"
     },
     {
       "title": "沈阳保洁大叔和高伟光合体拍广告",
       "url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%92%8C%E9%AB%98%E4%BC%9F%E5%85%89%E5%90%88%E4%BD%93%E6%8B%8D%E5%B9%BF%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237978"
+      "metric": "7523970"
     },
     {
-      "title": "中国明星侧颜火到海外",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139561"
+      "title": "4架无人机抬棺上山 当地：不违反规定",
+      "url": "https://www.baidu.com/s?wd=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1+%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7428644"
     },
     {
-      "title": "北京音乐博主把中美网友都唱懵了",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%8D%9A%E4%B8%BB%E6%8A%8A%E4%B8%AD%E7%BE%8E%E7%BD%91%E5%8F%8B%E9%83%BD%E5%94%B1%E6%87%B5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039523"
+      "title": "山西运城一厂区发生爆炸",
+      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7332279"
     },
     {
       "title": "9岁男孩得知邻居爷爷去世：惊讶后哭了",
       "url": "https://www.baidu.com/s?wd=9%E5%B2%81%E7%94%B7%E5%AD%A9%E5%BE%97%E7%9F%A5%E9%82%BB%E5%B1%85%E7%88%B7%E7%88%B7%E5%8E%BB%E4%B8%96%EF%BC%9A%E6%83%8A%E8%AE%B6%E5%90%8E%E5%93%AD%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6950424"
+      "metric": "7238565"
+    },
+    {
+      "title": "中国明星侧颜火到海外",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138348"
+    },
+    {
+      "title": "北京音乐博主把中美网友都唱懵了",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E9%9F%B3%E4%B9%90%E5%8D%9A%E4%B8%BB%E6%8A%8A%E4%B8%AD%E7%BE%8E%E7%BD%91%E5%8F%8B%E9%83%BD%E5%94%B1%E6%87%B5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7048340"
+    },
+    {
+      "title": "哭哭马已被羊羊羊包围",
+      "url": "https://www.baidu.com/s?wd=%E5%93%AD%E5%93%AD%E9%A9%AC%E5%B7%B2%E8%A2%AB%E7%BE%8A%E7%BE%8A%E7%BE%8A%E5%8C%85%E5%9B%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6946275"
     }
   ]
 }
