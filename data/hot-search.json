@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-23T13:30:24.962Z",
-  "lastAttemptAt": "2026-12-23T13:30:24.962Z",
+  "fetchedAt": "2026-12-23T14:00:35.076Z",
+  "lastAttemptAt": "2026-12-23T14:00:35.076Z",
   "data": [
     {
       "title": "60万豪车被车主吐槽按键像电饭煲",
       "url": "https://www.baidu.com/s?wd=60%E4%B8%87%E8%B1%AA%E8%BD%A6%E8%A2%AB%E8%BD%A6%E4%B8%BB%E5%90%90%E6%A7%BD%E6%8C%89%E9%94%AE%E5%83%8F%E7%94%B5%E9%A5%AD%E7%85%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809525"
+      "metric": "7809304"
     },
     {
-      "title": "西安市委书记调整",
-      "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E8%B0%83%E6%95%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714530"
+      "title": "保时捷回应“十几万拿下新款二手车”",
+      "url": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%9B%9E%E5%BA%94%E2%80%9C%E5%8D%81%E5%87%A0%E4%B8%87%E6%8B%BF%E4%B8%8B%E6%96%B0%E6%AC%BE%E4%BA%8C%E6%89%8B%E8%BD%A6%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7712881"
     },
     {
       "title": "高能同步辐射光源通过国家验收",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617795"
-    },
-    {
-      "title": "上海：打车改革阵痛期不便请谅解",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E4%B8%8D%E4%BE%BF%E8%AF%B7%E8%B0%85%E8%A7%A3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523290"
+      "metric": "7618351"
     },
     {
       "title": "胡衡华被双开",
       "url": "https://www.baidu.com/s?wd=%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425694"
+      "metric": "7522773"
+    },
+    {
+      "title": "被送戒瘾机构女子中有研究生公务员",
+      "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E9%80%81%E6%88%92%E7%98%BE%E6%9C%BA%E6%9E%84%E5%A5%B3%E5%AD%90%E4%B8%AD%E6%9C%89%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%AC%E5%8A%A1%E5%91%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7425838"
     },
     {
       "title": "李乃文在暗示谁",
       "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E5%9C%A8%E6%9A%97%E7%A4%BA%E8%B0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333111"
+      "metric": "7327965"
     },
     {
       "title": "广东一男子蹲守3个晚上钓起1米长怪鱼",
       "url": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E4%B8%80%E7%94%B7%E5%AD%90%E8%B9%B2%E5%AE%883%E4%B8%AA%E6%99%9A%E4%B8%8A%E9%92%93%E8%B5%B71%E7%B1%B3%E9%95%BF%E6%80%AA%E9%B1%BC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238965"
+      "metric": "7238200"
     },
     {
-      "title": "郭二娃被执行死刑",
-      "url": "https://www.baidu.com/s?wd=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143474"
-    },
-    {
-      "title": "刘强东父母亲自为员工煮饺子",
-      "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BC%BA%E4%B8%9C%E7%88%B6%E6%AF%8D%E4%BA%B2%E8%87%AA%E4%B8%BA%E5%91%98%E5%B7%A5%E7%85%AE%E9%A5%BA%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7044667"
+      "title": "中国明星侧颜火到海外",
+      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7139428"
     },
     {
       "title": "老人39万卖房给儿子6年没收到钱",
       "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA39%E4%B8%87%E5%8D%96%E6%88%BF%E7%BB%99%E5%84%BF%E5%AD%906%E5%B9%B4%E6%B2%A1%E6%94%B6%E5%88%B0%E9%92%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944266"
+      "metric": "7042859"
+    },
+    {
+      "title": "2026年终盘点",
+      "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E7%BB%88%E7%9B%98%E7%82%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6951115"
     }
   ]
 }
