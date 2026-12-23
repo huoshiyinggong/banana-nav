@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-23T05:30:23.046Z",
-  "lastAttemptAt": "2026-12-23T05:30:23.046Z",
+  "fetchedAt": "2026-12-23T06:00:29.927Z",
+  "lastAttemptAt": "2026-12-23T06:00:29.927Z",
   "data": [
     {
       "title": "数学家王虹再获国际大奖",
       "url": "https://www.baidu.com/s?wd=%E6%95%B0%E5%AD%A6%E5%AE%B6%E7%8E%8B%E8%99%B9%E5%86%8D%E8%8E%B7%E5%9B%BD%E9%99%85%E5%A4%A7%E5%A5%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807926"
+      "metric": "7807905"
     },
     {
       "title": "武契奇：下一个被抓的就是我",
       "url": "https://www.baidu.com/s?wd=%E6%AD%A6%E5%A5%91%E5%A5%87%EF%BC%9A%E4%B8%8B%E4%B8%80%E4%B8%AA%E8%A2%AB%E6%8A%93%E7%9A%84%E5%B0%B1%E6%98%AF%E6%88%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714556"
+      "metric": "7713941"
     },
     {
       "title": "这组数据太提气",
       "url": "https://www.baidu.com/s?wd=%E8%BF%99%E7%BB%84%E6%95%B0%E6%8D%AE%E5%A4%AA%E6%8F%90%E6%B0%94&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617675"
+      "metric": "7618035"
     },
     {
       "title": "女子不缴暖气费靠蹭邻居暖气过冬",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E4%B8%8D%E7%BC%B4%E6%9A%96%E6%B0%94%E8%B4%B9%E9%9D%A0%E8%B9%AD%E9%82%BB%E5%B1%85%E6%9A%96%E6%B0%94%E8%BF%87%E5%86%AC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7519773"
+      "metric": "7521950"
     },
     {
       "title": "徐刘蔚被“双开” 曾“硬刚”王健林",
       "url": "https://www.baidu.com/s?wd=%E5%BE%90%E5%88%98%E8%94%9A%E8%A2%AB%E2%80%9C%E5%8F%8C%E5%BC%80%E2%80%9D+%E6%9B%BE%E2%80%9C%E7%A1%AC%E5%88%9A%E2%80%9D%E7%8E%8B%E5%81%A5%E6%9E%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425001"
-    },
-    {
-      "title": "国台办回应台南设安倍晋三铜像",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E5%8D%97%E8%AE%BE%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E9%93%9C%E5%83%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7329012"
-    },
-    {
-      "title": "商务部回应两家在华日资企业被罚",
-      "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%E5%9B%9E%E5%BA%94%E4%B8%A4%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BD%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7238893"
-    },
-    {
-      "title": "何同学：跟我一起体验未来科技",
-      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E5%90%8C%E5%AD%A6%EF%BC%9A%E8%B7%9F%E6%88%91%E4%B8%80%E8%B5%B7%E4%BD%93%E9%AA%8C%E6%9C%AA%E6%9D%A5%E7%A7%91%E6%8A%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7142942"
+      "metric": "7427347"
     },
     {
       "title": "王安宇被那英公开处刑",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%AE%89%E5%AE%87%E8%A2%AB%E9%82%A3%E8%8B%B1%E5%85%AC%E5%BC%80%E5%A4%84%E5%88%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042362"
+      "metric": "7328857"
+    },
+    {
+      "title": "商务部回应两家在华日资企业被罚",
+      "url": "https://www.baidu.com/s?wd=%E5%95%86%E5%8A%A1%E9%83%A8%E5%9B%9E%E5%BA%94%E4%B8%A4%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BD%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235769"
+    },
+    {
+      "title": "何同学：跟我一起体验未来科技",
+      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E5%90%8C%E5%AD%A6%EF%BC%9A%E8%B7%9F%E6%88%91%E4%B8%80%E8%B5%B7%E4%BD%93%E9%AA%8C%E6%9C%AA%E6%9D%A5%E7%A7%91%E6%8A%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7137010"
+    },
+    {
+      "title": "国台办回应台南设安倍晋三铜像",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E5%8D%97%E8%AE%BE%E5%AE%89%E5%80%8D%E6%99%8B%E4%B8%89%E9%93%9C%E5%83%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7048982"
     },
     {
       "title": "好莱坞传奇克林特·伊斯特伍德去世",
       "url": "https://www.baidu.com/s?wd=%E5%A5%BD%E8%8E%B1%E5%9D%9E%E4%BC%A0%E5%A5%87%E5%85%8B%E6%9E%97%E7%89%B9%C2%B7%E4%BC%8A%E6%96%AF%E7%89%B9%E4%BC%8D%E5%BE%B7%E5%8E%BB%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951367"
+      "metric": "6950628"
     }
   ]
 }
