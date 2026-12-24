@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-24T10:00:32.493Z",
-  "lastAttemptAt": "2026-12-24T10:00:32.493Z",
+  "fetchedAt": "2026-12-24T10:30:37.124Z",
+  "lastAttemptAt": "2026-12-24T10:30:37.124Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
@@ -12,16 +12,16 @@
       "feelsLike": "23",
       "text": "多云",
       "icon": "151",
-      "obsTime": "2026-12-24T17:48+08:00",
-      "windDir": "东风",
+      "obsTime": "2026-12-24T18:15+08:00",
+      "windDir": "西南风",
       "windScale": "1",
-      "windSpeed": "5",
+      "windSpeed": "4",
       "humidity": "72",
       "precip": "0.0",
       "pressure": "1010",
-      "vis": "14",
+      "vis": "12",
       "cloud": "10",
-      "dew": "15"
+      "dew": "16"
     },
     "range": {
       "min": "15",
@@ -359,7 +359,7 @@
         "text": "多云"
       }
     ],
-    "updateTime": "2026-12-24T18:00+08:00",
+    "updateTime": "2026-12-24T18:27+08:00",
     "refer": {
       "sources": [
         "QWeather"
