@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-24T06:30:47.530Z",
-  "lastAttemptAt": "2026-12-24T06:30:47.530Z",
+  "fetchedAt": "2026-12-24T07:00:30.306Z",
+  "lastAttemptAt": "2026-12-24T07:00:30.306Z",
   "data": [
     {
       "title": "山西爆炸化工厂曾求助当地警方培训",
       "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9B%BE%E6%B1%82%E5%8A%A9%E5%BD%93%E5%9C%B0%E8%AD%A6%E6%96%B9%E5%9F%B9%E8%AE%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809397"
+      "metric": "7809333"
     },
     {
       "title": "住建部：努力稳住房地产市场",
       "url": "https://www.baidu.com/s?wd=%E4%BD%8F%E5%BB%BA%E9%83%A8%EF%BC%9A%E5%8A%AA%E5%8A%9B%E7%A8%B3%E4%BD%8F%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%B8%82%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712582"
+      "metric": "7713761"
     },
     {
       "title": "新能源汽车出海 这些城市是隐性搭子",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%87%BA%E6%B5%B7+%E8%BF%99%E4%BA%9B%E5%9F%8E%E5%B8%82%E6%98%AF%E9%9A%90%E6%80%A7%E6%90%AD%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618114"
+      "metric": "7619142"
     },
     {
       "title": "买彩票中了1800万 两个月被骗走227万",
       "url": "https://www.baidu.com/s?wd=%E4%B9%B0%E5%BD%A9%E7%A5%A8%E4%B8%AD%E4%BA%861800%E4%B8%87+%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%A2%AB%E9%AA%97%E8%B5%B0227%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521004"
+      "metric": "7522746"
     },
     {
       "title": "山西化工厂爆炸威力非常大",
       "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E5%A8%81%E5%8A%9B%E9%9D%9E%E5%B8%B8%E5%A4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428260"
+      "metric": "7427092"
     },
     {
-      "title": "76岁男子与66岁女友分手后决定报复",
-      "url": "https://www.baidu.com/s?wd=76%E5%B2%81%E7%94%B7%E5%AD%90%E4%B8%8E66%E5%B2%81%E5%A5%B3%E5%8F%8B%E5%88%86%E6%89%8B%E5%90%8E%E5%86%B3%E5%AE%9A%E6%8A%A5%E5%A4%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331892"
+      "title": "嘴馋可能是身体在点菜",
+      "url": "https://www.baidu.com/s?wd=%E5%98%B4%E9%A6%8B%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E7%82%B9%E8%8F%9C&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7330708"
     },
     {
-      "title": "几千块的离焦眼镜到底有没有用",
-      "url": "https://www.baidu.com/s?wd=%E5%87%A0%E5%8D%83%E5%9D%97%E7%9A%84%E7%A6%BB%E7%84%A6%E7%9C%BC%E9%95%9C%E5%88%B0%E5%BA%95%E6%9C%89%E6%B2%A1%E6%9C%89%E7%94%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232265"
+      "title": "官方否认明星赵丽颖获评一级演员",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E5%90%A6%E8%AE%A4%E6%98%8E%E6%98%9F%E8%B5%B5%E4%B8%BD%E9%A2%96%E8%8E%B7%E8%AF%84%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7237439"
     },
     {
       "title": "胡歌不焦虑的秘诀：长期主义",
       "url": "https://www.baidu.com/s?wd=%E8%83%A1%E6%AD%8C%E4%B8%8D%E7%84%A6%E8%99%91%E7%9A%84%E7%A7%98%E8%AF%80%EF%BC%9A%E9%95%BF%E6%9C%9F%E4%B8%BB%E4%B9%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136345"
+      "metric": "7141749"
     },
     {
       "title": "哈尔滨齐天大圣雪雕归来 细节超震撼",
       "url": "https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E9%BD%90%E5%A4%A9%E5%A4%A7%E5%9C%A3%E9%9B%AA%E9%9B%95%E5%BD%92%E6%9D%A5+%E7%BB%86%E8%8A%82%E8%B6%85%E9%9C%87%E6%92%BC&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039517"
+      "metric": "7047603"
     },
     {
       "title": "人类七年解谜被AI用穷举秒了",
       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E7%B1%BB%E4%B8%83%E5%B9%B4%E8%A7%A3%E8%B0%9C%E8%A2%ABAI%E7%94%A8%E7%A9%B7%E4%B8%BE%E7%A7%92%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6949845"
+      "metric": "6945475"
     }
   ]
 }
