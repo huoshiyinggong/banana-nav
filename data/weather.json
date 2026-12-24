@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-24T15:30:41.297Z",
-  "lastAttemptAt": "2026-12-24T15:30:41.297Z",
+  "fetchedAt": "2026-12-24T16:00:49.063Z",
+  "lastAttemptAt": "2026-12-24T16:00:49.063Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
@@ -12,39 +12,25 @@
       "feelsLike": "22",
       "text": "多云",
       "icon": "151",
-      "obsTime": "2026-12-24T23:15+08:00",
+      "obsTime": "2026-12-24T23:48+08:00",
       "windDir": "东南风",
       "windScale": "1",
       "windSpeed": "4",
-      "humidity": "75",
+      "humidity": "73",
       "precip": "0.0",
       "pressure": "1012",
-      "vis": "19",
+      "vis": "18",
       "cloud": "10",
       "dew": "16"
     },
     "range": {
-      "min": "15",
-      "max": "25"
+      "min": "10",
+      "max": "18"
     },
     "daily": [
       {
-        "date": "2026-12-24",
-        "label": "今天",
-        "text": "晴",
-        "icon": "100",
-        "tempMin": "15",
-        "tempMax": "25",
-        "sunrise": "07:00",
-        "sunset": "17:45",
-        "humidity": "76",
-        "precip": "0.0",
-        "pressure": "1011",
-        "uvIndex": "4"
-      },
-      {
         "date": "2026-12-25",
-        "label": "周五",
+        "label": "今天",
         "text": "多云",
         "icon": "101",
         "tempMin": "10",
@@ -125,26 +111,26 @@
         "precip": "0.3",
         "pressure": "1006",
         "uvIndex": "1"
+      },
+      {
+        "date": "2026-12-31",
+        "label": "周四",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "13",
+        "tempMax": "21",
+        "sunrise": "07:03",
+        "sunset": "17:49",
+        "humidity": "64",
+        "precip": "0.0",
+        "pressure": "1009",
+        "uvIndex": "4"
       }
     ],
     "forecast": [
       {
-        "date": "2026-12-25",
-        "label": "明天",
-        "text": "多云",
-        "icon": "101",
-        "tempMin": "10",
-        "tempMax": "18",
-        "sunrise": "07:01",
-        "sunset": "17:46",
-        "humidity": "50",
-        "precip": "0.0",
-        "pressure": "1019",
-        "uvIndex": "3"
-      },
-      {
         "date": "2026-12-26",
-        "label": "周六",
+        "label": "明天",
         "text": "晴",
         "icon": "100",
         "tempMin": "7",
@@ -211,15 +197,23 @@
         "precip": "0.3",
         "pressure": "1006",
         "uvIndex": "1"
+      },
+      {
+        "date": "2026-12-31",
+        "label": "周四",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "13",
+        "tempMax": "21",
+        "sunrise": "07:03",
+        "sunset": "17:49",
+        "humidity": "64",
+        "precip": "0.0",
+        "pressure": "1009",
+        "uvIndex": "4"
       }
     ],
     "hourly": [
-      {
-        "fxTime": "2026-12-25T00:00+08:00",
-        "temp": "19",
-        "icon": "150",
-        "text": "晴"
-      },
       {
         "fxTime": "2026-12-25T01:00+08:00",
         "temp": "19",
@@ -357,9 +351,15 @@
         "temp": "13",
         "icon": "150",
         "text": "晴"
+      },
+      {
+        "fxTime": "2026-12-26T00:00+08:00",
+        "temp": "12",
+        "icon": "150",
+        "text": "晴"
       }
     ],
-    "updateTime": "2026-12-24T23:28+08:00",
+    "updateTime": "2026-12-24T23:59+08:00",
     "refer": {
       "sources": [
         "QWeather"
