@@ -1511,6 +1511,12 @@
         "url": "https://mail.163.com/js6/main.jsp?sid=bLrSEZeNXwjxVXVoirGsCcDNqoKSLJgF&df=email163#module=welcome.WelcomeModule%7C%7B%7D",
         "description": "",
         "icon": "https://a.favicon.im/mail.163.com?larger=true"
+      },
+      {
+        "name": "Gmail",
+        "url": "https://mail.google.com/mail/u/0/#inbox",
+        "description": "",
+        "icon": "https://a.favicon.im/mail.google.com?larger=true"
       }
     ],
     "title": "其他"
