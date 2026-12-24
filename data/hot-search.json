@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-24T00:57:14.685Z",
-  "lastAttemptAt": "2026-12-24T00:57:14.685Z",
+  "fetchedAt": "2026-12-24T01:00:35.756Z",
+  "lastAttemptAt": "2026-12-24T01:00:35.756Z",
   "data": [
     {
       "title": "山西化工厂爆炸致5人失联、1人轻伤",
       "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B45%E4%BA%BA%E5%A4%B1%E8%81%94%E3%80%811%E4%BA%BA%E8%BD%BB%E4%BC%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809376"
+      "metric": "7809661"
     },
     {
       "title": "居民类养老金中位数125元",
       "url": "https://www.baidu.com/s?wd=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713768"
+      "metric": "7712159"
     },
     {
       "title": "高能同步辐射光源通过国家验收",
       "url": "https://www.baidu.com/s?wd=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616432"
+      "metric": "7618565"
     },
     {
-      "title": "山西新绛化工厂有二次爆炸风险",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E6%96%B0%E7%BB%9B%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9C%89%E4%BA%8C%E6%AC%A1%E7%88%86%E7%82%B8%E9%A3%8E%E9%99%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522421"
+      "title": "行车记录仪录下山西化工厂爆炸瞬间",
+      "url": "https://www.baidu.com/s?wd=%E8%A1%8C%E8%BD%A6%E8%AE%B0%E5%BD%95%E4%BB%AA%E5%BD%95%E4%B8%8B%E5%B1%B1%E8%A5%BF%E5%8C%96%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E7%9E%AC%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7520409"
     },
     {
       "title": "“结婚22年两儿子非亲生”最新进展",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%BB%93%E5%A9%9A22%E5%B9%B4%E4%B8%A4%E5%84%BF%E5%AD%90%E9%9D%9E%E4%BA%B2%E7%94%9F%E2%80%9D%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425320"
+      "metric": "7427218"
     },
     {
       "title": "沈阳保洁大叔和高伟光合体拍广告",
       "url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%92%8C%E9%AB%98%E4%BC%9F%E5%85%89%E5%90%88%E4%BD%93%E6%8B%8D%E5%B9%BF%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330811"
+      "metric": "7333421"
     },
     {
       "title": "事关你的钱袋子！年底这些事抓紧做",
       "url": "https://www.baidu.com/s?wd=%E4%BA%8B%E5%85%B3%E4%BD%A0%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90%EF%BC%81%E5%B9%B4%E5%BA%95%E8%BF%99%E4%BA%9B%E4%BA%8B%E6%8A%93%E7%B4%A7%E5%81%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7231929"
+      "metric": "7232807"
     },
     {
       "title": "刘德华演唱会唱嗨了忘记走位",
       "url": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7140424"
+      "metric": "7140083"
     },
     {
       "title": "航拍山西运城爆炸化工厂现场画面",
       "url": "https://www.baidu.com/s?wd=%E8%88%AA%E6%8B%8D%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E7%8E%B0%E5%9C%BA%E7%94%BB%E9%9D%A2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045241"
+      "metric": "7043598"
     },
     {
       "title": "今天是长津湖战役胜利76周年纪念日",
       "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%A4%A9%E6%98%AF%E9%95%BF%E6%B4%A5%E6%B9%96%E6%88%98%E5%BD%B9%E8%83%9C%E5%88%A976%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B5%E6%97%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6952483"
+      "metric": "6945589"
     }
   ]
 }
