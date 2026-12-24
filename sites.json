@@ -1499,6 +1499,12 @@
         "icon": "https://a.favicon.im/flowus.cn?larger=true",
         "name": "主页",
         "url": "https://flowus.cn/eff4eb19-85ab-4307-9d7b-47b179dbe872"
+      },
+      {
+        "name": "qq邮箱",
+        "url": "https://wx.mail.qq.com/home/index?sid=zSBFYYwxdVcuT0xiACUwMAAA#/list/1",
+        "description": "",
+        "icon": "https://a.favicon.im/wx.mail.qq.com?larger=true"
       }
     ],
     "title": "其他"
