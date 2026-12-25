@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-25T06:00:28.158Z",
-  "lastAttemptAt": "2026-12-25T06:00:28.158Z",
+  "fetchedAt": "2026-12-25T06:30:25.145Z",
+  "lastAttemptAt": "2026-12-25T06:30:25.145Z",
   "data": [
     {
       "title": "海底捞回应“午餐肉是假的”争议",
       "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%9B%9E%E5%BA%94%E2%80%9C%E5%8D%88%E9%A4%90%E8%82%89%E6%98%AF%E5%81%87%E7%9A%84%E2%80%9D%E4%BA%89%E8%AE%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808102"
+      "metric": "7808385"
     },
     {
-      "title": "京东2026年终奖公告",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713519"
+      "title": "今年最火小生意两个月赚了上千万",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714705"
     },
     {
       "title": "城市更新近4.8万个项目落地",
       "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7617753"
+      "metric": "7616810"
     },
     {
       "title": "马斯克：日本正在走向衰亡",
       "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520979"
-    },
-    {
-      "title": "马天宇给张萌写信选择不继续",
-      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%BB%99%E5%BC%A0%E8%90%8C%E5%86%99%E4%BF%A1%E9%80%89%E6%8B%A9%E4%B8%8D%E7%BB%A7%E7%BB%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425206"
-    },
-    {
-      "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-      "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331301"
+      "metric": "7521563"
     },
     {
       "title": "医院通报15岁少年做CT摔落后身亡",
       "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7233568"
+      "metric": "7428321"
     },
     {
-      "title": "东北几乎全“紫”了",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139479"
+      "title": "“马车专业刚毕业 汽车已来了”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7329343"
     },
     {
-      "title": "许飞厉娜不和好",
-      "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7041726"
+      "title": "官方回应谷爱凌雕像：不再公开展示",
+      "url": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E5%9B%9E%E5%BA%94%E8%B0%B7%E7%88%B1%E5%87%8C%E9%9B%95%E5%83%8F%EF%BC%9A%E4%B8%8D%E5%86%8D%E5%85%AC%E5%BC%80%E5%B1%95%E7%A4%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7232144"
     },
     {
       "title": "“电子产品之母”爆发 价格大涨",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944061"
+      "metric": "7139600"
+    },
+    {
+      "title": "许飞厉娜不和好",
+      "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7045323"
+    },
+    {
+      "title": "李乃文方回应争议：真听、真看、真感受",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E6%96%B9%E5%9B%9E%E5%BA%94%E4%BA%89%E8%AE%AE%EF%BC%9A%E7%9C%9F%E5%90%AC%E3%80%81%E7%9C%9F%E7%9C%8B%E3%80%81%E7%9C%9F%E6%84%9F%E5%8F%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6943659"
     }
   ]
 }
