@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-25T04:30:44.102Z",
-  "lastAttemptAt": "2026-12-25T04:30:44.102Z",
+  "fetchedAt": "2026-12-25T05:00:30.443Z",
+  "lastAttemptAt": "2026-12-25T05:00:30.443Z",
   "data": [
     {
       "title": "东北几乎全“紫”了",
       "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808552"
+      "metric": "7808704"
     },
     {
       "title": "“马车专业刚毕业 汽车已来了”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713007"
+      "metric": "7711944"
     },
     {
       "title": "城市更新近4.8万个项目落地",
       "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616688"
+      "metric": "7616503"
     },
     {
-      "title": "A股",
-      "url": "https://www.baidu.com/s?wd=A%E8%82%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523079"
-    },
-    {
-      "title": "搞好股市也是捂好千家万户的钱袋子",
-      "url": "https://www.baidu.com/s?wd=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425118"
-    },
-    {
-      "title": "山东一个村一半人姓主父",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7334088"
-    },
-    {
-      "title": "医院通报15岁少年做CT摔落后身亡",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237487"
+      "title": "马斯克：日本正在走向衰亡",
+      "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7523131"
     },
     {
       "title": "22岁女生痛经连吃6年布洛芬肾坏了",
       "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138694"
+      "metric": "7425710"
     },
     {
-      "title": "医保缴费最低年限 男30年女25年",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048999"
+      "title": "《后会友期》大结局",
+      "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E3%80%8B%E5%A4%A7%E7%BB%93%E5%B1%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7334049"
     },
     {
-      "title": "郭二娃被处极刑 纸面服刑难逃清算",
-      "url": "https://www.baidu.com/s?wd=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E5%A4%84%E6%9E%81%E5%88%91+%E7%BA%B8%E9%9D%A2%E6%9C%8D%E5%88%91%E9%9A%BE%E9%80%83%E6%B8%85%E7%AE%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6946774"
+      "title": "医院通报15岁少年做CT摔落后身亡",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7231401"
+    },
+    {
+      "title": "山东一个村一半人姓主父",
+      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7136193"
+    },
+    {
+      "title": "京东2026年终奖公告",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7044747"
+    },
+    {
+      "title": "许飞厉娜不和好",
+      "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6943195"
     }
   ]
 }
