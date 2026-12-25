@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-25T04:00:29.128Z",
-  "lastAttemptAt": "2026-12-25T04:00:29.128Z",
+  "fetchedAt": "2026-12-25T04:30:44.102Z",
+  "lastAttemptAt": "2026-12-25T04:30:44.102Z",
   "data": [
     {
       "title": "东北几乎全“紫”了",
       "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809590"
+      "metric": "7808552"
     },
     {
-      "title": "灵活就业人员 住房公积金",
-      "url": "https://www.baidu.com/s?wd=%E7%81%B5%E6%B4%BB%E5%B0%B1%E4%B8%9A%E4%BA%BA%E5%91%98+%E4%BD%8F%E6%88%BF%E5%85%AC%E7%A7%AF%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712382"
+      "title": "“马车专业刚毕业 汽车已来了”",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7713007"
     },
     {
       "title": "城市更新近4.8万个项目落地",
       "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615732"
-    },
-    {
-      "title": "山东一个村一半人姓主父",
-      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7522808"
-    },
-    {
-      "title": "医保缴费最低年限 男30年女25年",
-      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425704"
-    },
-    {
-      "title": "郭二娃被处极刑 纸面服刑难逃清算",
-      "url": "https://www.baidu.com/s?wd=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E5%A4%84%E6%9E%81%E5%88%91+%E7%BA%B8%E9%9D%A2%E6%9C%8D%E5%88%91%E9%9A%BE%E9%80%83%E6%B8%85%E7%AE%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328719"
-    },
-    {
-      "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-      "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234663"
-    },
-    {
-      "title": "家长称学校反复施压接种9价HPV疫苗",
-      "url": "https://www.baidu.com/s?wd=%E5%AE%B6%E9%95%BF%E7%A7%B0%E5%AD%A6%E6%A0%A1%E5%8F%8D%E5%A4%8D%E6%96%BD%E5%8E%8B%E6%8E%A5%E7%A7%8D9%E4%BB%B7HPV%E7%96%AB%E8%8B%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136176"
+      "metric": "7616688"
     },
     {
       "title": "A股",
       "url": "https://www.baidu.com/s?wd=A%E8%82%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042321"
+      "metric": "7523079"
     },
     {
       "title": "搞好股市也是捂好千家万户的钱袋子",
       "url": "https://www.baidu.com/s?wd=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6951324"
+      "metric": "7425118"
+    },
+    {
+      "title": "山东一个村一半人姓主父",
+      "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7334088"
+    },
+    {
+      "title": "医院通报15岁少年做CT摔落后身亡",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7237487"
+    },
+    {
+      "title": "22岁女生痛经连吃6年布洛芬肾坏了",
+      "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7138694"
+    },
+    {
+      "title": "医保缴费最低年限 男30年女25年",
+      "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7048999"
+    },
+    {
+      "title": "郭二娃被处极刑 纸面服刑难逃清算",
+      "url": "https://www.baidu.com/s?wd=%E9%83%AD%E4%BA%8C%E5%A8%83%E8%A2%AB%E5%A4%84%E6%9E%81%E5%88%91+%E7%BA%B8%E9%9D%A2%E6%9C%8D%E5%88%91%E9%9A%BE%E9%80%83%E6%B8%85%E7%AE%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6946774"
     }
   ]
 }
