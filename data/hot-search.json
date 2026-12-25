@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-25T00:23:34.678Z",
-  "lastAttemptAt": "2026-12-25T00:23:34.678Z",
+  "fetchedAt": "2026-12-25T00:30:22.108Z",
+  "lastAttemptAt": "2026-12-25T00:30:22.108Z",
   "data": [
     {
       "title": "北京河北通地铁",
       "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E6%B2%B3%E5%8C%97%E9%80%9A%E5%9C%B0%E9%93%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808508"
+      "metric": "7807865"
     },
     {
       "title": "特朗普将签署芯片出口管制法案",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712453"
+      "metric": "7714154"
     },
     {
       "title": "1.6万亿增量市场来了",
       "url": "https://www.baidu.com/s?wd=1.6%E4%B8%87%E4%BA%BF%E5%A2%9E%E9%87%8F%E5%B8%82%E5%9C%BA%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618074"
+      "metric": "7618930"
     },
     {
       "title": "女子坐飞机看见空乘长相后泪崩",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%9D%90%E9%A3%9E%E6%9C%BA%E7%9C%8B%E8%A7%81%E7%A9%BA%E4%B9%98%E9%95%BF%E7%9B%B8%E5%90%8E%E6%B3%AA%E5%B4%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520879"
-    },
-    {
-      "title": "蒙古国11个省遭遇“白灾”",
-      "url": "https://www.baidu.com/s?wd=%E8%92%99%E5%8F%A4%E5%9B%BD11%E4%B8%AA%E7%9C%81%E9%81%AD%E9%81%87%E2%80%9C%E7%99%BD%E7%81%BE%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427534"
+      "metric": "7523389"
     },
     {
       "title": "台上孙悟空专心演出 台下空无一人",
       "url": "https://www.baidu.com/s?wd=%E5%8F%B0%E4%B8%8A%E5%AD%99%E6%82%9F%E7%A9%BA%E4%B8%93%E5%BF%83%E6%BC%94%E5%87%BA+%E5%8F%B0%E4%B8%8B%E7%A9%BA%E6%97%A0%E4%B8%80%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331875"
+      "metric": "7426726"
     },
     {
-      "title": "村支书被情人举报出轨生三胞胎",
-      "url": "https://www.baidu.com/s?wd=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7234003"
+      "title": "蒙古国11个省遭遇“白灾”",
+      "url": "https://www.baidu.com/s?wd=%E8%92%99%E5%8F%A4%E5%9B%BD11%E4%B8%AA%E7%9C%81%E9%81%AD%E9%81%87%E2%80%9C%E7%99%BD%E7%81%BE%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7331769"
     },
     {
       "title": "老两口贷款买880万元保险后无力续保",
       "url": "https://www.baidu.com/s?wd=%E8%80%81%E4%B8%A4%E5%8F%A3%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E5%85%83%E4%BF%9D%E9%99%A9%E5%90%8E%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7143644"
+      "metric": "7238092"
+    },
+    {
+      "title": "村支书被情人举报出轨生三胞胎",
+      "url": "https://www.baidu.com/s?wd=%E6%9D%91%E6%94%AF%E4%B9%A6%E8%A2%AB%E6%83%85%E4%BA%BA%E4%B8%BE%E6%8A%A5%E5%87%BA%E8%BD%A8%E7%94%9F%E4%B8%89%E8%83%9E%E8%83%8E&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7141580"
     },
     {
       "title": "李乃文应该点名吗",
       "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E5%BA%94%E8%AF%A5%E7%82%B9%E5%90%8D%E5%90%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7039627"
+      "metric": "7044346"
     },
     {
       "title": "山东一新娘名为“主父洪静”",
       "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%9C%E4%B8%80%E6%96%B0%E5%A8%98%E5%90%8D%E4%B8%BA%E2%80%9C%E4%B8%BB%E7%88%B6%E6%B4%AA%E9%9D%99%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6952239"
+      "metric": "6950485"
     }
   ]
 }
