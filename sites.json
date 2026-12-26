@@ -162,6 +162,12 @@
         "url": "https://aihot.news/",
         "description": "",
         "icon": "https://a.favicon.im/aihot.news?larger=true"
+      },
+      {
+        "name": "lucide",
+        "url": "https://lucide.dev/",
+        "description": "",
+        "icon": "https://a.favicon.im/lucide.dev?larger=true"
       }
     ],
     "title": "主页"
