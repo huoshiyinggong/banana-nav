@@ -162,12 +162,6 @@
         "url": "https://aihot.news/",
         "description": "",
         "icon": "https://a.favicon.im/aihot.news?larger=true"
-      },
-      {
-        "name": "lucide",
-        "url": "https://lucide.dev/",
-        "description": "",
-        "icon": "https://a.favicon.im/lucide.dev?larger=true"
       }
     ],
     "title": "主页"
@@ -773,6 +767,12 @@
         "url": "https://developer.huawei.com/consumer/cn/design/harmonyos-symbol/",
         "description": "",
         "icon": "https://a.favicon.im/developer.huawei.com?larger=true"
+      },
+      {
+        "name": "lucide",
+        "url": "https://lucide.dev/",
+        "description": "",
+        "icon": "https://a.favicon.im/lucide.dev?larger=true"
       }
     ],
     "title": "图标"
