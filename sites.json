@@ -761,6 +761,12 @@
         "icon": "https://lucide.dev/android-chrome-512x512.png",
         "name": "圣像——Lucide --- Icons – Lucide",
         "url": "https://lucide.dev/icons/"
+      },
+      {
+        "name": "鸿蒙图标库",
+        "url": "https://developer.huawei.com/consumer/cn/design/harmonyos-symbol/",
+        "description": "",
+        "icon": "https://a.favicon.im/developer.huawei.com?larger=true"
       }
     ],
     "title": "图标"
