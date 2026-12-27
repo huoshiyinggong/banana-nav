@@ -1,24 +1,24 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-27T08:00:32.002Z",
-  "lastAttemptAt": "2026-12-27T08:00:32.002Z",
+  "fetchedAt": "2026-12-27T09:00:33.618Z",
+  "lastAttemptAt": "2026-12-27T09:00:33.618Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "14",
-      "feelsLike": "11",
+      "temp": "12",
+      "feelsLike": "9",
       "text": "晴",
       "icon": "100",
-      "obsTime": "2026-12-27T15:48+08:00",
-      "windDir": "东北风",
-      "windScale": "4",
-      "windSpeed": "21",
-      "humidity": "30",
+      "obsTime": "2026-12-27T16:48+08:00",
+      "windDir": "西北风",
+      "windScale": "3",
+      "windSpeed": "18",
+      "humidity": "31",
       "precip": "0.0",
-      "pressure": "1018",
+      "pressure": "1017",
       "vis": "30",
       "cloud": "0",
       "dew": "-5"
@@ -66,7 +66,7 @@
         "sunrise": "07:03",
         "sunset": "17:48",
         "humidity": "74",
-        "precip": "2.6",
+        "precip": "5.6",
         "pressure": "1009",
         "uvIndex": "1"
       },
@@ -80,9 +80,9 @@
         "sunrise": "07:03",
         "sunset": "17:49",
         "humidity": "89",
-        "precip": "0.6",
+        "precip": "0.0",
         "pressure": "1005",
-        "uvIndex": "4"
+        "uvIndex": "1"
       },
       {
         "date": "2026-12-31",
@@ -152,7 +152,7 @@
         "sunrise": "07:03",
         "sunset": "17:48",
         "humidity": "74",
-        "precip": "2.6",
+        "precip": "5.6",
         "pressure": "1009",
         "uvIndex": "1"
       },
@@ -166,9 +166,9 @@
         "sunrise": "07:03",
         "sunset": "17:49",
         "humidity": "89",
-        "precip": "0.6",
+        "precip": "0.0",
         "pressure": "1005",
-        "uvIndex": "4"
+        "uvIndex": "1"
       },
       {
         "date": "2026-12-31",
@@ -214,12 +214,6 @@
       }
     ],
     "hourly": [
-      {
-        "fxTime": "2026-12-27T17:00+08:00",
-        "temp": "13",
-        "icon": "100",
-        "text": "晴"
-      },
       {
         "fxTime": "2026-12-27T18:00+08:00",
         "temp": "12",
@@ -357,9 +351,15 @@
         "temp": "17",
         "icon": "101",
         "text": "多云"
+      },
+      {
+        "fxTime": "2026-12-28T17:00+08:00",
+        "temp": "17",
+        "icon": "101",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-12-27T16:00+08:00",
+    "updateTime": "2026-12-27T17:00+08:00",
     "refer": {
       "sources": [
         "QWeather"
