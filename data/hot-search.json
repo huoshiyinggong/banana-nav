@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-27T11:00:27.638Z",
-  "lastAttemptAt": "2026-12-27T11:00:27.638Z",
+  "fetchedAt": "2026-12-27T11:30:25.330Z",
+  "lastAttemptAt": "2026-12-27T11:30:25.330Z",
   "data": [
+    {
+      "title": "美国AI失控结婚生女",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BDAI%E5%A4%B1%E6%8E%A7%E7%BB%93%E5%A9%9A%E7%94%9F%E5%A5%B3&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808548"
+    },
     {
       "title": "全隐藏式门把手即将退出市场",
       "url": "https://www.baidu.com/s?wd=%E5%85%A8%E9%9A%90%E8%97%8F%E5%BC%8F%E9%97%A8%E6%8A%8A%E6%89%8B%E5%8D%B3%E5%B0%86%E9%80%80%E5%87%BA%E5%B8%82%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808842"
-    },
-    {
-      "title": "2届仅150名学生 王树国：太低估年轻人",
-      "url": "https://www.baidu.com/s?wd=2%E5%B1%8A%E4%BB%85150%E5%90%8D%E5%AD%A6%E7%94%9F+%E7%8E%8B%E6%A0%91%E5%9B%BD%EF%BC%9A%E5%A4%AA%E4%BD%8E%E4%BC%B0%E5%B9%B4%E8%BD%BB%E4%BA%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714556"
+      "metric": "7714701"
     },
     {
       "title": "明年国家“钱袋子”这样为你花",
       "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%9B%BD%E5%AE%B6%E2%80%9C%E9%92%B1%E8%A2%8B%E5%AD%90%E2%80%9D%E8%BF%99%E6%A0%B7%E4%B8%BA%E4%BD%A0%E8%8A%B1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7616084"
-    },
-    {
-      "title": "产量暴涨1600% 又一产业大爆发",
-      "url": "https://www.baidu.com/s?wd=%E4%BA%A7%E9%87%8F%E6%9A%B4%E6%B6%A81600%25+%E5%8F%88%E4%B8%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E7%88%86%E5%8F%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521596"
+      "metric": "7619201"
     },
     {
       "title": "网红“欧阳户外”意外去世",
       "url": "https://www.baidu.com/s?wd=%E7%BD%91%E7%BA%A2%E2%80%9C%E6%AC%A7%E9%98%B3%E6%88%B7%E5%A4%96%E2%80%9D%E6%84%8F%E5%A4%96%E5%8E%BB%E4%B8%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427916"
+      "metric": "7521077"
     },
     {
       "title": "2岁半男孩身高1米体重超40斤",
       "url": "https://www.baidu.com/s?wd=2%E5%B2%81%E5%8D%8A%E7%94%B7%E5%AD%A9%E8%BA%AB%E9%AB%981%E7%B1%B3%E4%BD%93%E9%87%8D%E8%B6%8540%E6%96%A4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7331025"
+      "metric": "7428146"
     },
     {
       "title": "抗衰老饮食“三吃七不吃”",
       "url": "https://www.baidu.com/s?wd=%E6%8A%97%E8%A1%B0%E8%80%81%E9%A5%AE%E9%A3%9F%E2%80%9C%E4%B8%89%E5%90%83%E4%B8%83%E4%B8%8D%E5%90%83%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7236066"
+      "metric": "7328518"
+    },
+    {
+      "title": "产量暴涨1600% 又一产业大爆发",
+      "url": "https://www.baidu.com/s?wd=%E4%BA%A7%E9%87%8F%E6%9A%B4%E6%B6%A81600%25+%E5%8F%88%E4%B8%80%E4%BA%A7%E4%B8%9A%E5%A4%A7%E7%88%86%E5%8F%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235591"
     },
     {
       "title": "女儿出嫁 父亲仍在旁边为她剥虾",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%84%BF%E5%87%BA%E5%AB%81+%E7%88%B6%E4%BA%B2%E4%BB%8D%E5%9C%A8%E6%97%81%E8%BE%B9%E4%B8%BA%E5%A5%B9%E5%89%A5%E8%99%BE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139637"
-    },
-    {
-      "title": "乌克兰人口较战前减近一半",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%85%8B%E5%85%B0%E4%BA%BA%E5%8F%A3%E8%BE%83%E6%88%98%E5%89%8D%E5%87%8F%E8%BF%91%E4%B8%80%E5%8D%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7048642"
+      "metric": "7143460"
     },
     {
       "title": "央视曝光“一元购”背后灰色链条",
       "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E2%80%9C%E4%B8%80%E5%85%83%E8%B4%AD%E2%80%9D%E8%83%8C%E5%90%8E%E7%81%B0%E8%89%B2%E9%93%BE%E6%9D%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6945033"
+      "metric": "7044973"
+    },
+    {
+      "title": "“石榴姐”坐路边摊吃早餐无人识",
+      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%9F%B3%E6%A6%B4%E5%A7%90%E2%80%9D%E5%9D%90%E8%B7%AF%E8%BE%B9%E6%91%8A%E5%90%83%E6%97%A9%E9%A4%90%E6%97%A0%E4%BA%BA%E8%AF%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6951487"
     }
   ]
 }
