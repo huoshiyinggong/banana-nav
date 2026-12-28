@@ -1,8 +1,8 @@
 {
   "source": "百度热搜",
-  "status": "ok",
+  "status": "error",
   "fetchedAt": "2026-12-28T17:30:23.892Z",
-  "lastAttemptAt": "2026-12-28T17:30:23.892Z",
+  "lastAttemptAt": "2026-12-28T17:57:26.683Z",
   "data": [
     {
       "title": "古巴宣布与美国断交",
@@ -54,5 +54,6 @@
       "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%B0%86%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94%E4%BB%BB%E4%BD%95%E4%BE%B5%E7%95%A5&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
       "metric": "6944384"
     }
-  ]
+  ],
+  "error": "数据源更新失败，保留上次成功数据"
 }
