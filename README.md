@@ -32,8 +32,22 @@
 
 添加 Secret 后，在 Actions 中打开该工作流 → Run workflow，或等待下一次定时运行。天气接口收费/额度按和风账户计费。Actions 使用标准公开仓库运行器；第三方数据源可能拒绝请求或限流。若仓库 60 天无活动，GitHub 可能停用定时任务，需在 Actions 重新启用。
 
+## 网站图标
+
+`.github/workflows/cache-icons.yml` 在 `sites.json`、`scripts/cache-icons.mjs` 或工作流自身变化时运行（也可在 Actions 页手动 Run workflow），只提交 `assets/site-icons/` 与 `data/icon-assets.json`，不改导航数据。
+
+- 每个图标来源先抓对应网站首页 HTML，按 manifest 图标 → `apple-touch-icon` → `<link rel="icon" sizes=...>` → 站点默认路径 → 已存来源 → 公共图标源（favicon.im）的顺序找图，取到第一张合格的就归档。
+- 只接受有效图片、位图短边 ≥48px、非占位图；favicon.im 对未知域名返回的灰底斜体 `f` 占位 SVG 会被识破并跳过。
+- 已经归档且合格的文件直接复用，不合格的（缺文件、<48px）会重抓；同一内容按哈希落盘，未被任何来源引用的旧文件会在同一次运行中删除。
+- `data/icon-assets.json` 值为空字符串表示该来源确认没有可用图标，前端会跳过它回退到官网候选或首字母图，不再反复请求。
+- 新加网站的图标要等该工作流跑完才进归档，期间前端仍按官网直连 → 公共源的顺序即时尝试。
+
 ## 验证
 
 `node --test tests/github-store.test.cjs`
 
 `node --test tests/widgets.test.mjs`
+
+`node --test tests/icon-assets.test.mjs`
+
+`node --check script.js && node --check icon-assets.js`

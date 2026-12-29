@@ -24,9 +24,8 @@ const hotSearchTargetUrl =
 const fallbackIcon = "assets/fallback-icon.svg";
 const faviconSize = 256;
 const cloudBaseSdkUrl = "https://static.cloudbase.net/cloudbase-js-sdk/latest/cloudbase.full.js";
-const iconResolverFunctionName = "banana-icon";
 const iconResolverCacheKey = "banana-nav-icon-resolver-cache-v4";
-const minimumRasterIconSize = 64;
+const minimumRasterIconSize = 48;
 const maximumCachedResolvedIcons = 300;
 const faviconImBaseUrl = "https://a.favicon.im";
 const homeSectionTitle = "主页";
@@ -126,6 +125,9 @@ let latestWeatherData = null;
 let wallpaperDraft = "";
 let resolvedIconCache = loadResolvedIconCache();
 const siteIconLoadTimers = new WeakMap();
+// Session-only negative cache: a candidate that already failed (404, too
+// small, timeout) is not requested again when the grid re-renders.
+const failedSiteIcons = new Set();
 const calendarHolidayCache = new Map();
 const calendarView = {
   year: new Date().getFullYear(),
@@ -344,20 +346,35 @@ function getFaviconCandidates(url, options = {}) {
       `https://www.google.com/s2/favicons?domain=${hostname}&sz=${faviconSize}`,
       `https://favicon.yandex.net/favicon/${hostname}`,
     ];
+    // Official site icons win; providers (which only upscale or guess) go last.
     const fallbackCandidates = options.includeServices === false
       ? directCandidates
-      : options.preferServices === false
-        ? [...directCandidates, ...serviceCandidates]
-        : [...serviceCandidates, ...directCandidates];
-    return uniqueIconCandidates([
+      : [...directCandidates, ...serviceCandidates];
+    return filterUsableIconCandidates(uniqueIconCandidates([
       iconOverrides[hostname],
       iconOverrides[compactHostname],
       ...fallbackCandidates,
       fallbackIcon,
-    ]);
+    ]));
   } catch (_) {
     return [fallbackIcon];
   }
+}
+
+function absoluteIconUrl(value) {
+  try {
+    return new URL(value, document.baseURI || window.location?.href || "").href;
+  } catch (_) {
+    return value;
+  }
+}
+
+function filterUsableIconCandidates(candidates) {
+  return candidates.filter((candidate) => {
+    if (!candidate || candidate === fallbackIcon || candidate.startsWith("data:")) return true;
+    if (failedSiteIcons.has(absoluteIconUrl(candidate))) return false;
+    return !window.siteIconAssets?.blocked?.(candidate);
+  });
 }
 
 function getSiteIcon(site) {
@@ -368,18 +385,28 @@ function getSiteIconCandidates(site) {
   const persistedIcon = getPersistedSiteIcon(site);
   const cacheKey = getResolvedIconCacheKey(site?.url || "");
   const cachedIcon = cacheKey ? resolvedIconCache[cacheKey] : null;
-  const resolvedIcon = cachedIcon && (!persistedIcon || (cachedIcon.savedIcon ?? cachedIcon.sourceUrl) === persistedIcon)
-    ? cachedIcon.dataUrl : "";
   if (persistedIcon) {
-    return persistedIcon.startsWith("data:")
-      ? uniqueIconCandidates([persistedIcon, fallbackIcon])
-      : uniqueIconCandidates([window.siteIconAssets.archived(persistedIcon), resolvedIcon,
-        window.siteIconAssets.remote(persistedIcon), persistedIcon, ...getFaviconCandidates(site?.url || "")]);
+    if (persistedIcon.startsWith("data:")) {
+      return uniqueIconCandidates([persistedIcon, fallbackIcon]);
+    }
+    const blockedIcon = window.siteIconAssets.blocked(persistedIcon);
+    const resolvedIcon = !blockedIcon && cachedIcon &&
+      (cachedIcon.savedIcon ?? cachedIcon.sourceUrl) === persistedIcon
+      ? cachedIcon.dataUrl : "";
+    return filterUsableIconCandidates(uniqueIconCandidates([
+      window.siteIconAssets.archived(persistedIcon),
+      resolvedIcon,
+      blockedIcon ? "" : window.siteIconAssets.remote(persistedIcon),
+      blockedIcon ? "" : persistedIcon,
+      ...getFaviconCandidates(site?.url || ""),
+      fallbackIcon,
+    ]));
   }
-  return uniqueIconCandidates([
-    resolvedIcon,
+  return filterUsableIconCandidates(uniqueIconCandidates([
+    cachedIcon ? cachedIcon.dataUrl : "",
     ...getFaviconCandidates(site?.url || ""),
-  ]);
+    fallbackIcon,
+  ]));
 }
 
 function uniqueIconCandidates(candidates) {
@@ -470,63 +497,16 @@ function rememberLoadedSiteIcon(image) {
   // Loading a favicon only updates this browser cache, not the GitHub repository.
 }
 
-async function resolveWebsiteIcon(url, name, options = {}) {
-  const cacheKey = getResolvedIconCacheKey(url);
-  const cached = cacheKey ? resolvedIconCache[cacheKey] : null;
-  if (!options.refresh && cached?.dataUrl) {
-    cached.updatedAt = Date.now();
-    return cached;
-  }
-  if (!cloudApp || !cloudReady) {
-    throw new Error("云端图标服务尚未连接");
-  }
-
-  const response = await cloudApp.callFunction({
-    name: iconResolverFunctionName,
-    data: { url },
-  });
-  const result = response?.result || response;
-  if (result?.code !== 0 || !result?.data?.dataUrl) {
-    throw new Error(result?.message || "未找到高清网站图标");
-  }
-  const resolved = {
-    dataUrl: result.data.dataUrl,
-    sourceUrl: result.data.sourceUrl || "",
-    width: result.data.width || 0,
-    height: result.data.height || 0,
-    needsBackplate: result.data.needsBackplate ?? result.data.hasTransparency !== false,
-    updatedAt: Date.now(),
-  };
-  if (cacheKey) {
-    resolvedIconCache[cacheKey] = resolved;
-    saveResolvedIconCache();
-  }
-  return resolved;
-}
-
-async function resolveSiteIconForImage(image) {
+function resolveSiteIconForImage(image) {
   if (image.dataset.iconResolverAttempted === "true") return;
   image.dataset.iconResolverAttempted = "true";
   const url = image.dataset.siteUrl || "";
   const name = image.dataset.siteName || "";
-
-  try {
-    const resolved = await resolveWebsiteIcon(url, name);
-    image.dataset.iconResolved = "true";
-    image.dataset.iconNeedsResolution = "false";
-    image.src = resolved.dataUrl;
-    rememberLoadedSiteIcon(image);
-  } catch (_) {
-    image.dataset.iconNeedsResolution = cloudReady ? "false" : "true";
-    image.src = createMonogramIcon(name, url);
-  }
-}
-
-function upgradePendingSiteIcons() {
-  document.querySelectorAll('img[data-icon-needs-resolution="true"]').forEach((image) => {
-    image.dataset.iconResolverAttempted = "false";
-    resolveSiteIconForImage(image);
-  });
+  // This distribution has no icon-resolution backend: once every candidate
+  // fails, fall straight to the deterministic monogram instead of a dead call.
+  image.dataset.iconResolved = "true";
+  image.dataset.iconNeedsResolution = "false";
+  image.src = createMonogramIcon(name, url);
 }
 
 function validateSiteIcon(image) {
@@ -596,6 +576,10 @@ function hydrateVisibleSiteIcons() {
 function loadNextIconCandidate(image) {
   clearTimeout(siteIconLoadTimers.get(image));
   siteIconLoadTimers.delete(image);
+  const failedSrc = image.currentSrc || image.src || "";
+  if (failedSrc && !failedSrc.startsWith("data:")) {
+    failedSiteIcons.add(absoluteIconUrl(failedSrc));
+  }
   let candidates = [];
   try {
     candidates = JSON.parse(image.dataset.iconCandidates || "[]");
@@ -728,7 +712,6 @@ async function initializeCloudBase() {
     }
     cloudDb = app.database();
     cloudReady = true;
-    upgradePendingSiteIcons();
     await refreshAdminMode();
     setSyncStatus("云端已连接", "ok");
   } catch (error) {
@@ -1593,25 +1576,13 @@ async function useWebsiteIcon() {
       return;
     }
 
-    iconMessage.textContent = "正在通过云端解析官网图标...";
-    const resolved = await Promise.race([
-      resolveWebsiteIcon(parsedUrl.href, iconNameInput.value, { refresh: true }),
-      new Promise((_, reject) => {
-        setTimeout(() => reject(new Error("云端图标解析超时")), 6000);
-      }),
-    ]);
-    setIconDraft(resolved.dataUrl);
-    const sourceSize =
-      resolved.width && resolved.height ? `（源图 ${resolved.width}×${resolved.height}）` : "";
-    iconMessage.textContent = `已获取并优化高清图标${sourceSize}，保存后生效`;
-  } catch (error) {
-    iconMessage.textContent = `${error.message}，正在尝试浏览器候选图标...`;
-    const fallbackCandidate = await setIconDraftCandidates(
+    iconMessage.textContent = "官网未提供高清图标，正在尝试公共图标源...";
+    const providerIcon = await setIconDraftCandidates(
       getFaviconCandidates(parsedUrl.href),
     );
-    iconMessage.textContent = fallbackCandidate
-      ? "已加载浏览器候选图标，保存后生效"
-      : `${error.message}，未找到可用图标`;
+    iconMessage.textContent = providerIcon
+      ? "已加载公共图标源图标，保存后生效"
+      : "未找到可用图标，请手动上传";
   } finally {
     iconFetch.disabled = false;
   }

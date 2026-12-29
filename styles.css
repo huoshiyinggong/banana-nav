@@ -3250,10 +3250,12 @@ body[data-theme="dark"] .site-card:hover .icon-box {
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.32);
 }
 
+/* Inset the image inside the 60px white tile so full-bleed app icons are not
+   clipped by the tile's rounded corners. */
 .icon-box img {
-  width: 60px;
-  height: 60px;
-  border-radius: 15px;
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
   object-fit: contain;
 }
 

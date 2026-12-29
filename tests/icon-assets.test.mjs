@@ -2,7 +2,98 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import vm from "node:vm";
-import { imageExtension, publicAddress } from "../scripts/cache-icons.mjs";
+import {
+  imageExtension,
+  imageDimensions,
+  isPlaceholderIcon,
+  iconAcceptable,
+  parseIconLinks,
+  manifestIconCandidates,
+  buildIconCandidates,
+  publicAddress,
+} from "../scripts/cache-icons.mjs";
+
+function pngHeader(width, height) {
+  const header = Buffer.alloc(24);
+  Buffer.from("89504e470d0a1a0a", "hex").copy(header, 0);
+  header.writeUInt32BE(width, 16);
+  header.writeUInt32BE(height, 20);
+  return header;
+}
+
+const faviconImPlaceholder = Buffer.from(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">\n' +
+  '  <circle cx="50" cy="50" r="40" fill="#808080" />\n' +
+  '  <text x="50" y="65" font-family="Times New Roman, serif" font-size="50" fill="white" text-anchor="middle" font-style="italic">f</text>\n' +
+  "</svg>\n",
+);
+
+test("archive rejects favicon.im placeholder SVG and tiny rasters", () => {
+  assert.equal(imageExtension(faviconImPlaceholder), "svg");
+  assert.equal(isPlaceholderIcon(faviconImPlaceholder), true);
+  assert.equal(iconAcceptable(faviconImPlaceholder), false);
+
+  const realSvg = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#e33"/></svg>');
+  assert.equal(isPlaceholderIcon(realSvg), false);
+  assert.equal(iconAcceptable(realSvg), true);
+
+  assert.deepEqual(imageDimensions(pngHeader(180, 180)), { width: 180, height: 180 });
+  assert.equal(imageDimensions(pngHeader(24, 24)).width, 24);
+  assert.equal(iconAcceptable(pngHeader(180, 180)), true);
+  assert.equal(iconAcceptable(pngHeader(48, 48)), true);
+  assert.equal(iconAcceptable(pngHeader(32, 32)), false);
+  assert.equal(iconAcceptable(pngHeader(16, 16)), false);
+});
+
+test("HTML icon links prefer declared high-resolution icons and manifests", () => {
+  const html = `
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="manifest" href="/site.webmanifest">
+  `;
+  const links = parseIconLinks(html, "https://example.com/page");
+  assert.deepEqual(links.apple, [{ url: "https://example.com/apple-touch-icon.png", edge: 180 }]);
+  assert.deepEqual(links.manifests, ["https://example.com/site.webmanifest"]);
+  assert.deepEqual(links.icons.map(icon => icon.url), [
+    "https://example.com/favicon-32.png",
+    "https://example.com/favicon.svg",
+    "https://example.com/favicon.ico",
+  ]);
+
+  const manifestIcons = manifestIconCandidates({
+    icons: [
+      { src: "/pwa-192.png", sizes: "192x192" },
+      { src: "/pwa-512.png", sizes: "512x512", purpose: "any maskable" },
+      { src: "/mono.png", sizes: "512x512", purpose: "monochrome" },
+    ],
+  }, "https://example.com/site.webmanifest");
+  assert.deepEqual(manifestIcons.map(icon => icon.url), [
+    "https://example.com/pwa-192.png",
+    "https://example.com/pwa-512.png",
+  ]);
+});
+
+test("icon candidate order puts official high-res assets before providers", () => {
+  const candidates = buildIconCandidates({
+    siteUrl: "https://www.example.com/",
+    html: '<link rel="apple-touch-icon" sizes="180x180" href="/touch.png">',
+    manifestEntries: [{
+      url: "https://www.example.com/site.webmanifest",
+      manifest: { icons: [{ src: "/pwa-512.png", sizes: "512x512" }] },
+    }],
+    persistedIcon: "https://a.favicon.im/www.example.com?larger=true",
+  });
+  assert.equal(candidates[0], "https://www.example.com/pwa-512.png");
+  assert.equal(candidates[1], "https://www.example.com/touch.png");
+  assert.equal(candidates[2], "https://www.example.com/apple-touch-icon.png");
+  assert.ok(candidates.indexOf("https://www.example.com/favicon.ico") <
+    candidates.indexOf("https://a.favicon.im/www.example.com?larger=true"));
+  assert.ok(candidates.indexOf("https://www.example.com/favicon.ico") <
+    candidates.indexOf("https://a.favicon.im/example.com?larger=true"));
+  assert.equal(candidates.at(-1), "https://a.favicon.im/example.com?larger=true");
+});
 
 test("archive accepts image signatures, not HTML error pages", () => {
   assert.equal(imageExtension(Buffer.from("89504e470d0a1a0a00000000", "hex")), "png");
@@ -62,6 +153,29 @@ test("cached manifest does not wait for a slow network refresh", async () => {
   ]);
   assert.equal(result, "ready");
   assert.equal(context.window.siteIconAssets.archived("https://example.com/icon.png"), "assets/site-icons/abcdef.png");
+});
+
+test("blocked sources are marked and fresh bundled entries beat cached ones", async () => {
+  const storage = new Map([["banana-icon-bytes-v1", JSON.stringify({
+    "https://example.com/icon.png": "assets/site-icons/aaaa1111.png",
+  })]]);
+  const context = {
+    window: {}, AbortSignal,
+    localStorage: { getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value) },
+    fetch: async () => ({ ok: true, json: async () => ({
+      "https://example.com/icon.png": "assets/site-icons/bbbb2222.png",
+      "https://a.favicon.im/example.com?larger=true": "",
+      "https://bad.test/icon.png": "javascript:alert(1)",
+    }) }),
+  };
+  vm.runInNewContext(await readFile(new URL("../icon-assets.js", import.meta.url), "utf8"), context);
+  await context.window.siteIconAssets.load();
+  await new Promise(resolve => setTimeout(resolve, 20));
+  assert.equal(context.window.siteIconAssets.archived("https://example.com/icon.png"), "assets/site-icons/bbbb2222.png");
+  assert.equal(context.window.siteIconAssets.blocked("https://a.favicon.im/example.com?larger=true"), true);
+  assert.equal(context.window.siteIconAssets.archived("https://a.favicon.im/example.com?larger=true"), "");
+  assert.equal(context.window.siteIconAssets.blocked("https://example.com/icon.png"), false);
+  assert.equal(context.window.siteIconAssets.blocked("https://bad.test/icon.png"), false);
 });
 
 test("cached navigation renders before GitHub resolves, unchanged data does not rebuild icons", async () => {

@@ -2,6 +2,7 @@
 window.siteIconAssets = (() => {
   const cacheName = "banana-icon-bytes-v1";
   const repositoryBase = "https://raw.githubusercontent.com/huoshiyinggong/banana-nav/main/";
+  const iconPathPattern = /^assets\/site-icons\/[a-f0-9]+\.(png|jpg|gif|webp|ico|svg)$/;
   let manifest = {};
   const bundledPaths = new Set();
   const pending = new Map();
@@ -11,16 +12,18 @@ window.siteIconAssets = (() => {
       manifest = JSON.parse(localStorage.getItem(cacheName) || "{}");
     } catch (_) { manifest = {}; }
     const hasCachedManifest = Object.keys(manifest).length > 0;
-    Object.values(manifest).forEach(path => bundledPaths.add(path));
+    Object.values(manifest).forEach(path => { if (path) bundledPaths.add(path); });
     async function refresh(url, merge) {
       try {
         const response = await fetch(url, { signal: AbortSignal.timeout(2500) });
         if (!response.ok) return;
         const entries = await response.json();
+        // "" is an intentional "no usable icon" mark, not a malformed path.
         const valid = Object.fromEntries(Object.entries(entries).filter(([, path]) =>
-          typeof path === "string" && /^assets\/site-icons\/[a-f0-9]+\.(png|jpg|gif|webp|ico)$/.test(path)));
-        if (merge) Object.values(valid).forEach(path => bundledPaths.add(path));
-        manifest = merge ? { ...valid, ...manifest } : valid;
+          path === "" || (typeof path === "string" && iconPathPattern.test(path))));
+        if (merge) Object.values(valid).forEach(path => { if (path) bundledPaths.add(path); });
+        // With merge (the bundled manifest), fresh entries win over cached ones.
+        manifest = merge ? { ...manifest, ...valid } : valid;
         localStorage.setItem(cacheName, JSON.stringify(manifest));
       } catch (_) { /* The last successful manifest remains usable offline. */ }
     }
@@ -38,6 +41,10 @@ window.siteIconAssets = (() => {
 
   function remote(source) {
     return manifest[source] ? repositoryBase + manifest[source] : "";
+  }
+
+  function blocked(source) {
+    return manifest[source] === "";
   }
 
   async function cached(source) {
@@ -67,5 +74,5 @@ window.siteIconAssets = (() => {
     pending.set(source, task);
   }
 
-  return { load, archived, remote, cached, remember };
+  return { load, archived, remote, blocked, cached, remember };
 })();
