@@ -1,24 +1,24 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-29T00:00:27.799Z",
-  "lastAttemptAt": "2026-12-29T00:00:27.799Z",
+  "fetchedAt": "2026-12-29T01:00:28.117Z",
+  "lastAttemptAt": "2026-12-29T01:00:28.117Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "11",
-      "feelsLike": "8",
+      "temp": "12",
+      "feelsLike": "10",
       "text": "多云",
       "icon": "101",
-      "obsTime": "2026-12-29T07:48+08:00",
+      "obsTime": "2026-12-29T08:48+08:00",
       "windDir": "东北风",
       "windScale": "2",
       "windSpeed": "10",
-      "humidity": "50",
+      "humidity": "51",
       "precip": "0.0",
-      "pressure": "1015",
+      "pressure": "1016",
       "vis": "30",
       "cloud": "10",
       "dew": "3"
@@ -37,7 +37,7 @@
         "tempMax": "20",
         "sunrise": "07:03",
         "sunset": "17:48",
-        "humidity": "78",
+        "humidity": "81",
         "precip": "0.0",
         "pressure": "1009",
         "uvIndex": "4"
@@ -47,7 +47,7 @@
         "label": "周三",
         "text": "多云",
         "icon": "101",
-        "tempMin": "18",
+        "tempMin": "15",
         "tempMax": "21",
         "sunrise": "07:03",
         "sunset": "17:49",
@@ -65,9 +65,9 @@
         "tempMax": "24",
         "sunrise": "07:03",
         "sunset": "17:49",
-        "humidity": "63",
+        "humidity": "59",
         "precip": "0.5",
-        "pressure": "1010",
+        "pressure": "1011",
         "uvIndex": "2"
       },
       {
@@ -93,9 +93,9 @@
         "tempMax": "18",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "63",
+        "humidity": "62",
         "precip": "0.0",
-        "pressure": "1020",
+        "pressure": "1019",
         "uvIndex": "2"
       },
       {
@@ -109,21 +109,21 @@
         "sunset": "17:51",
         "humidity": "61",
         "precip": "0.0",
-        "pressure": "1015",
+        "pressure": "1014",
         "uvIndex": "1"
       },
       {
         "date": "2027-01-04",
         "label": "周一",
-        "text": "多云",
-        "icon": "101",
-        "tempMin": "10",
-        "tempMax": "19",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "11",
+        "tempMax": "17",
         "sunrise": "07:04",
         "sunset": "17:52",
-        "humidity": "85",
+        "humidity": "83",
         "precip": "0.0",
-        "pressure": "1009",
+        "pressure": "1010",
         "uvIndex": "2"
       }
     ],
@@ -133,7 +133,7 @@
         "label": "明天",
         "text": "多云",
         "icon": "101",
-        "tempMin": "18",
+        "tempMin": "15",
         "tempMax": "21",
         "sunrise": "07:03",
         "sunset": "17:49",
@@ -151,9 +151,9 @@
         "tempMax": "24",
         "sunrise": "07:03",
         "sunset": "17:49",
-        "humidity": "63",
+        "humidity": "59",
         "precip": "0.5",
-        "pressure": "1010",
+        "pressure": "1011",
         "uvIndex": "2"
       },
       {
@@ -179,9 +179,9 @@
         "tempMax": "18",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "63",
+        "humidity": "62",
         "precip": "0.0",
-        "pressure": "1020",
+        "pressure": "1019",
         "uvIndex": "2"
       },
       {
@@ -195,64 +195,58 @@
         "sunset": "17:51",
         "humidity": "61",
         "precip": "0.0",
-        "pressure": "1015",
+        "pressure": "1014",
         "uvIndex": "1"
       },
       {
         "date": "2027-01-04",
         "label": "周一",
-        "text": "多云",
-        "icon": "101",
-        "tempMin": "10",
-        "tempMax": "19",
+        "text": "小雨",
+        "icon": "305",
+        "tempMin": "11",
+        "tempMax": "17",
         "sunrise": "07:04",
         "sunset": "17:52",
-        "humidity": "85",
+        "humidity": "83",
         "precip": "0.0",
-        "pressure": "1009",
+        "pressure": "1010",
         "uvIndex": "2"
       }
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-29T09:00+08:00",
-        "temp": "15",
-        "icon": "100",
-        "text": "晴"
-      },
-      {
         "fxTime": "2026-12-29T10:00+08:00",
-        "temp": "15",
+        "temp": "13",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T11:00+08:00",
-        "temp": "16",
+        "temp": "14",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T12:00+08:00",
-        "temp": "17",
+        "temp": "15",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T13:00+08:00",
-        "temp": "18",
+        "temp": "16",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T14:00+08:00",
-        "temp": "19",
+        "temp": "17",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T15:00+08:00",
-        "temp": "20",
+        "temp": "18",
         "icon": "100",
         "text": "晴"
       },
@@ -264,102 +258,108 @@
       },
       {
         "fxTime": "2026-12-29T17:00+08:00",
-        "temp": "20",
+        "temp": "19",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T18:00+08:00",
-        "temp": "19",
+        "temp": "18",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T19:00+08:00",
-        "temp": "18",
+        "temp": "17",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T20:00+08:00",
-        "temp": "18",
+        "temp": "17",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T21:00+08:00",
-        "temp": "17",
+        "temp": "16",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T22:00+08:00",
-        "temp": "17",
+        "temp": "16",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-29T23:00+08:00",
-        "temp": "17",
+        "temp": "15",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T00:00+08:00",
-        "temp": "17",
+        "temp": "15",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T01:00+08:00",
-        "temp": "17",
+        "temp": "14",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T02:00+08:00",
-        "temp": "17",
+        "temp": "14",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T03:00+08:00",
-        "temp": "16",
+        "temp": "14",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T04:00+08:00",
-        "temp": "16",
+        "temp": "14",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T05:00+08:00",
-        "temp": "16",
+        "temp": "14",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T06:00+08:00",
-        "temp": "16",
+        "temp": "15",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T07:00+08:00",
-        "temp": "17",
+        "temp": "15",
         "icon": "150",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T08:00+08:00",
-        "temp": "18",
+        "temp": "16",
         "icon": "100",
         "text": "晴"
+      },
+      {
+        "fxTime": "2026-12-30T09:00+08:00",
+        "temp": "18",
+        "icon": "101",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-12-29T07:56+08:00",
+    "updateTime": "2026-12-29T09:00+08:00",
     "refer": {
       "sources": [
         "QWeather"
