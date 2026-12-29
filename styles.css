@@ -3222,6 +3222,8 @@ body[data-theme="dark"] .search-submit:hover {
   opacity: 0.72;
 }
 
+/* Icons fill the tile edge-to-edge on a transparent container (no white
+   backplate), matching launcher-style rounded app icons. */
 .icon-box {
   display: grid;
   width: 60px;
@@ -3229,8 +3231,8 @@ body[data-theme="dark"] .search-submit:hover {
   flex: 0 0 auto;
   place-items: center;
   overflow: hidden;
-  border-radius: 16px;
-  background: #ffffff;
+  border-radius: 15px;
+  background: transparent;
   box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
   transition:
     box-shadow 180ms ease,
@@ -3242,7 +3244,6 @@ body[data-theme="dark"] .search-submit:hover {
 }
 
 body[data-theme="dark"] .icon-box {
-  background: #252a34;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.24);
 }
 
@@ -3250,12 +3251,10 @@ body[data-theme="dark"] .site-card:hover .icon-box {
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.32);
 }
 
-/* Inset the image inside the 60px white tile so full-bleed app icons are not
-   clipped by the tile's rounded corners. */
 .icon-box img {
-  width: 54px;
-  height: 54px;
-  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
   object-fit: contain;
 }
 
