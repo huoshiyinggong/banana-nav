@@ -466,7 +466,6 @@ const iconSampleSize = 32;
 const iconTransparentAreaLimit = 0.12;
 const iconTransparentBorderLimit = 0.45;
 const iconMinAspectRatio = 0.85;
-let iconSampleCanvas = null;
 
 // Full-bleed app icons (opaque, square, transparent only at rounded corners)
 // fill the whole tile. Logos with a transparent background, a strong
@@ -487,10 +486,22 @@ function iconNeedsBackplateFromPixels(pixels, width, height) {
       }
     }
   }
-  return (
-    transparent / (width * height) > iconTransparentAreaLimit ||
-    borderTransparent / borderTotal > iconTransparentBorderLimit
-  );
+  const transparentArea = transparent / (width * height);
+  const transparentBorder = borderTransparent / borderTotal;
+  // A filled circular/rounded-square silhouette (transparent only around its
+  // outline, touching every edge midpoint) is a self-contained icon: let it
+  // fill the tile instead of trapping it in a white frame.
+  const centreX = Math.floor(width / 2);
+  const centreY = Math.floor(height / 2);
+  const alphaAt = (x, y) => pixels[(Math.min(height - 1, Math.max(0, y)) * width +
+    Math.min(width - 1, Math.max(0, x))) * 4 + 3];
+  const silhouetteOpaque =
+    Math.max(alphaAt(centreX, 0), alphaAt(centreX, 1), alphaAt(centreX - 1, 0), alphaAt(centreX + 1, 0)) >= 96 &&
+    Math.max(alphaAt(centreX, height - 1), alphaAt(centreX, height - 2), alphaAt(centreX - 1, height - 1), alphaAt(centreX + 1, height - 1)) >= 96 &&
+    Math.max(alphaAt(0, centreY), alphaAt(1, centreY), alphaAt(0, centreY - 1), alphaAt(0, centreY + 1)) >= 96 &&
+    Math.max(alphaAt(width - 1, centreY), alphaAt(width - 2, centreY), alphaAt(width - 1, centreY - 1), alphaAt(width - 1, centreY + 1)) >= 96;
+  if (silhouetteOpaque && transparentArea <= 0.3) return false;
+  return transparentArea > iconTransparentAreaLimit || transparentBorder > iconTransparentBorderLimit;
 }
 
 function siteIconNeedsBackplate(image) {
@@ -499,14 +510,13 @@ function siteIconNeedsBackplate(image) {
   if (!width || !height) return true;
   if (Math.min(width, height) / Math.max(width, height) < iconMinAspectRatio) return true;
   try {
-    if (!iconSampleCanvas) {
-      iconSampleCanvas = document.createElement("canvas");
-      iconSampleCanvas.width = iconSampleSize;
-      iconSampleCanvas.height = iconSampleSize;
-    }
-    const context = iconSampleCanvas.getContext("2d", { willReadFrequently: true });
+    // A fresh canvas per image: drawing one cross-origin image taints a canvas
+    // permanently, which previously turned every later icon into a white tile.
+    const canvas = document.createElement("canvas");
+    canvas.width = iconSampleSize;
+    canvas.height = iconSampleSize;
+    const context = canvas.getContext("2d", { willReadFrequently: true });
     if (!context) return true;
-    context.clearRect(0, 0, iconSampleSize, iconSampleSize);
     context.drawImage(image, 0, 0, iconSampleSize, iconSampleSize);
     const { data } = context.getImageData(0, 0, iconSampleSize, iconSampleSize);
     return iconNeedsBackplateFromPixels(data, iconSampleSize, iconSampleSize);

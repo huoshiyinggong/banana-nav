@@ -232,16 +232,22 @@ test("backplate detection keeps opaque square icons full-bleed and tiles transpa
       pixels((x, y) => ((x < 3 || x > 28) && (y < 3 || y > 28) ? 0 : 255)), size, size),
     false,
   );
-  // Circular logo on transparent background: transparent border and ~21% area.
+  // Filled circular icon: transparent only at the corners, edges touched.
   assert.equal(
     context.iconNeedsBackplateFromPixels(
       pixels((x, y) => ((x - 15.5) ** 2 + (y - 15.5) ** 2 <= 15.5 ** 2 ? 255 : 0)), size, size),
-    true,
+    false,
   );
   // Padded logo: opaque centre with a transparent frame.
   assert.equal(
     context.iconNeedsBackplateFromPixels(
       pixels((x, y) => (x > 5 && x < 26 && y > 5 && y < 26 ? 255 : 0)), size, size),
+    true,
+  );
+  // Three floating shapes on transparency: no edge midpoint coverage.
+  assert.equal(
+    context.iconNeedsBackplateFromPixels(
+      pixels((x, y) => ((x - 9) ** 2 + (y - 11) ** 2 <= 49) || ((x - 19) ** 2 + (y - 15) ** 2 <= 49) || ((x - 13) ** 2 + (y - 24) ** 2 <= 49) ? 255 : 0), size, size),
     true,
   );
   assert.equal(context.iconNeedsBackplateFromPixels(new Uint8ClampedArray(0), size, size), true);
