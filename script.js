@@ -462,9 +462,65 @@ function createMonogramIcon(name, url) {
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
+const iconSampleSize = 32;
+const iconTransparentAreaLimit = 0.12;
+const iconTransparentBorderLimit = 0.45;
+const iconMinAspectRatio = 0.85;
+let iconSampleCanvas = null;
+
+// Full-bleed app icons (opaque, square, transparent only at rounded corners)
+// fill the whole tile. Logos with a transparent background, a strong
+// transparent border or a non-square ratio need a white tile + padding so
+// they are never clipped and never float directly on the wallpaper.
+function iconNeedsBackplateFromPixels(pixels, width, height) {
+  if (!width || !height || !pixels || pixels.length < width * height * 4) return true;
+  let transparent = 0;
+  let borderTotal = 0;
+  let borderTransparent = 0;
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const clear = pixels[(y * width + x) * 4 + 3] < 128;
+      if (clear) transparent += 1;
+      if (x === 0 || y === 0 || x === width - 1 || y === height - 1) {
+        borderTotal += 1;
+        if (clear) borderTransparent += 1;
+      }
+    }
+  }
+  return (
+    transparent / (width * height) > iconTransparentAreaLimit ||
+    borderTransparent / borderTotal > iconTransparentBorderLimit
+  );
+}
+
+function siteIconNeedsBackplate(image) {
+  const width = image.naturalWidth || 0;
+  const height = image.naturalHeight || 0;
+  if (!width || !height) return true;
+  if (Math.min(width, height) / Math.max(width, height) < iconMinAspectRatio) return true;
+  try {
+    if (!iconSampleCanvas) {
+      iconSampleCanvas = document.createElement("canvas");
+      iconSampleCanvas.width = iconSampleSize;
+      iconSampleCanvas.height = iconSampleSize;
+    }
+    const context = iconSampleCanvas.getContext("2d", { willReadFrequently: true });
+    if (!context) return true;
+    context.clearRect(0, 0, iconSampleSize, iconSampleSize);
+    context.drawImage(image, 0, 0, iconSampleSize, iconSampleSize);
+    const { data } = context.getImageData(0, 0, iconSampleSize, iconSampleSize);
+    return iconNeedsBackplateFromPixels(data, iconSampleSize, iconSampleSize);
+  } catch (_) {
+    // Cross-origin icons cannot be sampled (tainted canvas); keep a backplate
+    // so transparent logos stay visible and complete while alpha is unknown.
+    return true;
+  }
+}
+
 function updateIconBackplate(image) {
   const iconBox = image.closest(".icon-box");
-  iconBox?.classList.remove("needs-backplate");
+  if (!iconBox) return;
+  iconBox.classList.toggle("needs-backplate", siteIconNeedsBackplate(image));
 }
 
 function rememberLoadedSiteIcon(image) {
@@ -507,6 +563,7 @@ function resolveSiteIconForImage(image) {
   image.dataset.iconResolved = "true";
   image.dataset.iconNeedsResolution = "false";
   image.src = createMonogramIcon(name, url);
+  image.closest(".icon-box")?.classList.remove("needs-backplate");
 }
 
 function validateSiteIcon(image) {

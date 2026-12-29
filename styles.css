@@ -3258,6 +3258,20 @@ body[data-theme="dark"] .site-card:hover .icon-box {
   object-fit: contain;
 }
 
+/* Logos with a transparent background or non-square artwork sit on a white
+   tile with breathing room so they stay complete and legible instead of
+   floating on the wallpaper. Opaque square icons keep filling the tile. */
+.icon-box.needs-backplate {
+  background: #ffffff;
+}
+
+.icon-box.needs-backplate img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
 .icon-box svg {
   width: 60px;
   height: 60px;

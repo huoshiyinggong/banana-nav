@@ -205,3 +205,44 @@ test("cached navigation renders before GitHub resolves, unchanged data does not 
   await ready;
   assert.equal(renders, 1, "unchanged synchronization must preserve loaded images");
 });
+
+test("backplate detection keeps opaque square icons full-bleed and tiles transparent logos", async () => {
+  const source = await readFile(new URL("../script.js", import.meta.url), "utf8");
+  const start = source.indexOf("const iconSampleSize = 32;");
+  const end = source.indexOf("function siteIconNeedsBackplate(image) {", start);
+  assert.ok(start > -1 && end > start);
+  const context = {};
+  vm.runInNewContext(source.slice(start, end), context);
+  const size = 32;
+  const pixels = (paint) => {
+    const data = new Uint8ClampedArray(size * size * 4);
+    for (let y = 0; y < size; y += 1) {
+      for (let x = 0; x < size; x += 1) {
+        const alpha = paint(x, y);
+        data[(y * size + x) * 4 + 3] = alpha;
+      }
+    }
+    return data;
+  };
+  // Opaque app icon: fills the tile edge to edge.
+  assert.equal(context.iconNeedsBackplateFromPixels(pixels(() => 255), size, size), false);
+  // Rounded-square icon: transparent only at the four corners (~4%).
+  assert.equal(
+    context.iconNeedsBackplateFromPixels(
+      pixels((x, y) => ((x < 3 || x > 28) && (y < 3 || y > 28) ? 0 : 255)), size, size),
+    false,
+  );
+  // Circular logo on transparent background: transparent border and ~21% area.
+  assert.equal(
+    context.iconNeedsBackplateFromPixels(
+      pixels((x, y) => ((x - 15.5) ** 2 + (y - 15.5) ** 2 <= 15.5 ** 2 ? 255 : 0)), size, size),
+    true,
+  );
+  // Padded logo: opaque centre with a transparent frame.
+  assert.equal(
+    context.iconNeedsBackplateFromPixels(
+      pixels((x, y) => (x > 5 && x < 26 && y > 5 && y < 26 ? 255 : 0)), size, size),
+    true,
+  );
+  assert.equal(context.iconNeedsBackplateFromPixels(new Uint8ClampedArray(0), size, size), true);
+});
