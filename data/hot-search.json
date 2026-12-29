@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-29T03:30:24.576Z",
-  "lastAttemptAt": "2026-12-29T03:30:24.576Z",
+  "fetchedAt": "2026-12-29T04:00:32.030Z",
+  "lastAttemptAt": "2026-12-29T04:00:32.030Z",
   "data": [
     {
-      "title": "2027年元旦将冷冷冷冷开场",
-      "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%83%E6%97%A6%E5%B0%86%E5%86%B7%E5%86%B7%E5%86%B7%E5%86%B7%E5%BC%80%E5%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809070"
+      "title": "普京向芬兰总统致歉",
+      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%90%91%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%E8%87%B4%E6%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808812"
     },
     {
       "title": "人民日报评李乃文批一些演员不如AI",
       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E6%9D%8E%E4%B9%83%E6%96%87%E6%89%B9%E4%B8%80%E4%BA%9B%E6%BC%94%E5%91%98%E4%B8%8D%E5%A6%82AI&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712502"
+      "metric": "7714036"
     },
     {
       "title": "一组数据感知中国经济发展活力",
       "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619554"
+      "metric": "7615813"
     },
     {
       "title": "古巴国家主席身着军装走上街头抗议",
       "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%BA%AB%E7%9D%80%E5%86%9B%E8%A3%85%E8%B5%B0%E4%B8%8A%E8%A1%97%E5%A4%B4%E6%8A%97%E8%AE%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523465"
+      "metric": "7523852"
     },
     {
       "title": "特朗普这条短信令美国反华分子破防",
       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%99%E6%9D%A1%E7%9F%AD%E4%BF%A1%E4%BB%A4%E7%BE%8E%E5%9B%BD%E5%8F%8D%E5%8D%8E%E5%88%86%E5%AD%90%E7%A0%B4%E9%98%B2&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424744"
+      "metric": "7429119"
     },
     {
       "title": "演员袁某某偷税致新剧无法上映",
       "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E8%A2%81%E6%9F%90%E6%9F%90%E5%81%B7%E7%A8%8E%E8%87%B4%E6%96%B0%E5%89%A7%E6%97%A0%E6%B3%95%E4%B8%8A%E6%98%A0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328593"
+      "metric": "7330343"
     },
     {
       "title": "又有人押中了美军空袭古巴",
       "url": "https://www.baidu.com/s?wd=%E5%8F%88%E6%9C%89%E4%BA%BA%E6%8A%BC%E4%B8%AD%E4%BA%86%E7%BE%8E%E5%86%9B%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237631"
+      "metric": "7238748"
     },
     {
-      "title": "普京向芬兰总统致歉",
-      "url": "https://www.baidu.com/s?wd=%E6%99%AE%E4%BA%AC%E5%90%91%E8%8A%AC%E5%85%B0%E6%80%BB%E7%BB%9F%E8%87%B4%E6%AD%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7139772"
+      "title": "大额存单为何升温",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%95%E4%B8%BA%E4%BD%95%E5%8D%87%E6%B8%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7139423"
     },
     {
       "title": "严重或引发胃癌 这些习惯赶快改",
       "url": "https://www.baidu.com/s?wd=%E4%B8%A5%E9%87%8D%E6%88%96%E5%BC%95%E5%8F%91%E8%83%83%E7%99%8C+%E8%BF%99%E4%BA%9B%E4%B9%A0%E6%83%AF%E8%B5%B6%E5%BF%AB%E6%94%B9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043768"
+      "metric": "7044004"
     },
     {
       "title": "现代版西游记师徒职场取经路",
       "url": "https://www.baidu.com/s?wd=%E7%8E%B0%E4%BB%A3%E7%89%88%E8%A5%BF%E6%B8%B8%E8%AE%B0%E5%B8%88%E5%BE%92%E8%81%8C%E5%9C%BA%E5%8F%96%E7%BB%8F%E8%B7%AF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6953622"
+      "metric": "6947736"
     }
   ]
 }
