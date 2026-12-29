@@ -1,25 +1,25 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-29T09:00:33.603Z",
-  "lastAttemptAt": "2026-12-29T09:00:33.603Z",
+  "fetchedAt": "2026-12-29T10:00:30.855Z",
+  "lastAttemptAt": "2026-12-29T10:00:30.855Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
     "locationName": "广东省 · 龙华",
     "current": {
-      "temp": "19",
-      "feelsLike": "18",
-      "text": "阴",
-      "icon": "104",
-      "obsTime": "2026-12-29T16:48+08:00",
-      "windDir": "西风",
+      "temp": "18",
+      "feelsLike": "17",
+      "text": "多云",
+      "icon": "151",
+      "obsTime": "2026-12-29T17:48+08:00",
+      "windDir": "西北风",
       "windScale": "2",
       "windSpeed": "6",
-      "humidity": "52",
+      "humidity": "54",
       "precip": "0.0",
       "pressure": "1012",
-      "vis": "23",
+      "vis": "22",
       "cloud": "10",
       "dew": "8"
     },
@@ -96,7 +96,7 @@
         "humidity": "63",
         "precip": "0.0",
         "pressure": "1019",
-        "uvIndex": "2"
+        "uvIndex": "4"
       },
       {
         "date": "2027-01-03",
@@ -110,7 +110,7 @@
         "humidity": "65",
         "precip": "0.0",
         "pressure": "1015",
-        "uvIndex": "1"
+        "uvIndex": "2"
       },
       {
         "date": "2027-01-04",
@@ -124,7 +124,7 @@
         "humidity": "71",
         "precip": "0.0",
         "pressure": "1012",
-        "uvIndex": "2"
+        "uvIndex": "3"
       }
     ],
     "forecast": [
@@ -182,7 +182,7 @@
         "humidity": "63",
         "precip": "0.0",
         "pressure": "1019",
-        "uvIndex": "2"
+        "uvIndex": "4"
       },
       {
         "date": "2027-01-03",
@@ -196,7 +196,7 @@
         "humidity": "65",
         "precip": "0.0",
         "pressure": "1015",
-        "uvIndex": "1"
+        "uvIndex": "2"
       },
       {
         "date": "2027-01-04",
@@ -210,16 +210,10 @@
         "humidity": "71",
         "precip": "0.0",
         "pressure": "1012",
-        "uvIndex": "2"
+        "uvIndex": "3"
       }
     ],
     "hourly": [
-      {
-        "fxTime": "2026-12-29T18:00+08:00",
-        "temp": "18",
-        "icon": "150",
-        "text": "晴"
-      },
       {
         "fxTime": "2026-12-29T19:00+08:00",
         "temp": "17",
@@ -234,79 +228,79 @@
       },
       {
         "fxTime": "2026-12-29T21:00+08:00",
-        "temp": "16",
-        "icon": "150",
-        "text": "晴"
+        "temp": "17",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-29T22:00+08:00",
         "temp": "16",
-        "icon": "150",
-        "text": "晴"
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-29T23:00+08:00",
         "temp": "15",
-        "icon": "150",
-        "text": "晴"
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T00:00+08:00",
         "temp": "15",
-        "icon": "150",
-        "text": "晴"
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T01:00+08:00",
-        "temp": "14",
-        "icon": "150",
-        "text": "晴"
+        "temp": "15",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T02:00+08:00",
-        "temp": "14",
-        "icon": "150",
-        "text": "晴"
+        "temp": "15",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T03:00+08:00",
-        "temp": "14",
-        "icon": "150",
-        "text": "晴"
+        "temp": "15",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T04:00+08:00",
-        "temp": "14",
-        "icon": "150",
-        "text": "晴"
+        "temp": "15",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T05:00+08:00",
-        "temp": "14",
-        "icon": "150",
-        "text": "晴"
+        "temp": "15",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T06:00+08:00",
-        "temp": "15",
-        "icon": "150",
-        "text": "晴"
+        "temp": "16",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T07:00+08:00",
-        "temp": "15",
-        "icon": "150",
-        "text": "晴"
+        "temp": "17",
+        "icon": "151",
+        "text": "多云"
       },
       {
         "fxTime": "2026-12-30T08:00+08:00",
-        "temp": "16",
+        "temp": "17",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-30T09:00+08:00",
-        "temp": "18",
+        "temp": "19",
         "icon": "101",
         "text": "多云"
       },
@@ -318,48 +312,54 @@
       },
       {
         "fxTime": "2026-12-30T11:00+08:00",
-        "temp": "21",
+        "temp": "22",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T12:00+08:00",
-        "temp": "21",
+        "temp": "22",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T13:00+08:00",
-        "temp": "21",
+        "temp": "23",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T14:00+08:00",
-        "temp": "21",
+        "temp": "24",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T15:00+08:00",
-        "temp": "21",
+        "temp": "23",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T16:00+08:00",
-        "temp": "21",
+        "temp": "23",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-30T17:00+08:00",
-        "temp": "21",
+        "temp": "23",
         "icon": "101",
+        "text": "多云"
+      },
+      {
+        "fxTime": "2026-12-30T18:00+08:00",
+        "temp": "21",
+        "icon": "151",
         "text": "多云"
       }
     ],
-    "updateTime": "2026-12-29T16:59+08:00",
+    "updateTime": "2026-12-29T18:00+08:00",
     "refer": {
       "sources": [
         "QWeather"
