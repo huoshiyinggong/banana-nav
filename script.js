@@ -535,19 +535,6 @@ function iconNeedsBackplateFromPixels(pixels, width, height) {
   }
   const transparentArea = transparent / (width * height);
   const transparentBorder = borderTransparent / borderTotal;
-  // A filled circular/rounded-square silhouette (transparent only around its
-  // outline, touching every edge midpoint) is a self-contained icon: let it
-  // fill the tile instead of trapping it in a white frame.
-  const centreX = Math.floor(width / 2);
-  const centreY = Math.floor(height / 2);
-  const alphaAt = (x, y) => pixels[(Math.min(height - 1, Math.max(0, y)) * width +
-    Math.min(width - 1, Math.max(0, x))) * 4 + 3];
-  const silhouetteOpaque =
-    Math.max(alphaAt(centreX, 0), alphaAt(centreX, 1), alphaAt(centreX - 1, 0), alphaAt(centreX + 1, 0)) >= 96 &&
-    Math.max(alphaAt(centreX, height - 1), alphaAt(centreX, height - 2), alphaAt(centreX - 1, height - 1), alphaAt(centreX + 1, height - 1)) >= 96 &&
-    Math.max(alphaAt(0, centreY), alphaAt(1, centreY), alphaAt(0, centreY - 1), alphaAt(0, centreY + 1)) >= 96 &&
-    Math.max(alphaAt(width - 1, centreY), alphaAt(width - 2, centreY), alphaAt(width - 1, centreY - 1), alphaAt(width - 1, centreY + 1)) >= 96;
-  if (silhouetteOpaque && transparentArea <= 0.3) return false;
   return transparentArea > iconTransparentAreaLimit || transparentBorder > iconTransparentBorderLimit;
 }
 

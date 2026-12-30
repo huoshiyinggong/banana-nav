@@ -258,11 +258,12 @@ test("backplate detection keeps opaque square icons full-bleed and tiles transpa
       pixels((x, y) => ((x < 3 || x > 28) && (y < 3 || y > 28) ? 0 : 255)), size, size),
     false,
   );
-  // Filled circular icon: transparent only at the corners, edges touched.
+  // Filled circular icon (~21% transparent corners): must sit on a white tile
+  // so it matches the rounded-square icons instead of floating as a circle.
   assert.equal(
     context.iconNeedsBackplateFromPixels(
       pixels((x, y) => ((x - 15.5) ** 2 + (y - 15.5) ** 2 <= 15.5 ** 2 ? 255 : 0)), size, size),
-    false,
+    true,
   );
   // Padded logo: opaque centre with a transparent frame.
   assert.equal(
