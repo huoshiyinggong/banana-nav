@@ -162,12 +162,6 @@
         "url": "https://aihot.news/",
         "description": "",
         "icon": "https://a.favicon.im/aihot.news?larger=true"
-      },
-      {
-        "name": "nuxt ui组件库",
-        "url": "https://github.com/nuxt/ui",
-        "description": "",
-        "icon": "https://github.com/images/android-chrome-512x512.png"
       }
     ],
     "title": "主页"
@@ -518,6 +512,12 @@
         "icon": "https://a.favicon.im/miankoutupian.com?larger=true",
         "name": "免抠图片网|免抠素材|透明背景图片|免费图片素材|png图片|透明背景素材|设计素材",
         "url": "https://miankoutupian.com/"
+      },
+      {
+        "name": "nuxt ui组件库",
+        "url": "https://github.com/nuxt/ui",
+        "description": "",
+        "icon": "https://github.com/images/android-chrome-512x512.png"
       }
     ],
     "title": "素材"
