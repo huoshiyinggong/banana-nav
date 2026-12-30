@@ -47,6 +47,26 @@ window.siteIconAssets = (() => {
     return manifest[source] === "";
   }
 
+  function originKey(siteUrl) {
+    try {
+      const url = new URL(siteUrl);
+      return /^https?:$/.test(url.protocol) ? `origin:${url.origin}` : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  // Archive entries keyed by site origin cover sites with no persisted icon
+  // URL (or whose stored favicon source is unusable).
+  function origin(siteUrl) {
+    const path = manifest[originKey(siteUrl)];
+    return path ? (bundledPaths.has(path) ? path : repositoryBase + path) : "";
+  }
+
+  function originBlocked(siteUrl) {
+    return manifest[originKey(siteUrl)] === "";
+  }
+
   async function cached(source) {
     if (!window.caches || !source || source.startsWith("data:")) return "";
     try {
@@ -74,5 +94,5 @@ window.siteIconAssets = (() => {
     pending.set(source, task);
   }
 
-  return { load, archived, remote, blocked, cached, remember };
+  return { load, archived, remote, blocked, origin, originBlocked, cached, remember };
 })();

@@ -13,6 +13,18 @@ const userAgent = "banana-nav-icon-archiver/1.0";
 
 export const iconPathPattern = /^assets\/site-icons\/[a-f0-9]+\.(png|jpg|gif|webp|ico|svg)$/;
 
+// Sites whose icon field is empty or whose persisted source is unusable get a
+// second archive keyed by site origin. This lets image-less entries still ship
+// a local high-resolution icon discovered from their own homepage HTML.
+export function originKey(siteUrl) {
+  try {
+    const url = new URL(siteUrl);
+    return /^https?:$/.test(url.protocol) ? `origin:${url.origin}` : "";
+  } catch (_) {
+    return "";
+  }
+}
+
 export function imageExtension(bytes) {
   const hex = bytes.subarray(0, 12).toString("hex");
   if (hex.startsWith("89504e470d0a1a0a")) return "png";
@@ -309,32 +321,51 @@ export async function cacheIcons(input = "sites.json") {
     if (/^https?:\/\//.test(site.url || "")) list.push(site);
     sourceSites.set(source, list);
   }
-  const sources = [...sourceSites.keys()];
+  const originSites = new Map();
+  const addOriginSite = (site) => {
+    const key = originKey(site.url || "");
+    if (key && !originSites.has(key)) originSites.set(key, site);
+  };
+  for (const site of sites) {
+    const source = String(site.icon || "").trim();
+    if (source.startsWith("data:")) continue; // inline uploads stay untouched
+    if (!/^https?:\/\//.test(source)) {
+      addOriginSite(site);
+      continue;
+    }
+    // Sources previously marked unusable (tiny favicon or placeholder) still
+    // deserve one attempt keyed by the site itself, in case the homepage
+    // declares a better manifest / apple-touch-icon than the stored URL.
+    if (previous[source] === "" && /^https?:\/\//.test(site.url || "")) addOriginSite(site);
+  }
+  const items = [
+    ...[...sourceSites].map(([key, list]) => ({ key, site: list[0], persistedIcon: key, kind: "source" })),
+    ...[...originSites].map(([key, site]) => ({ key, site, persistedIcon: "", kind: "origin" })),
+  ];
   const manifest = {};
   let downloaded = 0;
   let reused = 0;
   let unavailable = 0;
   await mkdir("assets/site-icons", { recursive: true });
   await mkdir("data", { recursive: true });
-  const queue = [...sources];
+  const queue = [...items];
   await Promise.all(Array.from({ length: 6 }, async () => {
     while (queue.length) {
-      const source = queue.shift();
-      const saved = previous[source];
+      const item = queue.shift();
+      const saved = previous[item.key];
       if (iconPathPattern.test(saved || "")) {
         try {
           const bytes = await readFile(saved);
           if (iconAcceptable(bytes, imageExtension(bytes))) {
-            manifest[source] = saved;
+            manifest[item.key] = saved;
             reused++;
             continue;
           }
         } catch (_) { /* Rebuild missing or unusable archive files. */ }
       }
       try {
-        const site = sourceSites.get(source)[0];
-        if (!site) throw new Error("没有可用站点地址");
-        const candidates = await discoverSiteCandidates(site, source);
+        if (!item.site) throw new Error("没有可用站点地址");
+        const candidates = await discoverSiteCandidates(item.site, item.persistedIcon);
         let image = null;
         for (const candidate of candidates) {
           try { image = await downloadImage(candidate); break; }
@@ -345,12 +376,12 @@ export async function cacheIcons(input = "sites.json") {
         const hash = createHash("sha256").update(bytes).digest("hex");
         const path = `assets/site-icons/${hash}.${extension}`;
         await writeFile(path, bytes);
-        manifest[source] = path;
+        manifest[item.key] = path;
         downloaded++;
       } catch (_) {
         // Empty string marks a source with no usable icon, so the client skips
         // its remote/placeholder fallback instead of retrying it on every visit.
-        manifest[source] = "";
+        manifest[item.key] = "";
         unavailable++;
       }
     }
@@ -359,7 +390,7 @@ export async function cacheIcons(input = "sites.json") {
   await writeFile("data/icon-assets.json", JSON.stringify(ordered, null, 2) + "\n");
   const removed = await removeOrphanedIcons(ordered);
   const archived = Object.values(ordered).filter(Boolean).length;
-  console.log(`Icons: ${sources.length} sources, ${archived} archived (${reused} reused, ${downloaded} downloaded), ${unavailable} unavailable, ${removed} orphan files removed`);
+  console.log(`Icons: ${sourceSites.size} sources + ${originSites.size} origin keys, ${archived} archived (${reused} reused, ${downloaded} downloaded), ${unavailable} unavailable, ${removed} orphan files removed`);
   return ordered;
 }
 

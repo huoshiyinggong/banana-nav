@@ -11,6 +11,7 @@ import {
   manifestIconCandidates,
   buildIconCandidates,
   publicAddress,
+  originKey,
 } from "../scripts/cache-icons.mjs";
 
 function pngHeader(width, height) {
@@ -93,6 +94,31 @@ test("icon candidate order puts official high-res assets before providers", () =
   assert.ok(candidates.indexOf("https://www.example.com/favicon.ico") <
     candidates.indexOf("https://a.favicon.im/example.com?larger=true"));
   assert.equal(candidates.at(-1), "https://a.favicon.im/example.com?larger=true");
+});
+
+test("archive creates origin keys for sites without a usable icon source", () => {
+  assert.equal(originKey("https://muuuuu.org/"), "origin:https://muuuuu.org");
+  assert.equal(originKey("http://example.com:8080/path"), "origin:http://example.com:8080");
+  assert.equal(originKey("data:image/png;base64,AAAA"), "");
+  assert.equal(originKey("not a url"), "");
+});
+
+test("manifest resolves origin archives and reports blocked origins", async () => {
+  const storage = new Map();
+  const context = {
+    window: {}, AbortSignal, URL,
+    localStorage: { getItem: key => storage.get(key), setItem: (key, value) => storage.set(key, value) },
+    fetch: async () => ({ ok: true, json: async () => ({
+      "origin:https://muuuuu.org": "assets/site-icons/cccc3333.png",
+      "origin:https://tiny.example": "",
+    }) }),
+  };
+  vm.runInNewContext(await readFile(new URL("../icon-assets.js", import.meta.url), "utf8"), context);
+  await context.window.siteIconAssets.load();
+  assert.equal(context.window.siteIconAssets.origin("https://muuuuu.org/some/page"), "assets/site-icons/cccc3333.png");
+  assert.equal(context.window.siteIconAssets.origin("https://other.example/"), "");
+  assert.equal(context.window.siteIconAssets.originBlocked("https://tiny.example/"), true);
+  assert.equal(context.window.siteIconAssets.originBlocked("https://muuuuu.org/"), false);
 });
 
 test("archive accepts image signatures, not HTML error pages", () => {

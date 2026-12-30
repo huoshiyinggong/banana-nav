@@ -128,6 +128,10 @@ const siteIconLoadTimers = new WeakMap();
 // Session-only negative cache: a candidate that already failed (404, too
 // small, timeout) is not requested again when the grid re-renders.
 const failedSiteIcons = new Set();
+const iconFailureStorageKey = "banana-nav-icon-failures-v1";
+const iconFailureTtl = 24 * 60 * 60 * 1000;
+const iconProbeTimeout = 1800;
+const iconProbeConcurrency = 3;
 const calendarHolidayCache = new Map();
 const calendarView = {
   year: new Date().getFullYear(),
@@ -369,10 +373,46 @@ function absoluteIconUrl(value) {
   }
 }
 
+function loadIconFailures() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(iconFailureStorageKey) || "{}");
+    const now = Date.now();
+    return Object.fromEntries(
+      Object.entries(stored || {}).filter(([, expires]) => Number(expires) > now),
+    );
+  } catch (_) {
+    return {};
+  }
+}
+
+let persistedIconFailures = loadIconFailures();
+
+function saveIconFailures() {
+  try {
+    localStorage.setItem(iconFailureStorageKey, JSON.stringify(persistedIconFailures));
+  } catch (_) { /* Storage full or blocked: the session cache still applies. */ }
+}
+
+function isKnownFailedIcon(candidate) {
+  const url = absoluteIconUrl(candidate);
+  return (persistedIconFailures[url] || 0) > Date.now() || failedSiteIcons.has(url);
+}
+
+function noteFailedIconCandidate(candidate) {
+  if (!candidate || candidate.startsWith("data:") || candidate.startsWith("blob:")) return;
+  const url = absoluteIconUrl(candidate);
+  failedSiteIcons.add(url);
+  // Same-origin archived files belong to us; never blacklist them for a day
+  // because of one transient network blip.
+  if (window.location?.origin && url.startsWith(window.location.origin)) return;
+  persistedIconFailures[url] = Date.now() + iconFailureTtl;
+  saveIconFailures();
+}
+
 function filterUsableIconCandidates(candidates) {
   return candidates.filter((candidate) => {
     if (!candidate || candidate === fallbackIcon || candidate.startsWith("data:")) return true;
-    if (failedSiteIcons.has(absoluteIconUrl(candidate))) return false;
+    if (isKnownFailedIcon(candidate)) return false;
     return !window.siteIconAssets?.blocked?.(candidate);
   });
 }
@@ -385,26 +425,46 @@ function getSiteIconCandidates(site) {
   const persistedIcon = getPersistedSiteIcon(site);
   const cacheKey = getResolvedIconCacheKey(site?.url || "");
   const cachedIcon = cacheKey ? resolvedIconCache[cacheKey] : null;
+  const originIcon = window.siteIconAssets.origin?.(site?.url || "") || "";
+  const originBlocked = Boolean(window.siteIconAssets.originBlocked?.(site?.url || ""));
+  const directCandidates = (blocked) =>
+    blocked ? [] : getFaviconCandidates(site?.url || "", { includeServices: false });
   if (persistedIcon) {
     if (persistedIcon.startsWith("data:")) {
       return uniqueIconCandidates([persistedIcon, fallbackIcon]);
     }
     const blockedIcon = window.siteIconAssets.blocked(persistedIcon);
-    const resolvedIcon = !blockedIcon && cachedIcon &&
+    const resolvedIcon = cachedIcon &&
       (cachedIcon.savedIcon ?? cachedIcon.sourceUrl) === persistedIcon
       ? cachedIcon.dataUrl : "";
+    // Nothing archived and nothing on the origin archive: show the monogram
+    // right away instead of walking a long external fallback chain.
+    if (blockedIcon && originBlocked) {
+      return filterUsableIconCandidates(uniqueIconCandidates([
+        resolvedIcon,
+        fallbackIcon,
+      ]));
+    }
     return filterUsableIconCandidates(uniqueIconCandidates([
       window.siteIconAssets.archived(persistedIcon),
+      originIcon,
       resolvedIcon,
       blockedIcon ? "" : window.siteIconAssets.remote(persistedIcon),
       blockedIcon ? "" : persistedIcon,
-      ...getFaviconCandidates(site?.url || ""),
+      ...directCandidates(blockedIcon && originBlocked),
+      fallbackIcon,
+    ]));
+  }
+  if (originBlocked) {
+    return filterUsableIconCandidates(uniqueIconCandidates([
+      cachedIcon ? cachedIcon.dataUrl : "",
       fallbackIcon,
     ]));
   }
   return filterUsableIconCandidates(uniqueIconCandidates([
+    originIcon,
     cachedIcon ? cachedIcon.dataUrl : "",
-    ...getFaviconCandidates(site?.url || ""),
+    ...directCandidates(false),
     fallbackIcon,
   ]));
 }
@@ -634,10 +694,85 @@ async function hydrateSiteIcon(image) {
   scheduleSiteIconTimeout(image);
 }
 
+function isLocalIconSource(src) {
+  if (!src) return false;
+  if (src.startsWith("assets/site-icons/") || src.startsWith("data:")) return true;
+  try {
+    const url = new URL(src, document.baseURI || window.location?.href || "");
+    return url.origin === window.location?.origin && url.pathname.includes("/site-icons/");
+  } catch (_) {
+    return false;
+  }
+}
+
+function loadProbeCandidate(candidate) {
+  return new Promise((resolve) => {
+    if (!candidate || candidate === fallbackIcon || candidate.startsWith("data:") || isKnownFailedIcon(candidate)) {
+      resolve("");
+      return;
+    }
+    const loader = new Image();
+    let settled = false;
+    const finish = (value, failed) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      loader.onload = null;
+      loader.onerror = null;
+      if (failed) noteFailedIconCandidate(candidate);
+      resolve(value);
+    };
+    const timer = setTimeout(() => finish("", true), iconProbeTimeout);
+    loader.onload = () => {
+      const width = loader.naturalWidth || 0;
+      const height = loader.naturalHeight || 0;
+      const isSvg = /\.svg(?:$|[?#])/i.test(candidate);
+      const acceptable = isSvg ? width > 0 && height > 0 : Math.min(width, height) >= minimumRasterIconSize;
+      finish(acceptable ? candidate : "", !acceptable);
+    };
+    loader.onerror = () => finish("", true);
+    loader.referrerPolicy = "no-referrer";
+    loader.src = candidate;
+  });
+}
+
+async function probeSiteIcon(image) {
+  if (image.dataset.iconProbeState === "running" || image.dataset.iconProbeState === "done") return;
+  image.dataset.iconProbeState = "running";
+  let candidates = [];
+  try {
+    candidates = JSON.parse(image.dataset.iconCandidates || "[]");
+  } catch (_) {
+    candidates = [];
+  }
+  const queue = candidates.filter((candidate) => candidate && candidate !== fallbackIcon &&
+    !candidate.startsWith("data:") && !isKnownFailedIcon(candidate));
+  for (let index = 0; index < queue.length; index += iconProbeConcurrency) {
+    const batch = queue.slice(index, index + iconProbeConcurrency);
+    const results = await Promise.all(batch.map(loadProbeCandidate));
+    const winner = results.find(Boolean);
+    if (!image.isConnected) return;
+    if (winner) {
+      image.dataset.iconCandidates = "[]";
+      image.dataset.iconProbeState = "done";
+      image.src = winner;
+      scheduleSiteIconTimeout(image);
+      return;
+    }
+  }
+  image.dataset.iconProbeState = "done";
+}
+
 function hydrateVisibleSiteIcons() {
   document
     .querySelectorAll(".page-section.is-active .site-card .icon-box img[data-icon-src]")
-    .forEach(hydrateSiteIcon);
+    .forEach((image) => {
+      if (image.dataset.iconProbe === "true") {
+        probeSiteIcon(image);
+        return;
+      }
+      hydrateSiteIcon(image);
+    });
 }
 
 function loadNextIconCandidate(image) {
@@ -645,7 +780,7 @@ function loadNextIconCandidate(image) {
   siteIconLoadTimers.delete(image);
   const failedSrc = image.currentSrc || image.src || "";
   if (failedSrc && !failedSrc.startsWith("data:")) {
-    failedSiteIcons.add(absoluteIconUrl(failedSrc));
+    noteFailedIconCandidate(failedSrc);
   }
   let candidates = [];
   try {
@@ -2798,6 +2933,11 @@ function renderSiteCard(site, sectionIndex = -1, siteIndex = -1, options = {}) {
   const iconCandidates = getSiteIconCandidates(site);
   const [iconSrc, ...iconFallbacks] = iconCandidates;
   const preserveCurrentIcon = getPersistedSiteIcon(site).startsWith("data:");
+  const localPrimary = isLocalIconSource(iconSrc);
+  const monogram = createMonogramIcon(site.name, site.url);
+  const imageSource = localPrimary
+    ? `data-icon-src="${escapeHtml(iconSrc || fallbackIcon)}" data-icon-candidates="${escapeHtml(JSON.stringify(iconFallbacks))}"`
+    : `src="${escapeHtml(monogram)}" data-icon-src="" data-icon-probe="true" data-icon-candidates="${escapeHtml(JSON.stringify(iconCandidates.filter((candidate) => candidate && candidate !== fallbackIcon)))}"`;
   return `
     <a
       class="site-card"
@@ -2810,7 +2950,7 @@ function renderSiteCard(site, sectionIndex = -1, siteIndex = -1, options = {}) {
       title="${isStatic ? escapeHtml(site.name) : isAdminMode ? "拖拽排序，右键菜单" : escapeHtml(site.name)}"
     >
       <span class="icon-box">
-        <img alt="" loading="eager" decoding="async" fetchpriority="auto" referrerpolicy="no-referrer" data-icon-src="${escapeHtml(iconSrc || fallbackIcon)}" data-site-url="${escapeHtml(site.url || "")}" data-site-name="${escapeHtml(site.name || "")}" data-section-index="${sectionIndex}" data-site-index="${siteIndex}" data-preserve-icon="${preserveCurrentIcon}" data-icon-candidates="${escapeHtml(JSON.stringify(iconFallbacks))}" onload="validateSiteIcon(this)" onerror="loadNextIconCandidate(this)" />
+        <img alt="" loading="eager" decoding="async" fetchpriority="auto" referrerpolicy="no-referrer" ${imageSource} data-site-url="${escapeHtml(site.url || "")}" data-site-name="${escapeHtml(site.name || "")}" data-section-index="${sectionIndex}" data-site-index="${siteIndex}" data-preserve-icon="${preserveCurrentIcon}" onload="validateSiteIcon(this)" onerror="loadNextIconCandidate(this)" />
       </span>
       <span class="site-copy">
         <span class="site-name">${escapeHtml(site.name)}</span>
