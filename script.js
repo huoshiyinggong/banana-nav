@@ -248,6 +248,9 @@ const adminPassword = document.querySelector("#admin-password");
 const adminMessage = document.querySelector("#admin-message");
 const settingsModal = document.querySelector("#settings-modal");
 const settingsClose = document.querySelector("#settings-close");
+const themeModal = document.querySelector("#theme-modal");
+const themeModalClose = document.querySelector("#theme-modal-close");
+const themeCancelButtons = document.querySelectorAll("[data-theme-cancel]");
 const quickAddModal = document.querySelector("#quick-add-modal");
 const quickAddClose = document.querySelector("#quick-add-close");
 const siteForm = document.querySelector("#site-form");
@@ -1556,16 +1559,29 @@ function openSettingsModal(tab = "site") {
   closeContextMenu();
   clearSettingsMessages();
   renderCategoryOptions();
-  applyWallpaper(wallpaperDraft);
-  setSettingsTab(tab);
+  const activeTab = tab === "category" ? "category" : "site";
+  setSettingsTab(activeTab);
   settingsModal.hidden = false;
-  const firstInput =
-    tab === "site" ? siteNameInput : tab === "category" ? categoryNameInput : wallpaperUrlInput;
+  const firstInput = activeTab === "category" ? categoryNameInput : siteNameInput;
   firstInput?.focus();
 }
 
 function closeSettingsModal() {
   settingsModal.hidden = true;
+  clearSettingsFieldErrors();
+}
+
+function openThemeModal() {
+  closeSettingsMenu();
+  closeContextMenu();
+  clearSettingsMessages();
+  applyWallpaper(wallpaperDraft);
+  themeModal.hidden = false;
+  wallpaperUrlInput?.focus();
+}
+
+function closeThemeModal() {
+  themeModal.hidden = true;
   applyWallpaper(getSavedWallpaper());
   clearSettingsFieldErrors();
 }
@@ -1898,15 +1914,16 @@ function clearSettingsMessages() {
 }
 
 function setSettingsTab(tab) {
-  document.querySelectorAll("[data-settings-tab]").forEach((button) => {
+  if (!settingsModal) return;
+  settingsModal.querySelectorAll("[data-settings-tab]").forEach((button) => {
     const isActive = button.dataset.settingsTab === tab;
     button.classList.toggle("is-active", isActive);
     button.setAttribute("aria-selected", String(isActive));
   });
-  document.querySelectorAll("[data-settings-panel]").forEach((panel) => {
+  settingsModal.querySelectorAll("[data-settings-panel]").forEach((panel) => {
     panel.hidden = panel.dataset.settingsPanel !== tab;
   });
-  document.querySelectorAll("[data-settings-footer]").forEach((footer) => {
+  settingsModal.querySelectorAll("[data-settings-footer]").forEach((footer) => {
     footer.hidden = footer.dataset.settingsFooter !== tab;
   });
   clearSettingsMessages();
@@ -3209,6 +3226,9 @@ document.addEventListener("keydown", (event) => {
     if (!memoModal.hidden) {
       closeMemoModal();
     }
+    if (!themeModal.hidden) {
+      closeThemeModal();
+    }
     if (!settingsModal.hidden) {
       closeSettingsModal();
     }
@@ -3324,8 +3344,20 @@ openSettings.addEventListener("click", () => {
 });
 
 themeToggle.addEventListener("click", () => {
-  openSettingsModal("theme");
+  openThemeModal();
 });
+
+themeModalClose.addEventListener("click", () => {
+  closeThemeModal();
+});
+
+themeCancelButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    closeThemeModal();
+  });
+});
+
+bindBackdropClose(themeModal, closeThemeModal);
 
 quickAddToggle.addEventListener("click", () => {
   openQuickAddModal();
@@ -3345,6 +3377,12 @@ bindBackdropClose(settingsModal, closeSettingsModal);
 
 quickAddClose.addEventListener("click", () => {
   closeQuickAddModal();
+});
+
+document.querySelectorAll("[data-quick-add-close]").forEach((button) => {
+  button.addEventListener("click", () => {
+    closeQuickAddModal();
+  });
 });
 
 bindBackdropClose(quickAddModal, closeQuickAddModal);
@@ -3826,7 +3864,8 @@ async function bootstrap() {
   document.querySelector("#memo-widget-title").textContent = "备忘录未迁移";
   document.querySelector("#memo-widget-time").textContent = "保护隐私，不公开同步";
   document.querySelector("#memo-widget-content").textContent = "原有内容仍保留在旧版站点";
-  document.querySelector("#logout-button").textContent = "断开本机编辑";
+  const logoutLabel = document.querySelector("#logout-button .ui-menu-label");
+  if (logoutLabel) logoutLabel.textContent = "断开本机编辑";
   if (JSON.stringify(sections) !== displayedSections) renderSections();
   handlePendingBookmarkSite();
 }
