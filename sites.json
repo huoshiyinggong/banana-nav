@@ -162,6 +162,12 @@
         "url": "https://aihot.news/",
         "description": "",
         "icon": "https://a.favicon.im/aihot.news?larger=true"
+      },
+      {
+        "name": "nuxt ui组件库",
+        "url": "https://github.com/nuxt/ui",
+        "description": "",
+        "icon": "https://github.com/images/android-chrome-512x512.png"
       }
     ],
     "title": "主页"
