@@ -1336,7 +1336,7 @@ body[data-page-direction="down"] .page-section.is-active {
   height: 32px;
   place-items: center;
   border: 0;
-  color: #c7c9cf;
+  color: #ffffff;
   background: transparent;
   transition:
     color 180ms ease,
@@ -1344,7 +1344,7 @@ body[data-page-direction="down"] .page-section.is-active {
 }
 
 .settings-button:hover {
-  color: #9ca3af;
+  color: #ffffff;
   transform: rotate(18deg);
 }
 
@@ -1430,13 +1430,7 @@ body[data-page-direction="down"] .page-section.is-active {
   height: 28px;
   align-items: center;
   gap: 6px;
-  padding: 0 10px;
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  border-radius: 999px;
-  color: #6b7280;
-  background: rgba(255, 255, 255, 0.72);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  color: #ffffff;
   font-size: 12px;
   line-height: 1;
   white-space: nowrap;
@@ -1448,31 +1442,25 @@ body[data-page-direction="down"] .page-section.is-active {
   height: 6px;
   flex: 0 0 auto;
   border-radius: 50%;
-  background: #c2c8d2;
+  background: #e5e7eb;
   content: "";
 }
 
-.sync-status[data-state="ok"] {
-  color: #0f766e;
-}
-
 .sync-status[data-state="ok"]::before {
-  background: #14b8a6;
-  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.16);
+  background: #34d399;
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.22);
 }
 
 body[data-theme="dark"] .sync-status {
-  border-color: rgba(255, 255, 255, 0.08);
-  color: #9aa3b2;
-  background: rgba(26, 29, 36, 0.72);
+  color: #ffffff;
 }
 
 body[data-theme="dark"] .sync-status::before {
-  background: #5b6472;
+  background: #e5e7eb;
 }
 
 body[data-theme="dark"] .sync-status[data-state="ok"] {
-  color: #5eead4;
+  color: #ffffff;
 }
 
 body[data-theme="dark"] .sync-status[data-state="ok"]::before {
@@ -3608,17 +3596,6 @@ body.has-wallpaper .site-name {
   color: var(--text);
 }
 
-.settings-sheet--fixed {
-  height: 690px;
-  max-height: calc(100vh - 32px);
-  max-height: calc(100dvh - 32px);
-}
-
-.settings-sheet--fixed .settings-sheet-body {
-  flex: 1 1 auto;
-  justify-content: center;
-}
-
 .settings-sheet-head {
   display: flex;
   align-items: flex-start;
@@ -4207,10 +4184,6 @@ body[data-theme="dark"] .settings-sheet-message[data-state="ok"] {
     width: 100%;
     max-height: calc(100vh - 24px);
     border-radius: 16px;
-  }
-
-  .settings-sheet--fixed {
-    height: auto;
   }
 
   .settings-sheet-head {
