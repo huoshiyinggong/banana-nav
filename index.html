@@ -9,7 +9,7 @@
     />
     <title>香蕉导航</title>
     <link rel="icon" type="image/svg+xml" href="assets/app-logo.svg?v=20260710-banana-quick-add" />
-    <link rel="stylesheet" href="styles.css?v=20261230-settings-1" />
+    <link rel="stylesheet" href="styles.css?v=20261230-settings-2" />
   </head>
   <body>
     <button class="settings-button" id="admin-toggle" type="button" aria-label="管理员登录">
@@ -297,15 +297,20 @@
               <input id="site-url-input" type="text" inputmode="url" placeholder="https://" autocomplete="off" />
               <span class="settings-sheet-error" role="alert"></span>
             </label>
-            <div class="settings-sheet-field" data-field="site-category">
+            <label class="settings-sheet-field" data-field="site-category">
               <span class="settings-sheet-label" id="site-category-label">所属分类</span>
-              <div
-                class="settings-sheet-categories"
-                id="site-category-options"
-                role="radiogroup"
-                aria-labelledby="site-category-label"
-              ></div>
-            </div>
+              <span class="settings-sheet-select-wrap">
+                <select
+                  class="settings-sheet-select"
+                  id="site-category-input"
+                  aria-labelledby="site-category-label"
+                ></select>
+                <svg class="settings-sheet-select-arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </span>
+              <span class="settings-sheet-error" role="alert"></span>
+            </label>
             <label class="settings-sheet-field" data-field="site-description">
               <span class="settings-sheet-label">网站描述（可选）</span>
               <textarea id="site-description-input" rows="3" placeholder="简短描述这个网站的用途"></textarea>
@@ -679,6 +684,6 @@
     <script src="github-store.js?v=20261123-1"></script>
     <script src="widget-feeds.js?v=20261123-1"></script>
     <script src="icon-assets.js?v=20261230-origin-1"></script>
-    <script src="script.js?v=20261230-settings-1"></script>
+    <script src="script.js?v=20261230-settings-2"></script>
   </body>
 </html>

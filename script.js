@@ -255,7 +255,7 @@ const categoryForm = document.querySelector("#category-form");
 const wallpaperForm = document.querySelector("#wallpaper-form");
 const siteNameInput = document.querySelector("#site-name-input");
 const siteUrlInput = document.querySelector("#site-url-input");
-const siteCategoryOptions = document.querySelector("#site-category-options");
+const siteCategorySelect = document.querySelector("#site-category-input");
 const siteDescriptionInput = document.querySelector("#site-description-input");
 const quickAddLink = document.querySelector("#quick-add-link");
 const quickAddCopy = document.querySelector("#quick-add-copy");
@@ -1913,19 +1913,14 @@ function setSettingsTab(tab) {
 }
 
 function renderCategoryOptions() {
-  if (!siteCategoryOptions) return;
+  if (!siteCategorySelect) return;
   const total = sections.length;
-  if (!total) {
-    siteCategoryOptions.innerHTML = "";
-    return;
-  }
-  siteCategoryIndex = Math.max(0, Math.min(siteCategoryIndex, total - 1));
-  siteCategoryOptions.innerHTML = sections
-    .map((section, index) => {
-      const isActive = index === siteCategoryIndex;
-      return `<button class="settings-sheet-chip${isActive ? " is-active" : ""}" type="button" role="radio" aria-checked="${isActive}" data-category-index="${index}">${escapeHtml(section.title)}</button>`;
-    })
+  siteCategoryIndex = total ? Math.max(0, Math.min(siteCategoryIndex, total - 1)) : 0;
+  siteCategorySelect.innerHTML = sections
+    .map((section, index) => `<option value="${index}">${escapeHtml(section.title)}</option>`)
     .join("");
+  siteCategorySelect.disabled = total === 0;
+  if (total) siteCategorySelect.value = String(siteCategoryIndex);
 }
 
 function setActiveCategoryIndex(index) {
@@ -2186,7 +2181,7 @@ function prefillBookmarkSite(site) {
   siteUrlInput.value = site.url;
   siteDescriptionInput.value = site.description;
   setSettingsMessage(siteMessage, "已带入当前网页，选择分类后确认添加", "ok");
-  siteCategoryOptions?.querySelector(".settings-sheet-chip")?.focus();
+  siteCategorySelect?.focus();
 }
 
 function handlePendingBookmarkSite() {
@@ -3453,18 +3448,22 @@ document.querySelectorAll("[data-settings-cancel]").forEach((button) => {
   });
 });
 
-siteCategoryOptions?.addEventListener("click", (event) => {
-  const chip = event.target.closest("[data-category-index]");
-  if (!chip) return;
-  const index = Number(chip.dataset.categoryIndex);
-  if (!Number.isInteger(index) || !sections[index]) return;
-  siteCategoryIndex = index;
-  siteCategoryOptions.querySelectorAll("[data-category-index]").forEach((item) => {
-    const isActive = Number(item.dataset.categoryIndex) === index;
-    item.classList.toggle("is-active", isActive);
-    item.setAttribute("aria-checked", String(isActive));
-  });
-  setSettingsMessage(siteMessage, "", "");
+siteCategorySelect?.addEventListener("change", () => {
+  const index = Number(siteCategorySelect.value);
+  if (Number.isInteger(index) && sections[index]) {
+    siteCategoryIndex = index;
+  }
+  setSettingsFieldError(siteCategorySelect, "");
+  if (siteMessage?.dataset.state === "warn") {
+    setSettingsMessage(siteMessage, "", "");
+  }
+});
+
+siteForm?.addEventListener("reset", () => {
+  siteCategoryIndex = 0;
+  if (siteCategorySelect && sections.length) {
+    siteCategorySelect.value = "0";
+  }
 });
 
 document.querySelectorAll(
@@ -3601,7 +3600,8 @@ siteForm.addEventListener("submit", async (event) => {
   const name = siteNameInput.value.trim();
   const urlValue = siteUrlInput.value.trim();
   const url = getValidatedSiteUrl(urlValue)?.href;
-  const section = sections[siteCategoryIndex];
+  const sectionIndex = Number(siteCategorySelect?.value);
+  const section = sections[sectionIndex];
   const nameError = name ? "" : "请输入网站名称";
   const urlError = !urlValue
     ? "请输入网站链接"
@@ -3610,13 +3610,14 @@ siteForm.addEventListener("submit", async (event) => {
       : "请输入 http 或 https 链接";
   setSettingsFieldError(siteNameInput, nameError);
   setSettingsFieldError(siteUrlInput, urlError);
+  setSettingsFieldError(siteCategorySelect, section ? "" : "请选择所属分类");
   if (nameError || urlError || !section) {
     if (nameError || urlError) {
       setSettingsMessage(siteMessage, "请先修正标记的字段", "warn");
       (nameError ? siteNameInput : siteUrlInput).focus();
     } else {
       setSettingsMessage(siteMessage, "请先选择所属分类", "warn");
-      siteCategoryOptions?.querySelector(".settings-sheet-chip")?.focus();
+      siteCategorySelect?.focus();
     }
     return;
   }
@@ -3633,7 +3634,7 @@ siteForm.addEventListener("submit", async (event) => {
     siteForm.reset();
     setSettingsMessage(siteMessage, "已添加", "ok");
   } catch (error) {
-    sections[siteCategoryIndex]?.sites.pop();
+    sections[sectionIndex]?.sites.pop();
     console.warn("添加网站失败：", error);
     localStorage.setItem(sectionsStorageKey, JSON.stringify(sections));
     setSettingsMessage(siteMessage, error.message || "添加失败，请重试", "warn");
