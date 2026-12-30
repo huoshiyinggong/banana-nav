@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-30T03:30:27.218Z",
-  "lastAttemptAt": "2026-12-30T03:30:27.218Z",
+  "fetchedAt": "2026-12-30T04:00:30.667Z",
+  "lastAttemptAt": "2026-12-30T04:00:30.667Z",
   "data": [
     {
-      "title": "羊年还没到 “羊蹄美甲”先火了",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8A%E5%B9%B4%E8%BF%98%E6%B2%A1%E5%88%B0+%E2%80%9C%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E2%80%9D%E5%85%88%E7%81%AB%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808149"
-    },
-    {
-      "title": "新娘回应在海底捞花2万多办40桌婚宴",
-      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%A8%98%E5%9B%9E%E5%BA%94%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12%E4%B8%87%E5%A4%9A%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712786"
-    },
-    {
-      "title": "从有房住到住好房",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7615784"
-    },
-    {
-      "title": "每天只睡6小时 25岁小伙确诊尿毒症",
-      "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E5%A4%A9%E5%8F%AA%E7%9D%A16%E5%B0%8F%E6%97%B6+25%E5%B2%81%E5%B0%8F%E4%BC%99%E7%A1%AE%E8%AF%8A%E5%B0%BF%E6%AF%92%E7%97%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7523162"
+      "title": "多国提醒民众备些现金",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7809016"
     },
     {
       "title": "美国代表举照片当证据 古巴：完全污蔑",
       "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E4%BB%A3%E8%A1%A8%E4%B8%BE%E7%85%A7%E7%89%87%E5%BD%93%E8%AF%81%E6%8D%AE+%E5%8F%A4%E5%B7%B4%EF%BC%9A%E5%AE%8C%E5%85%A8%E6%B1%A1%E8%94%91&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7428185"
+      "metric": "7712689"
+    },
+    {
+      "title": "从有房住到住好房",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7616802"
+    },
+    {
+      "title": "每天只睡6小时 25岁小伙确诊尿毒症",
+      "url": "https://www.baidu.com/s?wd=%E6%AF%8F%E5%A4%A9%E5%8F%AA%E7%9D%A16%E5%B0%8F%E6%97%B6+25%E5%B2%81%E5%B0%8F%E4%BC%99%E7%A1%AE%E8%AF%8A%E5%B0%BF%E6%AF%92%E7%97%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7522670"
+    },
+    {
+      "title": "新娘回应在海底捞花2万多办40桌婚宴",
+      "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%A8%98%E5%9B%9E%E5%BA%94%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12%E4%B8%87%E5%A4%9A%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7424777"
     },
     {
       "title": "热搜年度报告回望2026",
       "url": "https://www.baidu.com/s?wd=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7328031"
+      "metric": "7332943"
     },
     {
       "title": "要不要现在换手机",
       "url": "https://www.baidu.com/s?wd=%E8%A6%81%E4%B8%8D%E8%A6%81%E7%8E%B0%E5%9C%A8%E6%8D%A2%E6%89%8B%E6%9C%BA&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232998"
+      "metric": "7238867"
     },
     {
       "title": "女子羽绒服穿了2年才知是鸡毛",
       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%A9%BF%E4%BA%862%E5%B9%B4%E6%89%8D%E7%9F%A5%E6%98%AF%E9%B8%A1%E6%AF%9B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137440"
-    },
-    {
-      "title": "“元旦”到底什么意思",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%85%83%E6%97%A6%E2%80%9D%E5%88%B0%E5%BA%95%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7042259"
+      "metric": "7140718"
     },
     {
       "title": "“黄金入睡窗口”出炉",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E9%BB%84%E9%87%91%E5%85%A5%E7%9D%A1%E7%AA%97%E5%8F%A3%E2%80%9D%E5%87%BA%E7%82%89&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944637"
+      "metric": "7040263"
+    },
+    {
+      "title": "王树国点赞山东12岁女孩",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A0%91%E5%9B%BD%E7%82%B9%E8%B5%9E%E5%B1%B1%E4%B8%9C12%E5%B2%81%E5%A5%B3%E5%AD%A9&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6944390"
     }
   ]
 }
