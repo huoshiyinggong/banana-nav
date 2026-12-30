@@ -1308,8 +1308,13 @@ async function saveSectionsToCloud(throwOnError = false) {
 
 function setSyncStatus(message, state = "idle") {
   if (!syncStatus) return;
-  syncStatus.textContent = message;
-  syncStatus.dataset.state = state;
+  // 右上角只展示「已连接 / 未连接」两种状态，详细文案留在 title 提示里。
+  // 保存中的 pending 不把已连接闪成未连接。
+  const connected =
+    state === "ok" || (state === "pending" && syncStatus.dataset.state === "ok");
+  syncStatus.dataset.state = connected ? "ok" : "off";
+  syncStatus.textContent = connected ? "已连接" : "未连接";
+  syncStatus.title = message || "";
 }
 
 function syncSiteCardAdminState() {
