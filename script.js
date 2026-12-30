@@ -426,9 +426,10 @@ function getSiteIconCandidates(site) {
   const cacheKey = getResolvedIconCacheKey(site?.url || "");
   const cachedIcon = cacheKey ? resolvedIconCache[cacheKey] : null;
   const originIcon = window.siteIconAssets.origin?.(site?.url || "") || "";
-  const originBlocked = Boolean(window.siteIconAssets.originBlocked?.(site?.url || ""));
-  const directCandidates = (blocked) =>
-    blocked ? [] : getFaviconCandidates(site?.url || "", { includeServices: false });
+  // Browser direct guesses stay in the list even for blocked sources: the
+  // archiver may be blocked by geography while the visitor's browser can
+  // still reach the site's own high-resolution icon.
+  const directCandidates = getFaviconCandidates(site?.url || "", { includeServices: false });
   if (persistedIcon) {
     if (persistedIcon.startsWith("data:")) {
       return uniqueIconCandidates([persistedIcon, fallbackIcon]);
@@ -437,34 +438,20 @@ function getSiteIconCandidates(site) {
     const resolvedIcon = cachedIcon &&
       (cachedIcon.savedIcon ?? cachedIcon.sourceUrl) === persistedIcon
       ? cachedIcon.dataUrl : "";
-    // Nothing archived and nothing on the origin archive: show the monogram
-    // right away instead of walking a long external fallback chain.
-    if (blockedIcon && originBlocked) {
-      return filterUsableIconCandidates(uniqueIconCandidates([
-        resolvedIcon,
-        fallbackIcon,
-      ]));
-    }
     return filterUsableIconCandidates(uniqueIconCandidates([
       window.siteIconAssets.archived(persistedIcon),
       originIcon,
       resolvedIcon,
       blockedIcon ? "" : window.siteIconAssets.remote(persistedIcon),
       blockedIcon ? "" : persistedIcon,
-      ...directCandidates(blockedIcon && originBlocked),
-      fallbackIcon,
-    ]));
-  }
-  if (originBlocked) {
-    return filterUsableIconCandidates(uniqueIconCandidates([
-      cachedIcon ? cachedIcon.dataUrl : "",
+      ...directCandidates,
       fallbackIcon,
     ]));
   }
   return filterUsableIconCandidates(uniqueIconCandidates([
     originIcon,
     cachedIcon ? cachedIcon.dataUrl : "",
-    ...directCandidates(false),
+    ...directCandidates,
     fallbackIcon,
   ]));
 }
