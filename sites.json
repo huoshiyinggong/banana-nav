@@ -648,6 +648,12 @@
         "url": "https://github.com/nuxt/ui",
         "description": "",
         "icon": "https://github.com/images/android-chrome-512x512.png"
+      },
+      {
+        "name": "beautifului",
+        "url": "https://www.beautifului.dev/",
+        "description": "专门聚焦 “AI 原生界面” 的 React 组件源码库",
+        "icon": "https://www.beautifului.dev/images/android-chrome-512x512.png"
       }
     ],
     "title": "UI"
