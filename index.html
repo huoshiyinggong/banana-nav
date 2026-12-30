@@ -9,7 +9,7 @@
     />
     <title>香蕉导航</title>
     <link rel="icon" type="image/svg+xml" href="assets/app-logo.svg?v=20260710-banana-quick-add" />
-    <link rel="stylesheet" href="styles.css?v=20261229-icon-backplate-1" />
+    <link rel="stylesheet" href="styles.css?v=20261230-settings-1" />
   </head>
   <body>
     <button class="settings-button" id="admin-toggle" type="button" aria-label="管理员登录">
@@ -242,114 +242,133 @@
     </div>
 
     <div class="modal-backdrop" id="settings-modal" hidden>
-      <div class="settings-dialog" role="dialog" aria-modal="true" aria-labelledby="settings-title">
-        <div class="settings-dialog-head">
-          <h2 id="settings-title">添加网站/分类</h2>
-          <button class="admin-close" id="settings-close" type="button" aria-label="关闭">
+      <div class="settings-sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+        <div class="settings-sheet-head">
+          <div class="settings-sheet-heading">
+            <h2 id="settings-title">设置</h2>
+            <p class="settings-sheet-subtitle">管理导航站点、分类与外观偏好</p>
+          </div>
+          <button class="settings-sheet-close" id="settings-close" type="button" aria-label="关闭设置">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M18 6 6 18M6 6l12 12" />
             </svg>
           </button>
         </div>
-        <div class="settings-dialog-body">
-          <div class="settings-tabs" role="tablist" aria-label="设置类型">
-            <button
-              class="settings-tab is-active"
-              id="site-tab"
-              type="button"
-              role="tab"
-              aria-selected="true"
-              data-settings-tab="site"
-            >
-              添加网站
-            </button>
-            <button
-              class="settings-tab"
-              id="category-tab"
-              type="button"
-              role="tab"
-              aria-selected="false"
-              data-settings-tab="category"
-            >
-              添加分类
-            </button>
-          </div>
 
-          <form class="settings-form" id="site-form" data-settings-panel="site">
-            <label class="settings-field">
-              <span>网站名称</span>
-              <input id="site-name-input" type="text" placeholder="请输入网站名称" />
+        <div class="settings-sheet-tabs" role="tablist" aria-label="设置类型">
+          <button
+            class="settings-sheet-tab is-active"
+            id="site-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="site-form"
+            data-settings-tab="site"
+          >添加网站</button>
+          <button
+            class="settings-sheet-tab"
+            id="category-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="category-form"
+            data-settings-tab="category"
+          >添加分类</button>
+          <button
+            class="settings-sheet-tab"
+            id="theme-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="wallpaper-form"
+            data-settings-tab="theme"
+          >主题与壁纸</button>
+        </div>
+
+        <div class="settings-sheet-body">
+          <form class="settings-sheet-form" id="site-form" data-settings-panel="site" novalidate>
+            <label class="settings-sheet-field" data-field="site-name">
+              <span class="settings-sheet-label"><em aria-hidden="true">*</em>网站名称</span>
+              <input id="site-name-input" type="text" placeholder="请输入网站名称" autocomplete="off" />
+              <span class="settings-sheet-error" role="alert"></span>
             </label>
-            <label class="settings-field">
-              <span>网站链接</span>
-              <input id="site-url-input" type="text" inputmode="url" placeholder="https://" />
+            <label class="settings-sheet-field" data-field="site-url">
+              <span class="settings-sheet-label"><em aria-hidden="true">*</em>网站链接</span>
+              <input id="site-url-input" type="text" inputmode="url" placeholder="https://" autocomplete="off" />
+              <span class="settings-sheet-error" role="alert"></span>
             </label>
-            <label class="settings-field">
-              <span>所属分类</span>
-              <select id="site-category-input"></select>
-            </label>
-            <label class="settings-field">
-              <span>网站描述（可选）</span>
+            <div class="settings-sheet-field" data-field="site-category">
+              <span class="settings-sheet-label" id="site-category-label">所属分类</span>
+              <div
+                class="settings-sheet-categories"
+                id="site-category-options"
+                role="radiogroup"
+                aria-labelledby="site-category-label"
+              ></div>
+            </div>
+            <label class="settings-sheet-field" data-field="site-description">
+              <span class="settings-sheet-label">网站描述（可选）</span>
               <textarea id="site-description-input" rows="3" placeholder="简短描述这个网站的用途"></textarea>
             </label>
-            <p class="settings-message" id="site-message" role="status"></p>
-            <div class="settings-actions">
-              <button class="settings-cancel" type="button" data-settings-cancel>取消</button>
-              <button class="settings-confirm" type="submit">确认添加</button>
-            </div>
+            <p class="settings-sheet-message" id="site-message" role="status"></p>
           </form>
 
-          <form class="settings-form" id="category-form" data-settings-panel="category" hidden>
-            <label class="settings-field">
-              <span>分类名称</span>
-              <input id="category-name-input" type="text" placeholder="例如：新闻资讯" />
+          <form class="settings-sheet-form" id="category-form" data-settings-panel="category" hidden novalidate>
+            <label class="settings-sheet-field" data-field="category-name">
+              <span class="settings-sheet-label"><em aria-hidden="true">*</em>分类名称</span>
+              <input id="category-name-input" type="text" placeholder="例如：新闻资讯" autocomplete="off" />
+              <span class="settings-sheet-error" role="alert"></span>
             </label>
-            <p class="settings-message" id="category-message" role="status"></p>
-            <div class="settings-actions">
-              <button class="settings-cancel" type="button" data-settings-cancel>取消</button>
-              <button class="settings-confirm" type="submit">确认添加</button>
-            </div>
+            <p class="settings-sheet-tip">分类会出现在左侧导航与「添加网站」的分类选项中。</p>
+            <p class="settings-sheet-message" id="category-message" role="status"></p>
           </form>
 
-          <form class="settings-form" id="wallpaper-form" data-settings-panel="theme" hidden>
-            <div class="theme-settings-section">
-              <div class="theme-settings-title">颜色模式</div>
-              <div class="theme-choice-group" role="group" aria-label="颜色模式">
-                <button class="theme-choice" type="button" data-theme-choice="light">
-                  <span class="theme-choice-swatch theme-choice-swatch-light" aria-hidden="true"></span>
-                  浅色
-                </button>
-                <button class="theme-choice" type="button" data-theme-choice="dark">
-                  <span class="theme-choice-swatch theme-choice-swatch-dark" aria-hidden="true"></span>
-                  深色
-                </button>
+          <form class="settings-sheet-form" id="wallpaper-form" data-settings-panel="theme" hidden novalidate>
+            <div class="settings-sheet-section">
+              <div class="settings-sheet-section-title">颜色模式</div>
+              <div class="settings-sheet-seg" role="group" aria-label="颜色模式">
+                <button class="settings-sheet-seg-item" type="button" data-theme-choice="light" aria-pressed="false">浅色</button>
+                <button class="settings-sheet-seg-item" type="button" data-theme-choice="dark" aria-pressed="false">深色</button>
               </div>
             </div>
-            <div class="theme-settings-section">
-              <div class="theme-settings-title">壁纸</div>
-            </div>
-            <div class="wallpaper-preview" id="wallpaper-preview" aria-label="壁纸预览">
-              <span>当前壁纸预览</span>
-            </div>
-            <label class="settings-field">
-              <span>图片直链</span>
-              <input id="wallpaper-url-input" type="text" inputmode="url" placeholder="https://...jpg / png / webp" />
-            </label>
-            <label class="settings-field">
-              <span>上传本地图片</span>
-              <label class="wallpaper-upload">
-                <input id="wallpaper-file-input" type="file" accept="image/*" />
-                <span class="wallpaper-upload-button">选择图片</span>
-                <span class="wallpaper-upload-name" id="wallpaper-file-name">未选择图片</span>
+            <div class="settings-sheet-section">
+              <div class="settings-sheet-section-title">壁纸</div>
+              <div class="settings-sheet-preview" id="wallpaper-preview" aria-label="壁纸预览">
+                <span>当前壁纸预览</span>
+              </div>
+              <label class="settings-sheet-field" data-field="wallpaper-url">
+                <span class="settings-sheet-label">图片直链</span>
+                <input
+                  id="wallpaper-url-input"
+                  type="text"
+                  inputmode="url"
+                  placeholder="https://...jpg / png / webp"
+                  autocomplete="off"
+                />
+                <span class="settings-sheet-error" role="alert"></span>
               </label>
-            </label>
-            <p class="settings-message" id="wallpaper-message" role="status"></p>
-            <div class="settings-actions">
-              <button class="settings-cancel" type="button" data-settings-cancel>取消</button>
-              <button class="settings-cancel" id="wallpaper-reset" type="button">恢复默认</button>
-              <button class="settings-confirm" type="submit">应用壁纸</button>
+              <div class="settings-sheet-upload">
+                <input id="wallpaper-file-input" type="file" accept="image/*" />
+                <label class="settings-sheet-upload-button" for="wallpaper-file-input">选择图片</label>
+                <span class="settings-sheet-upload-name" id="wallpaper-file-name">未选择本地图片</span>
+              </div>
             </div>
+            <p class="settings-sheet-message" id="wallpaper-message" role="status"></p>
           </form>
+        </div>
+
+        <div class="settings-sheet-foot" data-settings-footer="site">
+          <button class="settings-sheet-ghost" type="button" data-settings-cancel>取消</button>
+          <button class="settings-sheet-primary" type="submit" form="site-form">确认添加</button>
+        </div>
+        <div class="settings-sheet-foot" data-settings-footer="category" hidden>
+          <button class="settings-sheet-ghost" type="button" data-settings-cancel>取消</button>
+          <button class="settings-sheet-primary" type="submit" form="category-form">确认添加</button>
+        </div>
+        <div class="settings-sheet-foot" data-settings-footer="theme" hidden>
+          <button class="settings-sheet-ghost settings-sheet-foot-start" id="wallpaper-reset" type="button">恢复默认</button>
+          <button class="settings-sheet-ghost" type="button" data-settings-cancel>取消</button>
+          <button class="settings-sheet-primary" type="submit" form="wallpaper-form">应用壁纸</button>
         </div>
       </div>
     </div>
@@ -660,6 +679,6 @@
     <script src="github-store.js?v=20261123-1"></script>
     <script src="widget-feeds.js?v=20261123-1"></script>
     <script src="icon-assets.js?v=20261230-origin-1"></script>
-    <script src="script.js?v=20261230-icon-backplate-2"></script>
+    <script src="script.js?v=20261230-settings-1"></script>
   </body>
 </html>

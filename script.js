@@ -123,6 +123,7 @@ let memoDirty = false;
 let memoSearchVersion = 0;
 let latestWeatherData = null;
 let wallpaperDraft = "";
+let siteCategoryIndex = 0;
 let resolvedIconCache = loadResolvedIconCache();
 const siteIconLoadTimers = new WeakMap();
 // Session-only negative cache: a candidate that already failed (404, too
@@ -247,8 +248,6 @@ const adminPassword = document.querySelector("#admin-password");
 const adminMessage = document.querySelector("#admin-message");
 const settingsModal = document.querySelector("#settings-modal");
 const settingsClose = document.querySelector("#settings-close");
-const settingsTitle = document.querySelector("#settings-title");
-const settingsTabs = document.querySelector(".settings-tabs");
 const quickAddModal = document.querySelector("#quick-add-modal");
 const quickAddClose = document.querySelector("#quick-add-close");
 const siteForm = document.querySelector("#site-form");
@@ -256,7 +255,7 @@ const categoryForm = document.querySelector("#category-form");
 const wallpaperForm = document.querySelector("#wallpaper-form");
 const siteNameInput = document.querySelector("#site-name-input");
 const siteUrlInput = document.querySelector("#site-url-input");
-const siteCategoryInput = document.querySelector("#site-category-input");
+const siteCategoryOptions = document.querySelector("#site-category-options");
 const siteDescriptionInput = document.querySelector("#site-description-input");
 const quickAddLink = document.querySelector("#quick-add-link");
 const quickAddCopy = document.querySelector("#quick-add-copy");
@@ -1568,6 +1567,7 @@ function openSettingsModal(tab = "site") {
 function closeSettingsModal() {
   settingsModal.hidden = true;
   applyWallpaper(getSavedWallpaper());
+  clearSettingsFieldErrors();
 }
 
 function openQuickAddModal() {
@@ -1867,25 +1867,37 @@ async function confirmIconEdit() {
   }
 }
 
+function setSettingsMessage(node, text, state = "") {
+  if (!node) return;
+  node.textContent = text;
+  node.dataset.state = state;
+}
+
+function setSettingsFieldError(input, message) {
+  const field = input?.closest(".settings-sheet-field");
+  if (!field) return;
+  field.classList.toggle("is-invalid", Boolean(message));
+  const errorNode = field.querySelector(".settings-sheet-error");
+  if (errorNode) errorNode.textContent = message || "";
+}
+
+function clearSettingsFieldErrors() {
+  settingsModal?.querySelectorAll(".settings-sheet-field.is-invalid").forEach((field) => {
+    field.classList.remove("is-invalid");
+    const errorNode = field.querySelector(".settings-sheet-error");
+    if (errorNode) errorNode.textContent = "";
+  });
+}
+
 function clearSettingsMessages() {
-  siteMessage.textContent = "";
-  siteMessage.dataset.state = "";
-  quickAddMessage.textContent = "";
-  quickAddMessage.dataset.state = "";
-  categoryMessage.textContent = "";
-  categoryMessage.dataset.state = "";
-  wallpaperMessage.textContent = "";
-  wallpaperMessage.dataset.state = "";
+  setSettingsMessage(siteMessage, "", "");
+  setSettingsMessage(quickAddMessage, "", "");
+  setSettingsMessage(categoryMessage, "", "");
+  setSettingsMessage(wallpaperMessage, "", "");
+  clearSettingsFieldErrors();
 }
 
 function setSettingsTab(tab) {
-  const isThemePanel = tab === "theme";
-  if (settingsTitle) {
-    settingsTitle.textContent = isThemePanel ? "主题切换" : "添加网站/分类";
-  }
-  if (settingsTabs) {
-    settingsTabs.hidden = isThemePanel;
-  }
   document.querySelectorAll("[data-settings-tab]").forEach((button) => {
     const isActive = button.dataset.settingsTab === tab;
     button.classList.toggle("is-active", isActive);
@@ -1894,15 +1906,25 @@ function setSettingsTab(tab) {
   document.querySelectorAll("[data-settings-panel]").forEach((panel) => {
     panel.hidden = panel.dataset.settingsPanel !== tab;
   });
+  document.querySelectorAll("[data-settings-footer]").forEach((footer) => {
+    footer.hidden = footer.dataset.settingsFooter !== tab;
+  });
   clearSettingsMessages();
 }
 
 function renderCategoryOptions() {
-  siteCategoryInput.innerHTML = sections
-    .map(
-      (section, index) =>
-        `<option value="${index}">${escapeHtml(section.title)}</option>`,
-    )
+  if (!siteCategoryOptions) return;
+  const total = sections.length;
+  if (!total) {
+    siteCategoryOptions.innerHTML = "";
+    return;
+  }
+  siteCategoryIndex = Math.max(0, Math.min(siteCategoryIndex, total - 1));
+  siteCategoryOptions.innerHTML = sections
+    .map((section, index) => {
+      const isActive = index === siteCategoryIndex;
+      return `<button class="settings-sheet-chip${isActive ? " is-active" : ""}" type="button" role="radio" aria-checked="${isActive}" data-category-index="${index}">${escapeHtml(section.title)}</button>`;
+    })
     .join("");
 }
 
@@ -2163,9 +2185,8 @@ function prefillBookmarkSite(site) {
   siteNameInput.value = site.name;
   siteUrlInput.value = site.url;
   siteDescriptionInput.value = site.description;
-  siteMessage.textContent = "已带入当前网页，选择分类后确认添加";
-  siteMessage.dataset.state = "ok";
-  siteCategoryInput.focus();
+  setSettingsMessage(siteMessage, "已带入当前网页，选择分类后确认添加", "ok");
+  siteCategoryOptions?.querySelector(".settings-sheet-chip")?.focus();
 }
 
 function handlePendingBookmarkSite() {
@@ -3193,6 +3214,9 @@ document.addEventListener("keydown", (event) => {
     if (!memoModal.hidden) {
       closeMemoModal();
     }
+    if (!settingsModal.hidden) {
+      closeSettingsModal();
+    }
     return;
   }
   if (calculatorModal.hidden || event.metaKey || event.ctrlKey || event.altKey) return;
@@ -3429,6 +3453,38 @@ document.querySelectorAll("[data-settings-cancel]").forEach((button) => {
   });
 });
 
+siteCategoryOptions?.addEventListener("click", (event) => {
+  const chip = event.target.closest("[data-category-index]");
+  if (!chip) return;
+  const index = Number(chip.dataset.categoryIndex);
+  if (!Number.isInteger(index) || !sections[index]) return;
+  siteCategoryIndex = index;
+  siteCategoryOptions.querySelectorAll("[data-category-index]").forEach((item) => {
+    const isActive = Number(item.dataset.categoryIndex) === index;
+    item.classList.toggle("is-active", isActive);
+    item.setAttribute("aria-checked", String(isActive));
+  });
+  setSettingsMessage(siteMessage, "", "");
+});
+
+document.querySelectorAll(
+  ".settings-sheet-field input, .settings-sheet-field textarea",
+).forEach((input) => {
+  input.addEventListener("input", () => {
+    setSettingsFieldError(input, "");
+    const form = input.closest("form");
+    const messageNode =
+      form?.id === "category-form"
+        ? categoryMessage
+        : form?.id === "wallpaper-form"
+          ? wallpaperMessage
+          : siteMessage;
+    if (messageNode?.dataset.state === "warn") {
+      setSettingsMessage(messageNode, "", "");
+    }
+  });
+});
+
 quickAddCopy.addEventListener("click", copyQuickAddLink);
 
 themeChoices.forEach((button) => {
@@ -3443,24 +3499,22 @@ wallpaperFileInput.addEventListener("change", async () => {
   if (wallpaperFileName) {
     wallpaperFileName.textContent = file.name;
   }
-  wallpaperMessage.textContent = "正在处理图片...";
-  wallpaperMessage.dataset.state = "";
+  setSettingsMessage(wallpaperMessage, "正在处理图片...", "");
   try {
     const dataUrl = await compressWallpaperFile(file);
     wallpaperDraft = dataUrl;
     wallpaperUrlInput.value = "";
+    setSettingsFieldError(wallpaperUrlInput, "");
     setWallpaperPreview(dataUrl);
     document.body.classList.add("has-wallpaper");
     document.body.style.setProperty("--wallpaper-image", getCssImageUrl(dataUrl));
-    wallpaperMessage.textContent = "图片已载入，点击“应用壁纸”保存";
-    wallpaperMessage.dataset.state = "ok";
+    setSettingsMessage(wallpaperMessage, "图片已载入，点击“应用壁纸”保存", "ok");
   } catch (error) {
     console.warn("壁纸图片处理失败：", error);
-    wallpaperMessage.textContent = error.message || "图片处理失败";
-    wallpaperMessage.dataset.state = "";
+    setSettingsMessage(wallpaperMessage, error.message || "图片处理失败", "warn");
     wallpaperFileInput.value = "";
     if (wallpaperFileName) {
-      wallpaperFileName.textContent = "未选择图片";
+      wallpaperFileName.textContent = "未选择本地图片";
     }
   }
 });
@@ -3470,43 +3524,53 @@ wallpaperReset.addEventListener("click", () => {
   wallpaperUrlInput.value = "";
   wallpaperFileInput.value = "";
   if (wallpaperFileName) {
-    wallpaperFileName.textContent = "未选择图片";
+    wallpaperFileName.textContent = "未选择本地图片";
   }
   applyWallpaper(defaultWallpaper, { persist: true });
-  wallpaperMessage.textContent = "已恢复默认背景";
-  wallpaperMessage.dataset.state = "ok";
+  setSettingsFieldError(wallpaperUrlInput, "");
+  setSettingsMessage(wallpaperMessage, "已恢复默认背景", "ok");
 });
 
 wallpaperForm.addEventListener("submit", async (event) => {
   event.preventDefault();
   const inputUrl = wallpaperUrlInput.value.trim();
   if (inputUrl) {
+    let parsedUrl = null;
     try {
-      const parsedUrl = new URL(inputUrl);
-      if (!["http:", "https:"].includes(parsedUrl.protocol)) {
-        throw new Error("请输入 http 或 https 图片链接");
-      }
-      wallpaperDraft = parsedUrl.href;
-    } catch (error) {
-      wallpaperMessage.textContent = error.message || "图片链接格式不正确";
-      wallpaperMessage.dataset.state = "";
+      parsedUrl = new URL(inputUrl);
+    } catch (_) {
+      parsedUrl = null;
+    }
+    if (!parsedUrl || !["http:", "https:"].includes(parsedUrl.protocol)) {
+      setSettingsFieldError(wallpaperUrlInput, "请输入 http 或 https 图片链接");
+      setSettingsMessage(wallpaperMessage, "图片链接格式不正确", "warn");
+      wallpaperUrlInput.focus();
       return;
     }
+    setSettingsFieldError(wallpaperUrlInput, "");
+    wallpaperDraft = parsedUrl.href;
+  } else {
+    setSettingsFieldError(wallpaperUrlInput, "");
   }
   try {
-    wallpaperMessage.textContent = wallpaperDraft ? "正在验证图片..." : "";
-    wallpaperMessage.dataset.state = "";
+    setSettingsMessage(
+      wallpaperMessage,
+      wallpaperDraft ? "正在验证图片..." : "",
+      "",
+    );
     await validateWallpaperImage(wallpaperDraft);
     applyWallpaper(wallpaperDraft, { persist: true });
-    wallpaperMessage.textContent = wallpaperDraft ? "壁纸已应用" : "已恢复默认背景";
-    wallpaperMessage.dataset.state = "ok";
+    setSettingsMessage(
+      wallpaperMessage,
+      wallpaperDraft ? "壁纸已应用" : "已恢复默认背景",
+      "ok",
+    );
     wallpaperFileInput.value = "";
     if (wallpaperFileName) {
-      wallpaperFileName.textContent = "未选择图片";
+      wallpaperFileName.textContent = "未选择本地图片";
     }
   } catch (error) {
-    wallpaperMessage.textContent = error.message || "壁纸保存失败";
-    wallpaperMessage.dataset.state = "";
+    setSettingsMessage(wallpaperMessage, error.message || "壁纸保存失败", "warn");
   }
 });
 
@@ -3530,18 +3594,34 @@ adminForm.addEventListener("submit", async (event) => {
 
 siteForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  if (!isAdminMode) return;
-  const name = siteNameInput.value.trim();
-  const url = getValidatedSiteUrl(siteUrlInput.value)?.href;
-  const sectionIndex = Number(siteCategoryInput.value);
-  if (!name || !url || !sections[sectionIndex]) {
-    siteMessage.textContent = "请填写网站名称、链接和分类";
-    siteMessage.dataset.state = "warn";
+  if (!isAdminMode) {
+    setSettingsMessage(siteMessage, "请先登录管理模式后再添加网站", "warn");
     return;
   }
-  siteMessage.textContent = "添加中...";
-  siteMessage.dataset.state = "";
-  sections[sectionIndex].sites.push({
+  const name = siteNameInput.value.trim();
+  const urlValue = siteUrlInput.value.trim();
+  const url = getValidatedSiteUrl(urlValue)?.href;
+  const section = sections[siteCategoryIndex];
+  const nameError = name ? "" : "请输入网站名称";
+  const urlError = !urlValue
+    ? "请输入网站链接"
+    : url
+      ? ""
+      : "请输入 http 或 https 链接";
+  setSettingsFieldError(siteNameInput, nameError);
+  setSettingsFieldError(siteUrlInput, urlError);
+  if (nameError || urlError || !section) {
+    if (nameError || urlError) {
+      setSettingsMessage(siteMessage, "请先修正标记的字段", "warn");
+      (nameError ? siteNameInput : siteUrlInput).focus();
+    } else {
+      setSettingsMessage(siteMessage, "请先选择所属分类", "warn");
+      siteCategoryOptions?.querySelector(".settings-sheet-chip")?.focus();
+    }
+    return;
+  }
+  setSettingsMessage(siteMessage, "添加中...", "");
+  section.sites.push({
     name,
     url,
     description: siteDescriptionInput.value.trim(),
@@ -3551,46 +3631,47 @@ siteForm.addEventListener("submit", async (event) => {
     await saveSectionsImmediately();
     renderSections();
     siteForm.reset();
-    siteMessage.textContent = "已添加";
-    siteMessage.dataset.state = "ok";
+    setSettingsMessage(siteMessage, "已添加", "ok");
   } catch (error) {
-    sections[sectionIndex].sites.pop();
+    sections[siteCategoryIndex]?.sites.pop();
     console.warn("添加网站失败：", error);
     localStorage.setItem(sectionsStorageKey, JSON.stringify(sections));
-    siteMessage.textContent = error.message || "添加失败，请重试";
-    siteMessage.dataset.state = "warn";
+    setSettingsMessage(siteMessage, error.message || "添加失败，请重试", "warn");
   }
 });
 
 categoryForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  if (!isAdminMode) return;
+  if (!isAdminMode) {
+    setSettingsMessage(categoryMessage, "请先登录管理模式后再添加分类", "warn");
+    return;
+  }
   const title = categoryNameInput.value.trim();
   if (!title) {
-    categoryMessage.textContent = "请输入分类名称";
-    categoryMessage.dataset.state = "warn";
+    setSettingsFieldError(categoryNameInput, "请输入分类名称");
+    setSettingsMessage(categoryMessage, "请先修正标记的字段", "warn");
+    categoryNameInput.focus();
     return;
   }
+  setSettingsFieldError(categoryNameInput, "");
   if (sections.some((section) => section.title === title)) {
-    categoryMessage.textContent = "分类已存在";
-    categoryMessage.dataset.state = "warn";
+    setSettingsFieldError(categoryNameInput, "分类已存在");
+    setSettingsMessage(categoryMessage, "分类已存在", "warn");
+    categoryNameInput.focus();
     return;
   }
-  categoryMessage.textContent = "添加中...";
-  categoryMessage.dataset.state = "";
+  setSettingsMessage(categoryMessage, "添加中...", "");
   sections.push({ title, sites: [] });
   try {
     await saveSectionsImmediately();
     renderSections();
     categoryForm.reset();
-    categoryMessage.textContent = "已添加";
-    categoryMessage.dataset.state = "ok";
+    setSettingsMessage(categoryMessage, "已添加", "ok");
   } catch (error) {
     sections.pop();
     console.warn("添加分类失败：", error);
     localStorage.setItem(sectionsStorageKey, JSON.stringify(sections));
-    categoryMessage.textContent = error.message || "添加失败，请重试";
-    categoryMessage.dataset.state = "warn";
+    setSettingsMessage(categoryMessage, error.message || "添加失败，请重试", "warn");
   }
 });
 
