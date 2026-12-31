@@ -1,8 +1,8 @@
 {
   "source": "和风天气",
   "status": "ok",
-  "fetchedAt": "2026-12-31T00:00:32.689Z",
-  "lastAttemptAt": "2026-12-31T00:00:32.689Z",
+  "fetchedAt": "2026-12-31T01:00:34.012Z",
+  "lastAttemptAt": "2026-12-31T01:00:34.012Z",
   "data": {
     "city": "龙华",
     "province": "广东省",
@@ -10,18 +10,18 @@
     "current": {
       "temp": "19",
       "feelsLike": "17",
-      "text": "多云",
-      "icon": "101",
-      "obsTime": "2026-12-31T07:48+08:00",
+      "text": "阴",
+      "icon": "104",
+      "obsTime": "2026-12-31T08:48+08:00",
       "windDir": "东北风",
       "windScale": "2",
       "windSpeed": "10",
-      "humidity": "90",
+      "humidity": "89",
       "precip": "0.0",
-      "pressure": "1007",
-      "vis": "24",
-      "cloud": "91",
-      "dew": "17"
+      "pressure": "1008",
+      "vis": "18",
+      "cloud": "100",
+      "dew": "18"
     },
     "range": {
       "min": "15",
@@ -37,7 +37,7 @@
         "tempMax": "25",
         "sunrise": "07:03",
         "sunset": "17:49",
-        "humidity": "61",
+        "humidity": "60",
         "precip": "0.0",
         "pressure": "1012",
         "uvIndex": "4"
@@ -51,7 +51,7 @@
         "tempMax": "16",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "53",
+        "humidity": "54",
         "precip": "0.0",
         "pressure": "1017",
         "uvIndex": "2"
@@ -65,9 +65,9 @@
         "tempMax": "18",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "55",
+        "humidity": "57",
         "precip": "0.0",
-        "pressure": "1018",
+        "pressure": "1019",
         "uvIndex": "4"
       },
       {
@@ -79,9 +79,9 @@
         "tempMax": "16",
         "sunrise": "07:04",
         "sunset": "17:51",
-        "humidity": "61",
+        "humidity": "64",
         "precip": "0.0",
-        "pressure": "1015",
+        "pressure": "1016",
         "uvIndex": "4"
       },
       {
@@ -95,7 +95,7 @@
         "sunset": "17:52",
         "humidity": "66",
         "precip": "0.0",
-        "pressure": "1014",
+        "pressure": "1015",
         "uvIndex": "4"
       },
       {
@@ -107,9 +107,9 @@
         "tempMax": "17",
         "sunrise": "07:05",
         "sunset": "17:52",
-        "humidity": "69",
+        "humidity": "71",
         "precip": "0.0",
-        "pressure": "1014",
+        "pressure": "1015",
         "uvIndex": "4"
       },
       {
@@ -121,9 +121,9 @@
         "tempMax": "14",
         "sunrise": "07:05",
         "sunset": "17:53",
-        "humidity": "56",
+        "humidity": "42",
         "precip": "0.0",
-        "pressure": "1020",
+        "pressure": "1019",
         "uvIndex": "2"
       }
     ],
@@ -137,7 +137,7 @@
         "tempMax": "16",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "53",
+        "humidity": "54",
         "precip": "0.0",
         "pressure": "1017",
         "uvIndex": "2"
@@ -151,9 +151,9 @@
         "tempMax": "18",
         "sunrise": "07:04",
         "sunset": "17:50",
-        "humidity": "55",
+        "humidity": "57",
         "precip": "0.0",
-        "pressure": "1018",
+        "pressure": "1019",
         "uvIndex": "4"
       },
       {
@@ -165,9 +165,9 @@
         "tempMax": "16",
         "sunrise": "07:04",
         "sunset": "17:51",
-        "humidity": "61",
+        "humidity": "64",
         "precip": "0.0",
-        "pressure": "1015",
+        "pressure": "1016",
         "uvIndex": "4"
       },
       {
@@ -181,7 +181,7 @@
         "sunset": "17:52",
         "humidity": "66",
         "precip": "0.0",
-        "pressure": "1014",
+        "pressure": "1015",
         "uvIndex": "4"
       },
       {
@@ -193,9 +193,9 @@
         "tempMax": "17",
         "sunrise": "07:05",
         "sunset": "17:52",
-        "humidity": "69",
+        "humidity": "71",
         "precip": "0.0",
-        "pressure": "1014",
+        "pressure": "1015",
         "uvIndex": "4"
       },
       {
@@ -207,46 +207,40 @@
         "tempMax": "14",
         "sunrise": "07:05",
         "sunset": "17:53",
-        "humidity": "56",
+        "humidity": "42",
         "precip": "0.0",
-        "pressure": "1020",
+        "pressure": "1019",
         "uvIndex": "2"
       }
     ],
     "hourly": [
       {
-        "fxTime": "2026-12-31T09:00+08:00",
-        "temp": "22",
+        "fxTime": "2026-12-31T10:00+08:00",
+        "temp": "21",
         "icon": "101",
         "text": "多云"
       },
       {
-        "fxTime": "2026-12-31T10:00+08:00",
-        "temp": "23",
-        "icon": "305",
-        "text": "小雨"
-      },
-      {
         "fxTime": "2026-12-31T11:00+08:00",
-        "temp": "23",
+        "temp": "21",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-31T12:00+08:00",
-        "temp": "25",
+        "temp": "22",
         "icon": "101",
         "text": "多云"
       },
       {
         "fxTime": "2026-12-31T13:00+08:00",
-        "temp": "25",
+        "temp": "23",
         "icon": "100",
         "text": "晴"
       },
       {
         "fxTime": "2026-12-31T14:00+08:00",
-        "temp": "25",
+        "temp": "24",
         "icon": "100",
         "text": "晴"
       },
@@ -357,9 +351,15 @@
         "temp": "15",
         "icon": "104",
         "text": "阴"
+      },
+      {
+        "fxTime": "2027-01-01T09:00+08:00",
+        "temp": "15",
+        "icon": "101",
+        "text": "多云"
       }
     ],
-    "updateTime": "2026-12-31T07:54+08:00",
+    "updateTime": "2026-12-31T09:00+08:00",
     "refer": {
       "sources": [
         "QWeather"
