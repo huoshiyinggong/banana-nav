@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2026-12-31T10:30:29.227Z",
-  "lastAttemptAt": "2026-12-31T10:30:29.227Z",
+  "fetchedAt": "2026-12-31T11:00:26.583Z",
+  "lastAttemptAt": "2026-12-31T11:00:26.583Z",
   "data": [
     {
-      "title": "习近平将发表二〇二七年新年贺词",
-      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%8F%91%E8%A1%A8%E4%BA%8C%E3%80%87%E4%BA%8C%E4%B8%83%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7807976"
+      "title": "习近平发表二〇二七年新年贺词",
+      "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%91%E8%A1%A8%E4%BA%8C%E3%80%87%E4%BA%8C%E4%B8%83%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7808120"
     },
     {
       "title": "跨年晚会节目单",
       "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7712171"
+      "metric": "7714404"
     },
     {
       "title": "中国人的文化生活蒸蒸日上",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618433"
+      "metric": "7615797"
     },
     {
       "title": "国防部：藏南地区是中国领土",
       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E8%97%8F%E5%8D%97%E5%9C%B0%E5%8C%BA%E6%98%AF%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%9C%9F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7520142"
+      "metric": "7521024"
     },
     {
-      "title": "“你喜欢2026年吗”",
-      "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7425866"
+      "title": "回顾2026那些温暖人心的瞬间",
+      "url": "https://www.baidu.com/s?wd=%E5%9B%9E%E9%A1%BE2026%E9%82%A3%E4%BA%9B%E6%B8%A9%E6%9A%96%E4%BA%BA%E5%BF%83%E7%9A%84%E7%9E%AC%E9%97%B4&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7425666"
     },
     {
-      "title": "美方再三确认“台湾是中国的一部分”",
-      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%96%B9%E5%86%8D%E4%B8%89%E7%A1%AE%E8%AE%A4%E2%80%9C%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7330397"
+      "title": "央视跨年晚会节目单",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7327805"
     },
     {
       "title": "地表最强“跨年CP”来了",
       "url": "https://www.baidu.com/s?wd=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7232878"
+      "metric": "7232141"
     },
     {
       "title": "2026年没有网红城市",
       "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E6%B2%A1%E6%9C%89%E7%BD%91%E7%BA%A2%E5%9F%8E%E5%B8%82&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7136820"
+      "metric": "7143159"
     },
     {
       "title": "黄河出现一个个“白玉盘”",
       "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%B2%B3%E5%87%BA%E7%8E%B0%E4%B8%80%E4%B8%AA%E4%B8%AA%E2%80%9C%E7%99%BD%E7%8E%89%E7%9B%98%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7044506"
+      "metric": "7048094"
     },
     {
       "title": "把每一天的小日子都过成好日子",
       "url": "https://www.baidu.com/s?wd=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6945234"
+      "metric": "6949395"
     }
   ]
 }
