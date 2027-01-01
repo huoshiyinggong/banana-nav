@@ -1,58 +1,58 @@
 {
   "source": "百度热搜",
   "status": "ok",
-  "fetchedAt": "2027-01-01T06:30:24.102Z",
-  "lastAttemptAt": "2027-01-01T06:30:24.102Z",
+  "fetchedAt": "2027-01-01T07:00:23.714Z",
+  "lastAttemptAt": "2027-01-01T07:00:23.714Z",
   "data": [
     {
       "title": "新年贺词里提到哪些事",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7808775"
+      "metric": "7808574"
     },
     {
       "title": "129万抗癌针进医保 降价超100万",
       "url": "https://www.baidu.com/s?wd=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7714518"
+      "metric": "7713724"
     },
     {
       "title": "新年贺词金句来了",
       "url": "https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7618131"
+      "metric": "7616690"
     },
     {
       "title": "安徽卫视跨年主持人演员观众都是AI",
       "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%BC%94%E5%91%98%E8%A7%82%E4%BC%97%E9%83%BD%E6%98%AFAI&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521584"
+      "metric": "7521105"
     },
     {
       "title": "3.5亿台iPhone有危险？研究人员警告",
       "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7427777"
+      "metric": "7425136"
     },
     {
       "title": "中方：坚决反对美汽车法案 将反制",
       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7333136"
+      "metric": "7333104"
     },
     {
       "title": "跨年夜游本昌账号突然更新 网友刷屏",
       "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B8%B8%E6%9C%AC%E6%98%8C%E8%B4%A6%E5%8F%B7%E7%AA%81%E7%84%B6%E6%9B%B4%E6%96%B0+%E7%BD%91%E5%8F%8B%E5%88%B7%E5%B1%8F&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7235656"
+      "metric": "7234099"
     },
     {
       "title": "江疏影 2027年的第一天是红色的",
       "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E7%96%8F%E5%BD%B1+2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9%E6%98%AF%E7%BA%A2%E8%89%B2%E7%9A%84&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7138013"
+      "metric": "7140355"
     },
     {
       "title": "“把身边人牵紧一点”",
       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%8A%8A%E8%BA%AB%E8%BE%B9%E4%BA%BA%E7%89%B5%E7%B4%A7%E4%B8%80%E7%82%B9%E2%80%9D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7043702"
+      "metric": "7043896"
     },
     {
       "title": "被橘子海日出治愈了",
       "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E6%A9%98%E5%AD%90%E6%B5%B7%E6%97%A5%E5%87%BA%E6%B2%BB%E6%84%88%E4%BA%86&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6944706"
+      "metric": "6950363"
     }
   ]
 }
