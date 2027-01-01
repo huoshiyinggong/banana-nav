@@ -1559,6 +1559,12 @@
         "url": "https://github.com/noimank/tvbox",
         "description": "",
         "icon": "https://github.com/images/android-chrome-512x512.png"
+      },
+      {
+        "name": "tvbox源",
+        "url": "https://tvbox.clbug.com/user.php",
+        "description": "",
+        "icon": "https://tvbox.clbug.com/images/android-chrome-512x512.png"
       }
     ],
     "title": "其他"
