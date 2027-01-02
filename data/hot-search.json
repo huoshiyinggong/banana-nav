@@ -1,8 +1,8 @@
 {
   "source": "百度热搜",
-  "status": "ok",
+  "status": "error",
   "fetchedAt": "2027-01-02T11:00:24.289Z",
-  "lastAttemptAt": "2027-01-02T11:00:24.289Z",
+  "lastAttemptAt": "2027-01-02T11:30:19.606Z",
   "data": [
     {
       "title": "伊朗革命卫队总司令瓦希迪发声",
@@ -54,5 +54,6 @@
       "url": "https://www.baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
       "metric": "6947210"
     }
-  ]
+  ],
+  "error": "数据源更新失败，保留上次成功数据"
 }
