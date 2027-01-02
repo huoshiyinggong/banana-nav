@@ -1,59 +1,58 @@
 {
   "source": "百度热搜",
-  "status": "error",
-  "fetchedAt": "2027-01-02T11:00:24.289Z",
-  "lastAttemptAt": "2027-01-02T11:30:19.606Z",
+  "status": "ok",
+  "fetchedAt": "2027-01-02T12:00:28.448Z",
+  "lastAttemptAt": "2027-01-02T12:00:28.448Z",
   "data": [
     {
-      "title": "伊朗革命卫队总司令瓦希迪发声",
-      "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E9%9D%A9%E5%91%BD%E5%8D%AB%E9%98%9F%E6%80%BB%E5%8F%B8%E4%BB%A4%E7%93%A6%E5%B8%8C%E8%BF%AA%E5%8F%91%E5%A3%B0&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7809069"
+      "title": "知情人士：美国传话伊朗不要报复",
+      "url": "https://www.baidu.com/s?wd=%E7%9F%A5%E6%83%85%E4%BA%BA%E5%A3%AB%EF%BC%9A%E7%BE%8E%E5%9B%BD%E4%BC%A0%E8%AF%9D%E4%BC%8A%E6%9C%97%E4%B8%8D%E8%A6%81%E6%8A%A5%E5%A4%8D&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7809617"
     },
     {
-      "title": "英媒称伊朗最高领袖未在袭击中身亡",
-      "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E6%9C%AA%E5%9C%A8%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7713365"
+      "title": "美国驻沙特大使馆遭袭",
+      "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E9%A9%BB%E6%B2%99%E7%89%B9%E5%A4%A7%E4%BD%BF%E9%A6%86%E9%81%AD%E8%A2%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7714203"
     },
     {
       "title": "人间烟火里的温情 千万奋斗者的奉献",
       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E9%97%B4%E7%83%9F%E7%81%AB%E9%87%8C%E7%9A%84%E6%B8%A9%E6%83%85+%E5%8D%83%E4%B8%87%E5%A5%8B%E6%96%97%E8%80%85%E7%9A%84%E5%A5%89%E7%8C%AE&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7619350"
+      "metric": "7617139"
     },
     {
-      "title": "中方回应美以再次打击伊朗",
-      "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%AC%A1%E6%89%93%E5%87%BB%E4%BC%8A%E6%9C%97&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7521780"
-    },
-    {
-      "title": "法医刘良谈被悬赏：大不了一条命给他",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%8C%BB%E5%88%98%E8%89%AF%E8%B0%88%E8%A2%AB%E6%82%AC%E8%B5%8F%EF%BC%9A%E5%A4%A7%E4%B8%8D%E4%BA%86%E4%B8%80%E6%9D%A1%E5%91%BD%E7%BB%99%E4%BB%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7424885"
-    },
-    {
-      "title": "别图方便！插座倒装隐患极大",
-      "url": "https://www.baidu.com/s?wd=%E5%88%AB%E5%9B%BE%E6%96%B9%E4%BE%BF%EF%BC%81%E6%8F%92%E5%BA%A7%E5%80%92%E8%A3%85%E9%9A%90%E6%82%A3%E6%9E%81%E5%A4%A7&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7327829"
-    },
-    {
-      "title": "以方称伊朗最高领袖已遇袭身亡",
-      "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E6%96%B9%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7237119"
+      "title": "以媒称伊朗最高领袖已遇袭身亡",
+      "url": "https://www.baidu.com/s?wd=%E4%BB%A5%E5%AA%92%E7%A7%B0%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%B7%B2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7520984"
     },
     {
       "title": "龙芯3B6600首次公开",
       "url": "https://www.baidu.com/s?wd=%E9%BE%99%E8%8A%AF3B6600%E9%A6%96%E6%AC%A1%E5%85%AC%E5%BC%80&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7137241"
+      "metric": "7428724"
+    },
+    {
+      "title": "法医刘良谈被悬赏：大不了一条命给他",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%8C%BB%E5%88%98%E8%89%AF%E8%B0%88%E8%A2%AB%E6%82%AC%E8%B5%8F%EF%BC%9A%E5%A4%A7%E4%B8%8D%E4%BA%86%E4%B8%80%E6%9D%A1%E5%91%BD%E7%BB%99%E4%BB%96&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7330932"
+    },
+    {
+      "title": "火锅食材涮几秒就吃？小心寄生虫",
+      "url": "https://www.baidu.com/s?wd=%E7%81%AB%E9%94%85%E9%A3%9F%E6%9D%90%E6%B6%AE%E5%87%A0%E7%A7%92%E5%B0%B1%E5%90%83%EF%BC%9F%E5%B0%8F%E5%BF%83%E5%AF%84%E7%94%9F%E8%99%AB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7235622"
     },
     {
       "title": "多架次飞阿联酋航班挂出“7700”代码",
       "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E6%9E%B6%E6%AC%A1%E9%A3%9E%E9%98%BF%E8%81%94%E9%85%8B%E8%88%AA%E7%8F%AD%E6%8C%82%E5%87%BA%E2%80%9C7700%E2%80%9D%E4%BB%A3%E7%A0%81&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "7045378"
+      "metric": "7138416"
     },
     {
-      "title": "唇腭裂患者回到嫣然医院当护士",
-      "url": "https://www.baidu.com/s?wd=%E5%94%87%E8%85%AD%E8%A3%82%E6%82%A3%E8%80%85%E5%9B%9E%E5%88%B0%E5%AB%A3%E7%84%B6%E5%8C%BB%E9%99%A2%E5%BD%93%E6%8A%A4%E5%A3%AB&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
-      "metric": "6947210"
+      "title": "绫濑遥杰西官宣结婚",
+      "url": "https://www.baidu.com/s?wd=%E7%BB%AB%E6%BF%91%E9%81%A5%E6%9D%B0%E8%A5%BF%E5%AE%98%E5%AE%A3%E7%BB%93%E5%A9%9A&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "7042704"
+    },
+    {
+      "title": "伊朗：纳坦兹核设施再次遭袭",
+      "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%EF%BC%9A%E7%BA%B3%E5%9D%A6%E5%85%B9%E6%A0%B8%E8%AE%BE%E6%96%BD%E5%86%8D%E6%AC%A1%E9%81%AD%E8%A2%AD&sa=fyb_hp_news&rsv_dl=fyb_hp_news",
+      "metric": "6943249"
     }
-  ],
-  "error": "数据源更新失败，保留上次成功数据"
+  ]
 }
